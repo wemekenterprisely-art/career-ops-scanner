@@ -2,18 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Private Business": {
-    "name": "Private Business",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-10-29T18:55:58.037957+00:00"
-  },
   "NovaTova": {
     "name": "NovaTova",
     "legitimacy_score": 60,
@@ -935,5 +923,27 @@
       "Listed on major job board"
     ],
     "last_updated": "2026-11-28T14:01:38.358094+00:00"
+  },
+  "AetherCore": {
+    "name": "AetherCore",
+    "legitimacy_score": 50,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [],
+    "last_updated": "2026-11-28T20:49:39.472551+00:00"
+  },
+  "nextjobz": {
+    "name": "nextjobz",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-11-28T20:49:39.473528+00:00"
   }
 }
