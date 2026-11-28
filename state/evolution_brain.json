@@ -1,21 +1,12 @@
 {
-  "total_scans": 267,
-  "total_matches": 884,
+  "total_scans": 268,
+  "total_matches": 886,
   "streak_days": 85,
   "last_scan_date": "2026-11-28",
-  "total_jobs_scanned": 1215361,
+  "total_jobs_scanned": 1219865,
   "best_day_matches": 12,
   "best_day_date": "2026-09-09",
   "daily_history": [
-    {
-      "date": "2026-10-29",
-      "total_fetched": 4529,
-      "matches": 5,
-      "old_verified": 2,
-      "near_misses": 0,
-      "sources": 20,
-      "fresh_count": 1162
-    },
     {
       "date": "2026-10-30",
       "total_fetched": 4528,
@@ -816,6 +807,15 @@
       "near_misses": 0,
       "sources": 18,
       "fresh_count": 1105
+    },
+    {
+      "date": "2026-11-28",
+      "total_fetched": 4504,
+      "matches": 2,
+      "old_verified": 1,
+      "near_misses": 0,
+      "sources": 18,
+      "fresh_count": 1113
     }
   ],
   "category_trends": {
@@ -828,11 +828,11 @@
       "last_seen": "2026-11-27"
     },
     "ESL": {
-      "count": 230,
+      "count": 231,
       "last_seen": "2026-11-28"
     },
     "Admin": {
-      "count": 230,
+      "count": 231,
       "last_seen": "2026-11-28"
     }
   },
@@ -862,8 +862,8 @@
       "last_seen": "2026-09-05"
     },
     "himalayas": {
-      "matches": 22,
-      "last_seen": "2026-11-23"
+      "matches": 23,
+      "last_seen": "2026-11-28"
     },
     "search_discovered": {
       "matches": 2,
@@ -886,7 +886,7 @@
       "last_seen": "2026-09-06"
     },
     "linkedin": {
-      "matches": 329,
+      "matches": 330,
       "last_seen": "2026-11-28"
     },
     "impactpool": {
