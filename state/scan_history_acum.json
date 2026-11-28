@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-10-26T10:53:26.240911+00:00",
-    "matched_count": 1,
-    "all_count": 4567,
-    "jobs": [
-      {
-        "title": "Proofreader",
-        "company": "Signal Theory Inc.",
-        "url": "https://www.linkedin.com/jobs/view/proofreader-at-signal-theory-inc-4483515164",
-        "score": 100,
-        "category": "Editing",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-10-26T19:10:37.002858+00:00",
     "matched_count": 1,
     "all_count": 4474,
@@ -3204,6 +3189,29 @@
         "score": 97,
         "category": "Arabic Translation",
         "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-28T20:50:14.638587+00:00",
+    "matched_count": 2,
+    "all_count": 4504,
+    "jobs": [
+      {
+        "title": "English Speaker Freelance Data Entry role - fully remote",
+        "company": "AetherCore",
+        "url": "https://himalayas.app/companies/aethercore/jobs/english-speaker-freelance-data-entry-role-fully-remote-6067724048?utm_source=api",
+        "score": 100,
+        "category": "Admin",
+        "source": "himalayas"
+      },
+      {
+        "title": "ESL & YLE Instructor",
+        "company": "nextjobz",
+        "url": "https://bd.linkedin.com/jobs/view/esl-yle-instructor-at-nextjobz-4494250566",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
       }
     ]
   }
