@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-10-26T19:10:37.002858+00:00",
-    "matched_count": 1,
-    "all_count": 4474,
-    "jobs": [
-      {
-        "title": "Proofread Final 38k-Word PDF - OOL",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/adobe-acrobat/Proofread-Final-Word-PDF-OOL",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-10-26T23:43:07.296850+00:00",
     "matched_count": 1,
     "all_count": 4559,
@@ -3214,5 +3199,11 @@
         "source": "linkedin"
       }
     ]
+  },
+  {
+    "date": "2026-11-29T01:07:37.401568+00:00",
+    "matched_count": 0,
+    "all_count": 4493,
+    "jobs": []
   }
 ]
