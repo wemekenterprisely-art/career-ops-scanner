@@ -2,30 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Mora Health": {
-    "name": "Mora Health",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-10-30T18:30:51.609747+00:00"
-  },
-  "Ruvimo": {
-    "name": "Ruvimo",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-10-30T18:30:51.610668+00:00"
-  },
   "Kawartha Pine Ridge District School Board": {
     "name": "Kawartha Pine Ridge District School Board",
     "legitimacy_score": 60,
