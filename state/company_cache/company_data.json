@@ -2,18 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "NovaTova": {
-    "name": "NovaTova",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-10-30T11:17:55.301236+00:00"
-  },
   "Mora Health": {
     "name": "Mora Health",
     "legitimacy_score": 60,
@@ -945,5 +933,17 @@
       "Listed on major job board"
     ],
     "last_updated": "2026-11-28T20:49:39.473528+00:00"
+  },
+  "Allocation Assist Middle East": {
+    "name": "Allocation Assist Middle East",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-11-29T14:06:31.759586+00:00"
   }
 }
