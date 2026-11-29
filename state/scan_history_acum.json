@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-10-26T23:43:07.296850+00:00",
-    "matched_count": 1,
-    "all_count": 4559,
-    "jobs": [
-      {
-        "title": "Arabic Translation, Writing & Programming Support",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/arabic-translator/Arabic-Translation-Writing-Programming",
-        "score": 97,
-        "category": "Arabic Translation",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-10-27T10:17:57.637131+00:00",
     "matched_count": 3,
     "all_count": 4551,
@@ -3205,5 +3190,68 @@
     "matched_count": 0,
     "all_count": 4493,
     "jobs": []
+  },
+  {
+    "date": "2026-11-29T14:08:39.061742+00:00",
+    "matched_count": 7,
+    "all_count": 4489,
+    "jobs": [
+      {
+        "title": "Do you have Amazon in your country?",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/writing/you-have-Amazon-your-country.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Data Entry & PDF Conversion",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/adobe-acrobat/Data-Entry-PDF-Conversion",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Precise Handwriting Transcription",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/data-entry/Precise-Handwriting-Transcription-40841207",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "PDF Proofreading & Grammar Fixes",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/word-processing/PDF-Proofreading-Grammar-Fixes",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Translate and editor for video and photos",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/translation/Translate-editor-for-video-photos",
+        "score": 92,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Social Ad Editing & Marketing",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/social-media-marketing/Social-Editing-Marketing.html",
+        "score": 82,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Specialist Neonatologist (Arabic Speaker) \u2013 Abu Dhabi",
+        "company": "Allocation Assist Middle East",
+        "url": "https://ae.linkedin.com/jobs/view/specialist-neonatologist-arabic-speaker-%E2%80%93-abu-dhabi-at-allocation-assist-middle-east-4494269925",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "linkedin"
+      }
+    ]
   }
 ]
