@@ -15264,6 +15264,114 @@
     "scan_date": "2026-11-29T21:15:02.680697+00:00"
   },
   {
+    "title": "Virtual Female Assistant Needed \u2013 Data Entry, Web Research & Admin Support",
+    "company": "Freelancer.com",
+    "url": "https://www.freelancer.com/projects/crm/Virtual-Assistant-Needed-Data-Entry",
+    "location": "Remote (Worldwide)",
+    "posted": "2026-11-30T00:27:01+00:00",
+    "description": "We are looking for a reliable and detail-oriented Virtual Assistant to help with daily administrative tasks and online research. Responsibilities: Data entry in Google Sheets and Excel. Internet research and data collection. Email management and organizing information. Copy-paste tasks and document formatting. Maintaining accurate records. Basic online administrative support. Requirements: Good English communication skills. Basic knowledge of MS Excel and Google Sheets. Good typing speed and accuracy. Attention to detail. Ability to meet deadlines. Previous experience is a plus but not mandatory. Project Type: Ongoing Experience Level: Beginner to Intermediate Budget: $30\u2013$100 (depending on experience and workload) To Apply: Please include: Your previous Virtual Assistant experience. Your Excel and Google Sheets skills. Your availability per day. Your expected hourly rate. Looking forward to working with a reliable Virtual Assistant!",
+    "salary": "12500.0-37500.0 INR",
+    "source": "freelancer",
+    "postedISO": "2026-11-30T00:27:01+00:00",
+    "score": 97,
+    "category": "Admin",
+    "why": [
+      "data entry (title+description)",
+      "virtual assistant administrative assistant admin assistant executive assistant (description)",
+      "remote-friendly"
+    ],
+    "is_fresh": true,
+    "age_hours": 1.4364651016666665,
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 60,
+        "reason": "Requires basic MS Excel and Google Sheets skills, but no specific language or academic work experience"
+      },
+      "experience_match": {
+        "score": 80,
+        "reason": "Direct experience in academic supervision and language instruction, but not in engineering or development roles"
+      },
+      "behavioral_fit": {
+        "score": 70,
+        "reason": "Remote work and flexible schedule align well with the job's requirements, but there's a slight mismatch in the career goal of senior translator or academic coordinator"
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "Remote work is compatible with the job's requirements"
+      },
+      "career_alignment": {
+        "score": 80,
+        "reason": "Builds toward academic services and graduate-level research supervision, aligning with career goals"
+      },
+      "overall_score": 77,
+      "verdict": "Good Fit",
+      "strengths": [
+        "ESL/EFL Instruction",
+        "Academic Supervision",
+        "Language Skills"
+      ],
+      "gaps": [
+        "Engineering/Developer Roles",
+        "Senior Leadership Experience"
+      ],
+      "recommendation": "Waleed Ballag's skills and experience align well with the job requirements, but there's a need for more engineering or development experience to fully meet the career goals.",
+      "interview_prep": "1. Can you provide examples of your experience in academic supervision and language instruction? 2. How do you stay up-to-date with the latest research in your field? 3. Can you describe a time when you had to manage a large-scale project and its impact on your work?",
+      "one_line_summary": "Waleed Ballag's skills and experience align well with the job requirements, but there's a need for more engineering or development experience to fully meet the career goals."
+    },
+    "ai_insight": "Waleed Ballag's skills and experience align well with the job requirements, but there's a need for more engineering or development experience to fully meet the career goals.",
+    "ai_overall_score": 77,
+    "ai_verdict": "Good Fit",
+    "ai_strengths": [
+      "ESL/EFL Instruction",
+      "Academic Supervision",
+      "Language Skills"
+    ],
+    "ai_gaps": [
+      "Engineering/Developer Roles",
+      "Senior Leadership Experience"
+    ],
+    "ai_recommendation": "Waleed Ballag's skills and experience align well with the job requirements, but there's a need for more engineering or development experience to fully meet the career goals.",
+    "ai_interview_prep": "1. Can you provide examples of your experience in academic supervision and language instruction? 2. How do you stay up-to-date with the latest research in your field? 3. Can you describe a time when you had to manage a large-scale project and its impact on your work?",
+    "ai_technical_skills": 60,
+    "ai_experience_match": 80,
+    "ai_behavioral_fit": 70,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 80,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "General hiring need",
+    "email_guessed": false,
+    "hiring_email": "support@freelancer.com",
+    "email_verified": false,
+    "all_emails": [
+      "support@freelancer.com",
+      "press@freelancer.com"
+    ],
+    "opportunity_score": 30,
+    "company_research": {
+      "name": "Freelancer.com",
+      "legitimacy_score": 40,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [
+        "Freelance platform (may not be full-time)"
+      ],
+      "positive_signals": [],
+      "last_updated": "2026-11-06T00:57:14.324933+00:00"
+    },
+    "company_legitimacy": 40,
+    "company_summary": "1 red flags",
+    "score_adjustment": -3,
+    "cover_letter_path": "",
+    "cover_letter_type": "error",
+    "cover_letter_ai": false,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/Freelancer.com_Virtual Female Assistant Needed \u2013 Data Entry, Web _20261130.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "scan_date": "2026-11-30T01:54:18.930873+00:00"
+  },
+  {
     "title": "Translate and editor for video and photos",
     "company": "Freelancer.com",
     "url": "https://www.freelancer.com/projects/translation/Translate-editor-for-video-photos",
