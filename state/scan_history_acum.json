@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-10-27T18:40:45.665620+00:00",
-    "matched_count": 4,
-    "all_count": 4564,
-    "jobs": [
-      {
-        "title": "Quick 1,000-Word Essay Proofread",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/editing/Quick-Word-Essay-Proofread",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Multilingual Website Localization Proofreading",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/ai-content-editing/Multilingual-Website-Localization",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "English Teacher (Part-Time - Full-Time)",
-        "company": "4level1",
-        "url": "https://eg.linkedin.com/jobs/view/english-teacher-part-time-full-time-at-4level1-4484070909",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "Bulgarian Localization QA Tester / Proofreader",
-        "company": "Welocalize",
-        "url": "https://fr.linkedin.com/jobs/view/bulgarian-localization-qa-tester-proofreader-at-welocalize-4480456212",
-        "score": 100,
-        "category": "Editing",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-10-27T23:43:37.664687+00:00",
     "matched_count": 1,
     "all_count": 4553,
@@ -3234,6 +3195,21 @@
         "url": "https://www.freelancer.com/projects/english-tutoring/NOW-HIRING-ONLINE-ENGLISH-TEACHERS",
         "score": 97,
         "category": "ESL",
+        "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30T01:54:43.077914+00:00",
+    "matched_count": 1,
+    "all_count": 4476,
+    "jobs": [
+      {
+        "title": "Virtual Female Assistant Needed \u2013 Data Entry, Web Research & Admin Support",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/crm/Virtual-Assistant-Needed-Data-Entry",
+        "score": 97,
+        "category": "Admin",
         "source": "freelancer"
       }
     ]
