@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-10-28T18:47:43.255905+00:00",
-    "matched_count": 2,
-    "all_count": 4549,
-    "jobs": [
-      {
-        "title": "Nationwide Real Estate & Auto Contacts Scrape",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/data-scraping/Nationwide-Real-Estate-Auto-Contacts.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Operations Assistant: Organize Tasks & Files",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/asana/Operations-Assistant-Organize-Tasks.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-10-29T00:02:13.071759+00:00",
     "matched_count": 3,
     "all_count": 4545,
@@ -3178,6 +3155,37 @@
         "url": "https://www.freelancer.com/projects/audio-editing/Native-Greek-Audio-Transcription-40844096",
         "score": 97,
         "category": "Admin",
+        "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01T09:24:34.506310+00:00",
+    "matched_count": 3,
+    "all_count": 4311,
+    "jobs": [
+      {
+        "title": "Native speaker review: Arabic, Farsi, Dari, Pashto scripts",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/arabic-translator/Native-speaker-review-Arabic-Farsi.html",
+        "score": 97,
+        "category": "Arabic Translation",
+        "source": "freelancer"
+      },
+      {
+        "title": "Latin American Virtual Assistant Search",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/research/Latin-American-Virtual-Assistant-Search",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Social Media Brand Growth Content",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/video-editing/Social-Media-Brand-Growth-Content",
+        "score": 92,
+        "category": "Editing",
         "source": "freelancer"
       }
     ]
