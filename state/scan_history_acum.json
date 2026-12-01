@@ -1,36 +1,5 @@
 [
   {
-    "date": "2026-10-29T00:02:13.071759+00:00",
-    "matched_count": 3,
-    "all_count": 4545,
-    "jobs": [
-      {
-        "title": "Academic Proofreading: Grammar & Spelling",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/academic-writing/Academic-Proofreading-Grammar-Spelling",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Bookkeeping & Administrative Assistant",
-        "company": "Freelance Latin America",
-        "url": "https://himalayas.app/companies/freelance-latin-america/jobs/bookkeeping-administrative-assistant?utm_source=api",
-        "score": 100,
-        "category": "Admin",
-        "source": "himalayas"
-      },
-      {
-        "title": "Spoken English Tutor",
-        "company": "EnglishReady",
-        "url": "https://in.linkedin.com/jobs/view/spoken-english-tutor-at-englishready-4483841302",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-10-29T11:25:22.651199+00:00",
     "matched_count": 4,
     "all_count": 4487,
@@ -3185,6 +3154,37 @@
         "company": "Freelancer.com",
         "url": "https://www.freelancer.com/projects/video-editing/Social-Media-Brand-Growth-Content",
         "score": 92,
+        "category": "Editing",
+        "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01T23:35:36.472849+00:00",
+    "matched_count": 3,
+    "all_count": 4167,
+    "jobs": [
+      {
+        "title": "Remote CPT-11760 Customer Service Ticket Support & Order Documentation Virtual Assistant at 20four7VA - NoDesk",
+        "company": "Nodesk",
+        "url": "https://nodesk.co/remote-jobs/20four7va-cpt-11760-customer-service-ticket-support-order-documentation-virtual-assistant/",
+        "score": 100,
+        "category": "Admin",
+        "source": "nodesk"
+      },
+      {
+        "title": "Interpreter/Associate Translation Officer: Dinka - Arabic - English",
+        "company": "UNV - United Nations Volunteers",
+        "url": "https://www.impactpool.org/jobs/1250707",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "impactpool"
+      },
+      {
+        "title": "Social Media Content Specialist",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/video-editing/Social-Media-Content-Specialist",
+        "score": 82,
         "category": "Editing",
         "source": "freelancer"
       }
