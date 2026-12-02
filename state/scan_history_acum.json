@@ -1,52 +1,5 @@
 [
   {
-    "date": "2026-10-29T18:57:38.426203+00:00",
-    "matched_count": 5,
-    "all_count": 4529,
-    "jobs": [
-      {
-        "title": "Arabic to English Translator Needed -- 2",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/language-tutoring/Arabic-English-Translator-Needed",
-        "score": 97,
-        "category": "Arabic Translation",
-        "source": "freelancer"
-      },
-      {
-        "title": "About Pages Copywriter",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/seo-writing/About-Pages-Copywriter",
-        "score": 87,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Bilingual SaaS Video Presenter Needed",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/content-creation/Bilingual-SaaS-Video-Presenter-Needed",
-        "score": 82,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "English Teachers (Online - Offline)",
-        "company": "4level1",
-        "url": "https://eg.linkedin.com/jobs/view/english-teachers-online-offline-at-4level1-4484981064",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "English Teachers (Part-Time - Full-Time)",
-        "company": "Private Business",
-        "url": "https://eg.linkedin.com/jobs/view/english-teachers-part-time-full-time-at-private-business-4484973284",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-10-29T23:54:16.971679+00:00",
     "matched_count": 0,
     "all_count": 4528,
@@ -3179,6 +3132,45 @@
         "score": 100,
         "category": "Arabic Translation",
         "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02T16:12:37.848277+00:00",
+    "matched_count": 4,
+    "all_count": 4290,
+    "jobs": [
+      {
+        "title": "Academic Editing for EE Thesis",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/academic-writing/Academic-Editing-for-Thesis",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Professional Proofreading and Editing",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/copy-editing/Professional-Proofreading-Editing",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Engaging IG & FB Content Writer",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/copywriting/Engaging-Content-Writer",
+        "score": 87,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "WordPress Comparison Guide Articles",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/content-writing/WordPress-Comparison-Guide-Articles.html",
+        "score": 82,
+        "category": "Editing",
+        "source": "freelancer"
       }
     ]
   }
