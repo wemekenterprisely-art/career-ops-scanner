@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-10-29T11:25:22.651199+00:00",
-    "matched_count": 4,
-    "all_count": 4487,
-    "jobs": [
-      {
-        "title": "Banking Partnership Pitch Deck Design",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/graphic-design/Banking-Partnership-Pitch-Deck-Design",
-        "score": 92,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Graphics & Video Content Creation",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/video-editing/Graphics-Video-Content-Creation",
-        "score": 67,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Full-Time Online ESL Instructor",
-        "company": "LeadInTop",
-        "url": "https://www.linkedin.com/jobs/view/full-time-online-esl-instructor-at-leadintop-4484791470",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "Hiring Now! Entry-Level English Teacher (ESL) | No Experience Needed",
-        "company": "English 1",
-        "url": "https://ca.linkedin.com/jobs/view/hiring-now%21-entry-level-english-teacher-esl-no-experience-needed-at-english-1-4484776798",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-10-29T18:57:38.426203+00:00",
     "matched_count": 5,
     "all_count": 4529,
@@ -3187,6 +3148,37 @@
         "score": 82,
         "category": "Editing",
         "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02T11:41:46.008151+00:00",
+    "matched_count": 3,
+    "all_count": 4275,
+    "jobs": [
+      {
+        "title": "Grammar Proofreading for High School Essay",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/academic-writing/Grammar-Proofreading-for-High-School",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "TikTok Caption Copywriting",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/social-media-marketing/TikTok-Caption-Copywriting",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Arabic Linguistic Data Annotator",
+        "company": "OWOW",
+        "url": "https://eg.linkedin.com/jobs/view/arabic-linguistic-data-annotator-at-owow-4495134324",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "linkedin"
       }
     ]
   }
