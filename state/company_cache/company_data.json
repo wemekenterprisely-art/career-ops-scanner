@@ -879,5 +879,17 @@
     "red_flags": [],
     "positive_signals": [],
     "last_updated": "2026-12-01T23:34:37.610614+00:00"
+  },
+  "OWOW": {
+    "name": "OWOW",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-02T11:40:37.373104+00:00"
   }
 }
