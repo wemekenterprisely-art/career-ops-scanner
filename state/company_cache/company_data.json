@@ -2,18 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "TEFL UK": {
-    "name": "TEFL UK",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-02T22:14:05.135997+00:00"
-  },
   "Lifted (an Upwork Company)": {
     "name": "Lifted (an Upwork Company)",
     "legitimacy_score": 50,
@@ -891,5 +879,29 @@
       "Listed on major job board"
     ],
     "last_updated": "2026-12-02T11:40:37.373104+00:00"
+  },
+  "HOUSTON PUBLIC SCHOOL DISTRICT": {
+    "name": "HOUSTON PUBLIC SCHOOL DISTRICT",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-03T04:44:00.419563+00:00"
+  },
+  "Notified": {
+    "name": "Notified",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-03T04:44:00.420568+00:00"
   }
 }
