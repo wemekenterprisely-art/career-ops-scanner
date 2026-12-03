@@ -1,36 +1,5 @@
 [
   {
-    "date": "2026-10-30T18:31:37.793670+00:00",
-    "matched_count": 3,
-    "all_count": 4442,
-    "jobs": [
-      {
-        "title": "English Teacher (Remote)",
-        "company": "Mora Health",
-        "url": "https://mx.linkedin.com/jobs/view/english-teacher-remote-at-mora-health-4484861055",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "Remote Online Higher Grades (6-12) English Tutors for US Students| Grades 8-12",
-        "company": "Ruvimo",
-        "url": "https://in.linkedin.com/jobs/view/remote-online-higher-grades-6-12-english-tutors-for-us-students-grades-8-12-at-ruvimo-4483460515",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "Local English Teacher",
-        "company": "I CAN READ Indonesia",
-        "url": "https://id.linkedin.com/jobs/view/local-english-teacher-at-i-can-read-indonesia-4484810880",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-10-30T23:32:40.359285+00:00",
     "matched_count": 0,
     "all_count": 4435,
@@ -3220,6 +3189,53 @@
         "score": 97,
         "category": "Admin",
         "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03T20:33:23.204193+00:00",
+    "matched_count": 5,
+    "all_count": 4292,
+    "jobs": [
+      {
+        "title": "Virtual Assistant for Client Outreach",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/crm/Virtual-Assistant-for-Client-Outreach",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Kannada-English Typing & Data Entry",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/typing/Kannada-English-Typing-Data-Entry",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Automated Word Proofread and PDF Conversion",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/automation/Automated-Word-Proofread-PDF-Conversion",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Natural Indian Beauty Copywriter",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/seo-writing/Natural-Indian-Beauty-Copywriter",
+        "score": 87,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Proofreader",
+        "company": "WPP Production",
+        "url": "https://ar.linkedin.com/jobs/view/proofreader-at-wpp-production-4498194031",
+        "score": 100,
+        "category": "Editing",
+        "source": "linkedin"
       }
     ]
   }
