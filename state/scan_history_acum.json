@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-10-29T23:54:16.971679+00:00",
-    "matched_count": 0,
-    "all_count": 4528,
-    "jobs": []
-  },
-  {
     "date": "2026-10-30T11:19:05.589118+00:00",
     "matched_count": 3,
     "all_count": 4445,
@@ -3170,6 +3164,45 @@
         "url": "https://www.freelancer.com/projects/content-writing/WordPress-Comparison-Guide-Articles.html",
         "score": 82,
         "category": "Editing",
+        "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03T04:45:14.361649+00:00",
+    "matched_count": 4,
+    "all_count": 4294,
+    "jobs": [
+      {
+        "title": "Copywriting Penjualan Website Persuasif",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/seo-writing/Copywriting-Penjualan-Website-Persuasif.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "MNVA High School Multilingual (ESL, EL) Teacher",
+        "company": "HOUSTON PUBLIC SCHOOL DISTRICT",
+        "url": "https://www.linkedin.com/jobs/view/mnva-high-school-multilingual-esl-el-teacher-at-houston-public-school-district-4495421725",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Proofreader",
+        "company": "Notified",
+        "url": "https://ca.linkedin.com/jobs/view/proofreader-at-notified-4497814063",
+        "score": 100,
+        "category": "Editing",
+        "source": "linkedin"
+      },
+      {
+        "title": "Virtual Assistant Email Copywriter $20/hr",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/email-handling/Virtual-Assistant-Email-Copywriter",
+        "score": 97,
+        "category": "Admin",
         "source": "freelancer"
       }
     ]
