@@ -1,36 +1,5 @@
 [
   {
-    "date": "2026-10-30T11:19:05.589118+00:00",
-    "matched_count": 3,
-    "all_count": 4445,
-    "jobs": [
-      {
-        "title": "Personal Portfolio Bio Copywriter",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/article-writing/Personal-Portfolio-Bio-Copywriter",
-        "score": 87,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "English Teacher (Online)",
-        "company": "NovaTova",
-        "url": "https://eg.linkedin.com/jobs/view/english-teacher-online-at-novatova-4482775580",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "Proofreader (Science k-6)",
-        "company": "Cure Organics",
-        "url": "https://in.linkedin.com/jobs/view/proofreader-science-k-6-at-cure-organics-4484818123",
-        "score": 100,
-        "category": "Editing",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-10-30T18:31:37.793670+00:00",
     "matched_count": 3,
     "all_count": 4442,
@@ -3201,6 +3170,53 @@
         "title": "Virtual Assistant Email Copywriter $20/hr",
         "company": "Freelancer.com",
         "url": "https://www.freelancer.com/projects/email-handling/Virtual-Assistant-Email-Copywriter",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03T15:46:06.905706+00:00",
+    "matched_count": 5,
+    "all_count": 4275,
+    "jobs": [
+      {
+        "title": "Virtual Assistant Needed - Data Entry, Research & AI Content",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/ai-content-creation/Virtual-Assistant-Needed-Data-Entry.html",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Phone-First Lead Intake Virtual Assistant",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/customer-service/Phone-First-Lead-Intake-Assistant.html",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Data Entry and Product Spreadsheet Organization",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/google-sheets/Data-Entry-Product-Spreadsheet",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "AI-Powered Document Writer",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/ai-content-creation/Powered-Document-Writer.html",
+        "score": 82,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "India Virtual Assistants & Customer Support",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/customer-service/India-Virtual-Assistants-Customer",
         "score": 97,
         "category": "Admin",
         "source": "freelancer"
