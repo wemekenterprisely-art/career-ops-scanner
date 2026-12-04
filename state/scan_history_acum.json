@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-10-30T23:32:40.359285+00:00",
-    "matched_count": 0,
-    "all_count": 4435,
-    "jobs": []
-  },
-  {
     "date": "2026-10-31T10:48:12.919049+00:00",
     "matched_count": 2,
     "all_count": 4383,
@@ -3235,6 +3229,53 @@
         "url": "https://ar.linkedin.com/jobs/view/proofreader-at-wpp-production-4498194031",
         "score": 100,
         "category": "Editing",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04T05:54:15.243564+00:00",
+    "matched_count": 5,
+    "all_count": 4282,
+    "jobs": [
+      {
+        "title": "Natural Indian Beauty Copywriting",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/seo-writing/Natural-Indian-Beauty-Copywriting-40849700.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Versatile Virtual Assistant For Developer",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/writing/Versatile-Virtual-Assistant-For",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Event and Lifestyle Content Creator",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/photography/Event-Lifestyle-Content-Creator",
+        "score": 87,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Online English Tutor",
+        "company": "4level1",
+        "url": "https://eg.linkedin.com/jobs/view/online-english-tutor-at-4level1-4498151835",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Online ESL Teacher - Latin America",
+        "company": "EF Teach Online",
+        "url": "https://www.linkedin.com/jobs/view/online-esl-teacher-latin-america-at-ef-teach-online-4498151570",
+        "score": 100,
+        "category": "ESL",
         "source": "linkedin"
       }
     ]
