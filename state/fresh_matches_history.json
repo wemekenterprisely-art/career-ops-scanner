@@ -672,6 +672,342 @@
     "scan_date": "2026-12-04T05:53:58.207715+00:00"
   },
   {
+    "title": "English Teachers - Online Adults (Part-Time - Full-Time)",
+    "company": "4level1",
+    "url": "https://eg.linkedin.com/jobs/view/english-teachers-online-adults-part-time-full-time-at-4level1-4496116667",
+    "location": "Remote \u2014 Cairo, Egypt",
+    "posted": "2026-12-04",
+    "description": "Remote (LinkedIn workplace filter). Open the posting for the full description.",
+    "salary": "",
+    "source": "linkedin",
+    "matched_query": "esl teacher online",
+    "postedISO": "2026-12-04T00:00:00",
+    "score": 100,
+    "category": "ESL",
+    "why": [
+      "english teacher tutor instructor language training teaching (title)",
+      "remote-friendly"
+    ],
+    "is_fresh": false,
+    "age_hours": 21.40854769111111,
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 80,
+        "reason": "Requires Arabic-English translation, academic supervision, and language teaching skills"
+      },
+      "experience_match": {
+        "score": 85,
+        "reason": "Direct experience in ESL teaching, academic supervision, and language instruction"
+      },
+      "behavioral_fit": {
+        "score": 90,
+        "reason": "Remote work environment, academic focus, and career goals alignment"
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "Remote and worldwide locations compatible"
+      },
+      "career_alignment": {
+        "score": 90,
+        "reason": "Builds toward academic career and translation/teaching roles"
+      },
+      "overall_score": 86,
+      "verdict": "Strong Fit",
+      "strengths": [
+        "ESL teaching",
+        "Academic supervision",
+        "Remote work"
+      ],
+      "gaps": [
+        "None"
+      ],
+      "recommendation": "Strong fit for the role. Focus on building long-term client relationships and contributing to graduate-level research supervision.",
+      "interview_prep": "1. What is your experience in academic supervision and research guidance? 2. How do you approach legal translation in your work? 3. Can you describe a time when you had to adapt your teaching methods for a diverse student population?",
+      "one_line_summary": "Strong fit for remote ESL teaching and academic supervision role."
+    },
+    "ai_insight": "Strong fit for remote ESL teaching and academic supervision role.",
+    "ai_overall_score": 86,
+    "ai_verdict": "Strong Fit",
+    "ai_strengths": [
+      "ESL teaching",
+      "Academic supervision",
+      "Remote work"
+    ],
+    "ai_gaps": [
+      "None"
+    ],
+    "ai_recommendation": "Strong fit for the role. Focus on building long-term client relationships and contributing to graduate-level research supervision.",
+    "ai_interview_prep": "1. What is your experience in academic supervision and research guidance? 2. How do you approach legal translation in your work? 3. Can you describe a time when you had to adapt your teaching methods for a diverse student population?",
+    "ai_technical_skills": 80,
+    "ai_experience_match": 85,
+    "ai_behavioral_fit": 90,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 90,
+    "is_old_verified": true,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "Needs ESL teacher, likely understaffed",
+    "email_guessed": true,
+    "hiring_email": "careers@eg.linkedin.com",
+    "email_verified": false,
+    "all_emails": [
+      "careers@eg.linkedin.com",
+      "hr@eg.linkedin.com",
+      "jobs@eg.linkedin.com"
+    ],
+    "opportunity_score": 30,
+    "company_research": {
+      "name": "4level1",
+      "legitimacy_score": 60,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [],
+      "positive_signals": [
+        "Listed on major job board"
+      ],
+      "last_updated": "2026-11-19T01:52:36.662225+00:00"
+    },
+    "company_legitimacy": 60,
+    "company_summary": "1 positive signals",
+    "score_adjustment": 2,
+    "ai_cover_letter_content": {
+      "opening": "I am writing to express my interest in the position of English Teachers - Online Adults (Part-Time - Full-Time) at 4level1. My qualifications and experience perfectly align with the requirements, specifically the skills in Academic Supervision & Research Guidance, Academic Editing & Thesis Review, and Online & In-person Teaching. I am highly motivated to contribute to the team and make a significant impact.",
+      "experience": "In my role at Anwar Al-Hayat School for Private Education, I supervised ESL classes and provided academic guidance and editing services for students' essays. I also served as a partner at Al-Safwa Smart School for Private Education, where I taught English and conducted research projects.",
+      "skills": "My skills include academic supervision and research guidance, academic editing and thesis review, thesis writing and development, ESL/EFL instruction, online and in-person teaching, curriculum development, bidirectional translation, and expertise in Microsoft Office Suite, Adobe Photoshop, SPSS statistical analysis, and legal translation.",
+      "closing": "I am excited about the opportunity to join 4level1 and contribute to your online adult English teaching program. I am available for an interview at your convenience and look forward to discussing how my skills and experience can benefit your team. Thank you for considering my application. "
+    },
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/4level1_English Teachers - Online Adults (Part-Time - Full_20261204.pdf",
+    "cover_letter_type": "teaching",
+    "cover_letter_ai": true,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/4level1_English Teachers - Online Adults (Part-Time - Full_20261204.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "scan_date": "2026-12-04T21:26:27.581981+00:00"
+  },
+  {
+    "title": "Hiring for 2027- Entry-Level English Teacher",
+    "company": "English 1",
+    "url": "https://ca.linkedin.com/jobs/view/hiring-for-2027-entry-level-english-teacher-at-english-1-4498547522",
+    "location": "Remote \u2014 London, Ontario, Canada",
+    "posted": "2026-12-04",
+    "description": "Remote (LinkedIn workplace filter). Open the posting for the full description.",
+    "salary": "",
+    "source": "linkedin",
+    "matched_query": "esl teacher online",
+    "postedISO": "2026-12-04T00:00:00",
+    "score": 100,
+    "category": "ESL",
+    "why": [
+      "english teacher tutor instructor language training teaching (title)",
+      "remote-friendly"
+    ],
+    "is_fresh": false,
+    "age_hours": 21.40854793638889,
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 90,
+        "reason": "Job requires ESL teaching, academic supervision, and legal translation, which aligns with the candidate's skills and experience."
+      },
+      "experience_match": {
+        "score": 85,
+        "reason": "Candidate has experience in ESL teaching, academic supervision, and legal translation, which is relevant to the job."
+      },
+      "behavioral_fit": {
+        "score": 90,
+        "reason": "Remote work, flexible schedule, and academic environment align well with the candidate's skills and career goals."
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "Remote work is compatible with the candidate's skills and goals."
+      },
+      "career_alignment": {
+        "score": 90,
+        "reason": "The job aligns with the candidate's career goals of building a long-term client relationship in academic services and contributing to graduate-level research supervision."
+      },
+      "overall_score": 88,
+      "verdict": "Strong Fit",
+      "strengths": [
+        "ESL teaching",
+        "Academic supervision",
+        "Legal translation"
+      ],
+      "gaps": [
+        "None"
+      ],
+      "recommendation": "The candidate is well-suited for the role due to their extensive experience in ESL teaching, academic supervision, and legal translation, which are directly relevant to the job requirements. The remote work environment is also a strong match for the candidate's preferred lifestyle. The candidate's strong skills and career goals make this a strong fit for the position.",
+      "interview_prep": "1. Can you discuss your experience in academic supervision and research guidance? 2. How do you approach legal translation in your work? 3. What is your experience with data analysis using SPSS?",
+      "one_line_summary": "Strong fit for the remote English teaching role due to extensive experience in ESL teaching, academic supervision, and legal translation."
+    },
+    "ai_insight": "Strong fit for the remote English teaching role due to extensive experience in ESL teaching, academic supervision, and legal translation.",
+    "ai_overall_score": 88,
+    "ai_verdict": "Strong Fit",
+    "ai_strengths": [
+      "ESL teaching",
+      "Academic supervision",
+      "Legal translation"
+    ],
+    "ai_gaps": [
+      "None"
+    ],
+    "ai_recommendation": "The candidate is well-suited for the role due to their extensive experience in ESL teaching, academic supervision, and legal translation, which are directly relevant to the job requirements. The remote work environment is also a strong match for the candidate's preferred lifestyle. The candidate's strong skills and career goals make this a strong fit for the position.",
+    "ai_interview_prep": "1. Can you discuss your experience in academic supervision and research guidance? 2. How do you approach legal translation in your work? 3. What is your experience with data analysis using SPSS?",
+    "ai_technical_skills": 90,
+    "ai_experience_match": 85,
+    "ai_behavioral_fit": 90,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 90,
+    "is_old_verified": true,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "Needs ESL teacher, likely understaffed",
+    "email_guessed": true,
+    "hiring_email": "careers@ca.linkedin.com",
+    "email_verified": false,
+    "all_emails": [
+      "careers@ca.linkedin.com",
+      "hr@ca.linkedin.com",
+      "jobs@ca.linkedin.com"
+    ],
+    "opportunity_score": 30,
+    "company_research": {
+      "name": "English 1",
+      "legitimacy_score": 60,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [],
+      "positive_signals": [
+        "Listed on major job board"
+      ],
+      "last_updated": "2026-11-15T19:22:25.517256+00:00"
+    },
+    "company_legitimacy": 60,
+    "company_summary": "1 positive signals",
+    "score_adjustment": 2,
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/English 1_Hiring for 2027- Entry-Level English Teacher_20261204.pdf",
+    "cover_letter_type": "teaching",
+    "cover_letter_ai": false,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/English 1_Hiring for 2027- Entry-Level English Teacher_20261204.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "scan_date": "2026-12-04T21:26:27.581981+00:00"
+  },
+  {
+    "title": "Hiring for 2027- Entry-Level English Teacher",
+    "company": "English 1",
+    "url": "https://ca.linkedin.com/jobs/view/hiring-for-2027-entry-level-english-teacher-at-english-1-4498549429",
+    "location": "Remote \u2014 Waterloo, Ontario, Canada",
+    "posted": "2026-12-04",
+    "description": "Remote (LinkedIn workplace filter). Open the posting for the full description.",
+    "salary": "",
+    "source": "linkedin",
+    "matched_query": "esl teacher online",
+    "postedISO": "2026-12-04T00:00:00",
+    "score": 100,
+    "category": "ESL",
+    "why": [
+      "english teacher tutor instructor language training teaching (title)",
+      "remote-friendly"
+    ],
+    "is_fresh": false,
+    "age_hours": 21.408548008055554,
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 95,
+        "reason": "Matches translation, ESL teaching, and academic supervision."
+      },
+      "experience_match": {
+        "score": 85,
+        "reason": "Related experience in language services and academic supervision."
+      },
+      "behavioral_fit": {
+        "score": 80,
+        "reason": "Remote, flexible, and academic environment."
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "Remote, worldwide, and compatible."
+      },
+      "career_alignment": {
+        "score": 90,
+        "reason": "Builds toward translation/teaching/academic career."
+      },
+      "overall_score": 88,
+      "verdict": "Strong Fit",
+      "strengths": [
+        "ESL teaching",
+        "Academic supervision",
+        "Remote work"
+      ],
+      "gaps": [
+        "None"
+      ],
+      "recommendation": "Ideal candidate for a remote ESL teacher position.",
+      "interview_prep": "1. What is your experience in academic supervision and research guidance? 2. How do you approach language translation and editing? 3. Can you describe a time when you had to prepare and defend a viva?",
+      "one_line_summary": "Strong fit for remote ESL teaching position."
+    },
+    "ai_insight": "Strong fit for remote ESL teaching position.",
+    "ai_overall_score": 88,
+    "ai_verdict": "Strong Fit",
+    "ai_strengths": [
+      "ESL teaching",
+      "Academic supervision",
+      "Remote work"
+    ],
+    "ai_gaps": [
+      "None"
+    ],
+    "ai_recommendation": "Ideal candidate for a remote ESL teacher position.",
+    "ai_interview_prep": "1. What is your experience in academic supervision and research guidance? 2. How do you approach language translation and editing? 3. Can you describe a time when you had to prepare and defend a viva?",
+    "ai_technical_skills": 95,
+    "ai_experience_match": 85,
+    "ai_behavioral_fit": 80,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 90,
+    "is_old_verified": true,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "Needs ESL teacher, likely understaffed",
+    "email_guessed": true,
+    "hiring_email": "careers@ca.linkedin.com",
+    "email_verified": false,
+    "all_emails": [
+      "careers@ca.linkedin.com",
+      "hr@ca.linkedin.com",
+      "jobs@ca.linkedin.com"
+    ],
+    "opportunity_score": 30,
+    "company_research": {
+      "name": "English 1",
+      "legitimacy_score": 60,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [],
+      "positive_signals": [
+        "Listed on major job board"
+      ],
+      "last_updated": "2026-11-15T19:22:25.517256+00:00"
+    },
+    "company_legitimacy": 60,
+    "company_summary": "1 positive signals",
+    "score_adjustment": 2,
+    "ai_cover_letter_content": {
+      "opening": "As an eager English teacher looking forward to contributing to the dynamic growth of English 1, I am excited to apply for the entry-level position of English Teacher. The emphasis on online and in-person teaching methods is a significant aspect that aligns with my professional experience, especially at Anwar Al-Hayat School, where I have successfully developed and implemented innovative teaching strategies.",
+      "experience": "My educational background in Applied Linguistics and English Language, coupled with my experience as an ESL teacher and supervisor, positions me perfectly for this role. At the Higher Institute of Science and Technology, I led academic supervision and research guidance, ensuring that students met high academic standards. At Al-Safwa Smart School, I supervised the development of curriculums and provided academic editing and thesis review services, further honing my expertise in academic writing and research.",
+      "skills": "My skills in academic supervision and research guidance, academic editing and thesis review, thesis writing and development, and instructional techniques make me an ideal candidate for this position. I am proficient in using Microsoft Office Suite, Adobe Photoshop, and SPSS statistical analysis, and I have strong Arabic-English bidirectional translation skills, which are crucial for effective communication in the multicultural environment of an international school.",
+      "closing": "I am keen on contributing to the mission of English 1 and am eager to discuss how my skills and experience can further enhance the educational outcomes of the students. Please feel free to schedule a call to learn more about my qualifications and discuss how I can best serve your school. Thank you for considering my application."
+    },
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/English 1_Hiring for 2027- Entry-Level English Teacher_20261204.pdf",
+    "cover_letter_type": "teaching",
+    "cover_letter_ai": true,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/English 1_Hiring for 2027- Entry-Level English Teacher_20261204.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "scan_date": "2026-12-04T21:26:27.581981+00:00"
+  },
+  {
     "title": "Grammar Proofreading for High School Essay",
     "company": "Freelancer.com",
     "url": "https://www.freelancer.com/projects/academic-writing/Grammar-Proofreading-for-High-School",
@@ -2291,6 +2627,122 @@
     "interview_prep_generated": true,
     "interview_question_count": 12,
     "scan_date": "2026-12-04T05:53:58.207715+00:00"
+  },
+  {
+    "title": "Looking for High-Rank Gamer (Virtual Assistant) \u2014 CS2 / LoL / Dota 2 Only (6\u201310 Hrs/Day)",
+    "company": "Freelancer.com",
+    "url": "https://www.freelancer.com/projects/video-editing/Looking-for-High-Rank-Gamer",
+    "location": "Remote (Worldwide)",
+    "posted": "2026-12-04T14:59:56+00:00",
+    "description": "Looking for High-Rank Gamer (Virtual Assistant) \u2014 CS2 / LoL / Dota 2 Only (6\u201310 Hrs/Day, Rank Proof Required) Hello, I am looking for a high-rank competitive gamer to work as a full-time remote Virtual Assistant for 6 to 10 hours every day. This is a stable, long-term full-time position with consistent daily hours and reliable monthly pay. I specifically want to hire a high-rank gamer because reaching top tiers takes strong focus, fast learning, and quick execution. \u200bYour daily tasks will include editing short-form and long-form videos (Premiere Pro, CapCut, DaVinci Resolve, etc.), finding viral topics and content ideas, and collecting online data through web scraping and research. You do not need to be an expert programmer, as long as you have basic to intermediate video editing skills and can learn new scraping tools quickly. \u200bTo apply, you must be a high-rank player in Counter-Strike 2 (CS2), League of Legends (LoL), or Dota 2\u2014such as Faceit Level 10 or high Premier rating in CS2, Master / Grandmaster / Challenger in LoL, or Divine / Immortal in Dota 2. You must verify both your rank and account ownership (for example, by sending a screenshot of your in-game profile with a verification code in your status message or lobby chat). Applications without clear rank proof will be ignored. \u200bIf you meet these requirements, please message me with proof of your CS2, LoL, or Dota 2 rank, a short summary of your video editing and research or scraping experience, and your daily available hours with your timezone and expected monthly salary.",
+    "salary": "2.0-8.0 USD",
+    "source": "freelancer",
+    "postedISO": "2026-12-04T14:59:56+00:00",
+    "score": 97,
+    "category": "Admin",
+    "why": [
+      "virtual assistant administrative assistant admin assistant executive assistant (title+description)",
+      "remote-friendly"
+    ],
+    "is_fresh": true,
+    "age_hours": 6.409675973888889,
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 40,
+        "reason": "Requires basic video editing skills and some programming knowledge, but not engineering or development"
+      },
+      "experience_match": {
+        "score": 50,
+        "reason": "Has experience in ESL teaching and academic supervision, but not in the specific job's technical requirements"
+      },
+      "behavioral_fit": {
+        "score": 60,
+        "reason": "Remote work environment, flexible schedule, and academic focus, but requires some adjustment to the job's specific technical skills"
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "Remote, worldwide, and compatible with the job's requirements"
+      },
+      "career_alignment": {
+        "score": 60,
+        "reason": "Builds toward translation/teaching/academic career, but requires some adaptation to the job's specific technical skills"
+      },
+      "overall_score": 39,
+      "verdict": "Poor Fit",
+      "strengths": [
+        "ESL/EFL instruction",
+        "Academic supervision",
+        "Remote work"
+      ],
+      "gaps": [
+        "Basic programming skills",
+        "Advanced video editing skills"
+      ],
+      "recommendation": "The candidate has strong skills in ESL/EFL instruction and academic supervision, but may need to adapt to the job's specific technical requirements. A remote work environment and academic focus align well with the career goals.",
+      "interview_prep": "1. What is your experience in ESL/EFL instruction and academic supervision? 2. How do you approach translating legal documents? 3. Can you describe a time when you had to manage a large-scale research project?",
+      "one_line_summary": "Waleed Ballag has strong skills in ESL/EFL instruction and academic supervision, but may need to adapt to the job's specific technical requirements.",
+      "_rules_applied": [
+        "engineering cap (<40)"
+      ]
+    },
+    "ai_insight": "Waleed Ballag has strong skills in ESL/EFL instruction and academic supervision, but may need to adapt to the job's specific technical requirements.",
+    "ai_overall_score": 39,
+    "ai_verdict": "Poor Fit",
+    "ai_strengths": [
+      "ESL/EFL instruction",
+      "Academic supervision",
+      "Remote work"
+    ],
+    "ai_gaps": [
+      "Basic programming skills",
+      "Advanced video editing skills"
+    ],
+    "ai_recommendation": "The candidate has strong skills in ESL/EFL instruction and academic supervision, but may need to adapt to the job's specific technical requirements. A remote work environment and academic focus align well with the career goals.",
+    "ai_interview_prep": "1. What is your experience in ESL/EFL instruction and academic supervision? 2. How do you approach translating legal documents? 3. Can you describe a time when you had to manage a large-scale research project?",
+    "ai_technical_skills": 40,
+    "ai_experience_match": 50,
+    "ai_behavioral_fit": 60,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 60,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "General hiring need",
+    "email_guessed": false,
+    "hiring_email": "support@freelancer.com",
+    "email_verified": false,
+    "all_emails": [
+      "support@freelancer.com",
+      "press@freelancer.com"
+    ],
+    "opportunity_score": 30,
+    "company_research": {
+      "name": "Freelancer.com",
+      "legitimacy_score": 40,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [
+        "Freelance platform (may not be full-time)"
+      ],
+      "positive_signals": [],
+      "last_updated": "2026-11-06T00:57:14.324933+00:00"
+    },
+    "company_legitimacy": 40,
+    "company_summary": "1 red flags",
+    "score_adjustment": -3,
+    "ai_cover_letter_content": {
+      "opening": "Hello, I am Mr. Waleed Ballag, a highly skilled ESL teacher and academic professional with a MA in Applied Linguistics and a BA in English Language. I am excited to apply for the Looking for High-Rank Gamer (Virtual Assistant) \u2014 CS2 / LoL / Dota 2 Only (6\u201310 Hrs/Day) position at Freelancer.com. This role aligns perfectly with my skills and experience, particularly in academic supervision, research guidance, and teaching, which are crucial for a high-rank gamer. I am eager to contribute my expertise in the field of language and academic instruction, ensuring that my daily tasks will be as productive and efficient as they are enjoyable for a high-rank gamer.",
+      "experience": "My experience as an ESL Teacher & Secondary Supervisor at Higher Institute of Science and Technology and ESL Teacher & Partner at Al-Safwa Smart School for Private Education has equipped me with the necessary skills and knowledge to effectively work as a Virtual Assistant. My experience in ESL/EFL instruction, online and in-person teaching, and curriculum development are directly applicable to the requirements of this position.",
+      "skills": "My skills in Academic Supervision & Research Guidance, Academic Editing & Thesis Review, Thesis Writing & Development, ESL/EFL Instruction, Online & In-person Teaching, Curriculum Development, Arabic-English Bidirectional Translation, Academic Translation, Legal Translation, Microsoft Office Suite (Expert), Adobe Photoshop, SPSS Statistical Analysis, and the ability to translate between Arabic and English native fluently are all essential for the role.",
+      "closing": "I am available to interview and contribute my skills and enthusiasm to the Looking for High-Rank Gamer position. Thank you for considering my application. I look forward to the opportunity to discuss how I can bring my qualifications and passion for language learning to Freelancer.com's team."
+    },
+    "cover_letter_path": "",
+    "cover_letter_type": "error",
+    "cover_letter_ai": false,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/Freelancer.com_Looking for High-Rank Gamer (Virtual Assistant) \u2014 _20261204.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "scan_date": "2026-12-04T21:26:27.581981+00:00"
   },
   {
     "title": "Engaging IG & FB Content Writer",
