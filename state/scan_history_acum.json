@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-10-31T10:48:12.919049+00:00",
-    "matched_count": 2,
-    "all_count": 4383,
-    "jobs": [
-      {
-        "title": "Transcribe Handwritten Notes with Formatting",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/copy-editing/Transcribe-Handwritten-Notes-with.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Personal Letter Grammar Proofreading",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/microsoft-word/Personal-Letter-Grammar-Proofreading",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-10-31T17:36:00.135193+00:00",
     "matched_count": 3,
     "all_count": 4379,
@@ -3274,6 +3251,45 @@
         "title": "Online ESL Teacher - Latin America",
         "company": "EF Teach Online",
         "url": "https://www.linkedin.com/jobs/view/online-esl-teacher-latin-america-at-ef-teach-online-4498151570",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04T21:26:40.661762+00:00",
+    "matched_count": 4,
+    "all_count": 4305,
+    "jobs": [
+      {
+        "title": "Looking for High-Rank Gamer (Virtual Assistant) \u2014 CS2 / LoL / Dota 2 Only (6\u201310 Hrs/Day)",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/video-editing/Looking-for-High-Rank-Gamer",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "English Teachers - Online Adults (Part-Time - Full-Time)",
+        "company": "4level1",
+        "url": "https://eg.linkedin.com/jobs/view/english-teachers-online-adults-part-time-full-time-at-4level1-4496116667",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Hiring for 2027- Entry-Level English Teacher",
+        "company": "English 1",
+        "url": "https://ca.linkedin.com/jobs/view/hiring-for-2027-entry-level-english-teacher-at-english-1-4498547522",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Hiring for 2027- Entry-Level English Teacher",
+        "company": "English 1",
+        "url": "https://ca.linkedin.com/jobs/view/hiring-for-2027-entry-level-english-teacher-at-english-1-4498549429",
         "score": 100,
         "category": "ESL",
         "source": "linkedin"
