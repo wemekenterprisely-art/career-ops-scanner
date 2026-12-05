@@ -2,30 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "ALOIS Solutions": {
-    "name": "ALOIS Solutions",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-05T20:39:49.556164+00:00"
-  },
-  "Recro.Hive": {
-    "name": "Recro.Hive",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-05T20:39:49.557566+00:00"
-  },
   "Freelancer.com": {
     "name": "Freelancer.com",
     "legitimacy_score": 40,
@@ -869,5 +845,17 @@
       "Listed on major job board"
     ],
     "last_updated": "2026-12-04T05:52:49.403792+00:00"
+  },
+  "College of DuPage": {
+    "name": "College of DuPage",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-05T21:15:39.112784+00:00"
   }
 }
