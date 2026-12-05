@@ -2,17 +2,12 @@
   "sources": {
     "greenhouse": {
       "first_seen": "2026-09-05",
-      "total_fetched": 1026296,
+      "total_fetched": 1029782,
       "total_matches": 6,
       "last_active": "2026-12-05",
-      "consecutive_empty": 135,
+      "consecutive_empty": 136,
       "status": "inactive",
       "daily_stats": [
-        {
-          "date": "2026-11-24",
-          "fetched": 3612,
-          "matches": 0
-        },
         {
           "date": "2026-11-24",
           "fetched": 3608,
@@ -156,6 +151,11 @@
         {
           "date": "2026-12-05",
           "fetched": 3485,
+          "matches": 0
+        },
+        {
+          "date": "2026-12-05",
+          "fetched": 3486,
           "matches": 0
         }
       ]
@@ -322,17 +322,12 @@
     },
     "remotive": {
       "first_seen": "2026-09-05",
-      "total_fetched": 4620,
+      "total_fetched": 4635,
       "total_matches": 0,
       "last_active": "2026-12-05",
-      "consecutive_empty": 285,
+      "consecutive_empty": 286,
       "status": "inactive",
       "daily_stats": [
-        {
-          "date": "2026-11-24",
-          "fetched": 15,
-          "matches": 0
-        },
         {
           "date": "2026-11-24",
           "fetched": 15,
@@ -477,22 +472,22 @@
           "date": "2026-12-05",
           "fetched": 16,
           "matches": 0
+        },
+        {
+          "date": "2026-12-05",
+          "fetched": 15,
+          "matches": 0
         }
       ]
     },
     "remoteok": {
       "first_seen": "2026-09-05",
-      "total_fetched": 28637,
+      "total_fetched": 28736,
       "total_matches": 1,
       "last_active": "2026-12-05",
-      "consecutive_empty": 284,
+      "consecutive_empty": 285,
       "status": "inactive",
       "daily_stats": [
-        {
-          "date": "2026-11-24",
-          "fetched": 100,
-          "matches": 0
-        },
         {
           "date": "2026-11-24",
           "fetched": 100,
@@ -637,22 +632,22 @@
           "date": "2026-12-05",
           "fetched": 99,
           "matches": 0
+        },
+        {
+          "date": "2026-12-05",
+          "fetched": 99,
+          "matches": 0
         }
       ]
     },
     "weworkremotely": {
       "first_seen": "2026-09-05",
-      "total_fetched": 27966,
+      "total_fetched": 28066,
       "total_matches": 12,
       "last_active": "2026-12-05",
-      "consecutive_empty": 31,
+      "consecutive_empty": 32,
       "status": "inactive",
       "daily_stats": [
-        {
-          "date": "2026-11-24",
-          "fetched": 100,
-          "matches": 0
-        },
         {
           "date": "2026-11-24",
           "fetched": 100,
@@ -797,22 +792,22 @@
           "date": "2026-12-05",
           "fetched": 100,
           "matches": 0
+        },
+        {
+          "date": "2026-12-05",
+          "fetched": 100,
+          "matches": 0
         }
       ]
     },
     "jobicy": {
       "first_seen": "2026-09-05",
-      "total_fetched": 49611,
+      "total_fetched": 49766,
       "total_matches": 8,
       "last_active": "2026-12-05",
-      "consecutive_empty": 61,
+      "consecutive_empty": 62,
       "status": "inactive",
       "daily_stats": [
-        {
-          "date": "2026-11-24",
-          "fetched": 32,
-          "matches": 0
-        },
         {
           "date": "2026-11-24",
           "fetched": 121,
@@ -957,15 +952,20 @@
           "date": "2026-12-05",
           "fetched": 144,
           "matches": 0
+        },
+        {
+          "date": "2026-12-05",
+          "fetched": 155,
+          "matches": 0
         }
       ]
     },
     "nodesk": {
       "first_seen": "2026-09-05",
-      "total_fetched": 11360,
+      "total_fetched": 11400,
       "total_matches": 1,
       "last_active": "2026-12-05",
-      "consecutive_empty": 280,
+      "consecutive_empty": 281,
       "status": "inactive",
       "daily_stats": [
         {
@@ -974,11 +974,6 @@
           "matches": 0
         },
         {
-          "date": "2026-11-24",
-          "fetched": 40,
-          "matches": 0
-        },
-        {
           "date": "2026-11-25",
           "fetched": 40,
           "matches": 0
@@ -1110,6 +1105,11 @@
         },
         {
           "date": "2026-12-04",
+          "fetched": 40,
+          "matches": 0
+        },
+        {
+          "date": "2026-12-05",
           "fetched": 40,
           "matches": 0
         },
@@ -1122,10 +1122,10 @@
     },
     "justremote": {
       "first_seen": "2026-09-05",
-      "total_fetched": 578,
+      "total_fetched": 580,
       "total_matches": 0,
       "last_active": "2026-12-05",
-      "consecutive_empty": 285,
+      "consecutive_empty": 286,
       "status": "inactive",
       "daily_stats": [
         {
@@ -1134,11 +1134,6 @@
           "matches": 0
         },
         {
-          "date": "2026-11-24",
-          "fetched": 2,
-          "matches": 0
-        },
-        {
           "date": "2026-11-25",
           "fetched": 2,
           "matches": 0
@@ -1270,6 +1265,11 @@
         },
         {
           "date": "2026-12-04",
+          "fetched": 2,
+          "matches": 0
+        },
+        {
+          "date": "2026-12-05",
           "fetched": 2,
           "matches": 0
         },
@@ -1282,17 +1282,12 @@
     },
     "himalayas": {
       "first_seen": "2026-09-05",
-      "total_fetched": 5780,
+      "total_fetched": 5800,
       "total_matches": 55,
       "last_active": "2026-12-05",
-      "consecutive_empty": 4,
+      "consecutive_empty": 5,
       "status": "active",
       "daily_stats": [
-        {
-          "date": "2026-11-24",
-          "fetched": 20,
-          "matches": 0
-        },
         {
           "date": "2026-11-24",
           "fetched": 20,
@@ -1437,22 +1432,22 @@
           "date": "2026-12-05",
           "fetched": 20,
           "matches": 0
+        },
+        {
+          "date": "2026-12-05",
+          "fetched": 20,
+          "matches": 0
         }
       ]
     },
     "freelancer": {
       "first_seen": "2026-09-05",
-      "total_fetched": 27740,
-      "total_matches": 1086,
+      "total_fetched": 27843,
+      "total_matches": 1091,
       "last_active": "2026-12-05",
       "consecutive_empty": 0,
       "status": "active",
       "daily_stats": [
-        {
-          "date": "2026-11-24",
-          "fetched": 104,
-          "matches": 6
-        },
         {
           "date": "2026-11-24",
           "fetched": 100,
@@ -1597,6 +1592,11 @@
           "date": "2026-12-05",
           "fetched": 103,
           "matches": 4
+        },
+        {
+          "date": "2026-12-05",
+          "fetched": 103,
+          "matches": 5
         }
       ]
     },
@@ -1867,10 +1867,10 @@
     },
     "gotranscript": {
       "first_seen": "2026-09-05",
-      "total_fetched": 564,
+      "total_fetched": 566,
       "total_matches": 2,
       "last_active": "2026-12-05",
-      "consecutive_empty": 281,
+      "consecutive_empty": 282,
       "status": "inactive",
       "daily_stats": [
         {
@@ -1879,11 +1879,6 @@
           "matches": 0
         },
         {
-          "date": "2026-11-24",
-          "fetched": 2,
-          "matches": 0
-        },
-        {
           "date": "2026-11-25",
           "fetched": 2,
           "matches": 0
@@ -2015,6 +2010,11 @@
         },
         {
           "date": "2026-12-04",
+          "fetched": 2,
+          "matches": 0
+        },
+        {
+          "date": "2026-12-05",
           "fetched": 2,
           "matches": 0
         },
@@ -2277,17 +2277,12 @@
     },
     "workingnomads": {
       "first_seen": "2026-09-06",
-      "total_fetched": 11692,
+      "total_fetched": 11729,
       "total_matches": 1,
       "last_active": "2026-12-05",
-      "consecutive_empty": 213,
+      "consecutive_empty": 214,
       "status": "inactive",
       "daily_stats": [
-        {
-          "date": "2026-11-24",
-          "fetched": 37,
-          "matches": 0
-        },
         {
           "date": "2026-11-24",
           "fetched": 37,
@@ -2431,6 +2426,11 @@
         {
           "date": "2026-12-05",
           "fetched": 38,
+          "matches": 0
+        },
+        {
+          "date": "2026-12-05",
+          "fetched": 37,
           "matches": 0
         }
       ]
@@ -2597,17 +2597,12 @@
     },
     "impactpool": {
       "first_seen": "2026-09-06",
-      "total_fetched": 15667,
+      "total_fetched": 15737,
       "total_matches": 0,
       "last_active": "2026-12-05",
-      "consecutive_empty": 250,
+      "consecutive_empty": 251,
       "status": "inactive",
       "daily_stats": [
-        {
-          "date": "2026-11-24",
-          "fetched": 61,
-          "matches": 0
-        },
         {
           "date": "2026-11-24",
           "fetched": 61,
@@ -2752,24 +2747,24 @@
           "date": "2026-12-05",
           "fetched": 68,
           "matches": 0
+        },
+        {
+          "date": "2026-12-05",
+          "fetched": 70,
+          "matches": 0
         }
       ]
     },
     "ashby": {
       "first_seen": "2026-09-06",
-      "total_fetched": 28671,
+      "total_fetched": 28773,
       "total_matches": 0,
       "last_active": "2026-12-05",
-      "consecutive_empty": 270,
+      "consecutive_empty": 271,
       "status": "inactive",
       "daily_stats": [
         {
           "date": "2026-11-24",
-          "fetched": 109,
-          "matches": 0
-        },
-        {
-          "date": "2026-11-24",
           "fetched": 108,
           "matches": 0
         },
@@ -2905,6 +2900,11 @@
         },
         {
           "date": "2026-12-04",
+          "fetched": 102,
+          "matches": 0
+        },
+        {
+          "date": "2026-12-05",
           "fetched": 102,
           "matches": 0
         },
@@ -2917,17 +2917,12 @@
     },
     "workable": {
       "first_seen": "2026-09-06",
-      "total_fetched": 3787,
+      "total_fetched": 3793,
       "total_matches": 0,
       "last_active": "2026-12-05",
-      "consecutive_empty": 269,
+      "consecutive_empty": 270,
       "status": "inactive",
       "daily_stats": [
-        {
-          "date": "2026-11-24",
-          "fetched": 8,
-          "matches": 0
-        },
         {
           "date": "2026-11-24",
           "fetched": 8,
@@ -3072,15 +3067,20 @@
           "date": "2026-12-05",
           "fetched": 6,
           "matches": 0
+        },
+        {
+          "date": "2026-12-05",
+          "fetched": 6,
+          "matches": 0
         }
       ]
     },
     "smartrecruiters": {
       "first_seen": "2026-09-06",
-      "total_fetched": 3802,
+      "total_fetched": 3818,
       "total_matches": 0,
       "last_active": "2026-12-05",
-      "consecutive_empty": 270,
+      "consecutive_empty": 271,
       "status": "inactive",
       "daily_stats": [
         {
@@ -3089,11 +3089,6 @@
           "matches": 0
         },
         {
-          "date": "2026-11-24",
-          "fetched": 16,
-          "matches": 0
-        },
-        {
           "date": "2026-11-25",
           "fetched": 16,
           "matches": 0
@@ -3225,6 +3220,11 @@
         },
         {
           "date": "2026-12-04",
+          "fetched": 16,
+          "matches": 0
+        },
+        {
+          "date": "2026-12-05",
           "fetched": 16,
           "matches": 0
         },
@@ -3397,10 +3397,10 @@
     },
     "hirelatam": {
       "first_seen": "2026-09-15",
-      "total_fetched": 378,
+      "total_fetched": 384,
       "total_matches": 0,
       "last_active": "2026-12-05",
-      "consecutive_empty": 63,
+      "consecutive_empty": 64,
       "status": "inactive",
       "daily_stats": [
         {
@@ -3409,11 +3409,6 @@
           "matches": 0
         },
         {
-          "date": "2026-11-24",
-          "fetched": 6,
-          "matches": 0
-        },
-        {
           "date": "2026-11-25",
           "fetched": 6,
           "matches": 0
@@ -3545,6 +3540,11 @@
         },
         {
           "date": "2026-12-04",
+          "fetched": 6,
+          "matches": 0
+        },
+        {
+          "date": "2026-12-05",
           "fetched": 6,
           "matches": 0
         },
@@ -3557,17 +3557,12 @@
     },
     "jobspresso": {
       "first_seen": "2026-10-23",
-      "total_fetched": 2860,
+      "total_fetched": 2900,
       "total_matches": 0,
       "last_active": "2026-12-05",
-      "consecutive_empty": 114,
+      "consecutive_empty": 115,
       "status": "inactive",
       "daily_stats": [
-        {
-          "date": "2026-11-23",
-          "fetched": 40,
-          "matches": 0
-        },
         {
           "date": "2026-11-24",
           "fetched": 40,
@@ -3712,10 +3707,15 @@
           "date": "2026-12-05",
           "fetched": 40,
           "matches": 0
+        },
+        {
+          "date": "2026-12-05",
+          "fetched": 40,
+          "matches": 0
         }
       ]
     }
   },
   "discoveries": [],
-  "last_cleanup": "2026-12-05T02:25:39.919041+00:00"
+  "last_cleanup": "2026-12-05T14:05:59.579027+00:00"
 }
