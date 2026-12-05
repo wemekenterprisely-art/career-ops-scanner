@@ -1,36 +1,5 @@
 [
   {
-    "date": "2026-11-01T11:47:44.038368+00:00",
-    "matched_count": 3,
-    "all_count": 4339,
-    "jobs": [
-      {
-        "title": "virtual assistant for admin tasks",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/administrative-support/virtual-assistant-for-admin-tasks-40796994",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Proofread English Word Document",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/microsoft-word/Proofread-English-Word-Document",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Instagram Content Creator for Growth",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/content-creation/Instagram-Content-Creator-for-Growth",
-        "score": 87,
-        "category": "Editing",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-01T18:24:00.161563+00:00",
     "matched_count": 3,
     "all_count": 4361,
@@ -3269,6 +3238,45 @@
         "score": 87,
         "category": "Editing",
         "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05T21:17:00.999744+00:00",
+    "matched_count": 4,
+    "all_count": 4323,
+    "jobs": [
+      {
+        "title": "Memoir Proofreading Needed",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/writing/Memoir-Proofreading-Needed",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Hiring Now! Entry-Level English Teacher (ESL) | No Experience Needed",
+        "company": "English 1",
+        "url": "https://au.linkedin.com/jobs/view/hiring-now%21-entry-level-english-teacher-esl-no-experience-needed-at-english-1-4498910066",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Hiring Now! Entry-Level English Teacher (ESL) | No Experience Needed",
+        "company": "English 1",
+        "url": "https://au.linkedin.com/jobs/view/hiring-now%21-entry-level-english-teacher-esl-no-experience-needed-at-english-1-4498909115",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Content Writer/Editor (FT), CFRE50120PIPS",
+        "company": "College of DuPage",
+        "url": "https://www.linkedin.com/jobs/view/content-writer-editor-ft-cfre50120pips-at-college-of-dupage-4497585128",
+        "score": 100,
+        "category": "Editing",
+        "source": "linkedin"
       }
     ]
   }
