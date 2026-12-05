@@ -2,30 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "PRACYVA": {
-    "name": "PRACYVA",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-05T13:02:52.500924+00:00"
-  },
-  "TP": {
-    "name": "TP",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-05T13:02:52.501929+00:00"
-  },
   "ALOIS Solutions": {
     "name": "ALOIS Solutions",
     "legitimacy_score": 60,
