@@ -1,52 +1,5 @@
 [
   {
-    "date": "2026-11-02T13:18:33.308279+00:00",
-    "matched_count": 5,
-    "all_count": 4338,
-    "jobs": [
-      {
-        "title": "PDF to Excel Conversion",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/data-management/PDF-Excel-Conversion-40798980.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Verbatim Letter Transcription",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/data-entry/Verbatim-Letter-Transcription.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Saudi Arabic Marketing Translator",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/marketing/Saudi-Arabic-Marketing-Translator",
-        "score": 97,
-        "category": "Arabic Translation",
-        "source": "freelancer"
-      },
-      {
-        "title": "Handwritten Letter Transcription With Notes",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/word-processing/Handwritten-Letter-Transcription-With",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Hiring a Remote Data Entry Assistant",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/google-sheets/Hiring-Remote-Data-Entry-Assistant",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-02T22:14:53.474575+00:00",
     "matched_count": 2,
     "all_count": 4352,
@@ -3267,6 +3220,21 @@
         "company": "Freelancer.com",
         "url": "https://www.freelancer.com/projects/av-editing/Ahmedabad-Instagram-Content-Editor",
         "score": 87,
+        "category": "Editing",
+        "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06T21:11:39.586224+00:00",
+    "matched_count": 1,
+    "all_count": 4320,
+    "jobs": [
+      {
+        "title": "US English Proofreading and Editing",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/copy-editing/English-Proofreading-Editing",
+        "score": 97,
         "category": "Editing",
         "source": "freelancer"
       }
