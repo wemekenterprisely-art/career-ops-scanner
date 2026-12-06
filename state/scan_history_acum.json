@@ -1,36 +1,5 @@
 [
   {
-    "date": "2026-11-01T18:24:00.161563+00:00",
-    "matched_count": 3,
-    "all_count": 4361,
-    "jobs": [
-      {
-        "title": "Online English as a Foreign Language Tutor - Part Time",
-        "company": "FindTutors",
-        "url": "https://uk.linkedin.com/jobs/view/online-english-as-a-foreign-language-tutor-part-time-at-findtutors-4485961465",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "English Teacher in Kolkata, Patna, Ranchi, Shillong, Baraut, Mumbai, Assam, Bhubaneswar, Delhi, Guwahati",
-        "company": "SR Edu Technologies Pvt Ltd",
-        "url": "https://in.linkedin.com/jobs/view/english-teacher-in-kolkata-patna-ranchi-shillong-baraut-mumbai-assam-bhubaneswar-delhi-guwahati-at-sr-edu-technologies-pvt-ltd-4485919857",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "English Language Trainer",
-        "company": "SHARDA CONSULTANCY SERVICES",
-        "url": "https://in.linkedin.com/jobs/view/english-language-trainer-at-sharda-consultancy-services-4485191832",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-01T23:28:24.656130+00:00",
     "matched_count": 0,
     "all_count": 4325,
@@ -3279,5 +3248,11 @@
         "source": "linkedin"
       }
     ]
+  },
+  {
+    "date": "2026-12-06T01:35:13.151484+00:00",
+    "matched_count": 0,
+    "all_count": 4326,
+    "jobs": []
   }
 ]
