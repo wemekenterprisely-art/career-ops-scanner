@@ -2,18 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Dallas Independent School District": {
-    "name": "Dallas Independent School District",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-06T19:54:20.982866+00:00"
-  },
   "The Anglo Foundation": {
     "name": "The Anglo Foundation",
     "legitimacy_score": 60,
