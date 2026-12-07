@@ -2,18 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Broadridge": {
-    "name": "Broadridge",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-07T11:38:02.186012+00:00"
-  },
   "Esther Schipper": {
     "name": "Esther Schipper",
     "legitimacy_score": 60,
