@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-11-02T22:14:53.474575+00:00",
-    "matched_count": 2,
-    "all_count": 4352,
-    "jobs": [
-      {
-        "title": "Remote Online English Teacher - Fixed Students, up to 68 z\u0142/hr",
-        "company": "TEFL UK",
-        "url": "https://pl.linkedin.com/jobs/view/remote-online-english-teacher-fixed-students-up-to-68-z%C5%82-hr-at-tefl-uk-4485725896",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "English Teacher - Remote Online (Up to R295/hr)",
-        "company": "TEFL UK",
-        "url": "https://za.linkedin.com/jobs/view/english-teacher-remote-online-up-to-r295-hr-at-tefl-uk-4485749085",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-03T02:08:03.684305+00:00",
     "matched_count": 2,
     "all_count": 4350,
@@ -3239,5 +3216,11 @@
         "source": "freelancer"
       }
     ]
+  },
+  {
+    "date": "2026-12-07T01:50:44.352307+00:00",
+    "matched_count": 0,
+    "all_count": 4309,
+    "jobs": []
   }
 ]
