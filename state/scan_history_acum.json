@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-11-03T02:08:03.684305+00:00",
-    "matched_count": 2,
-    "all_count": 4350,
-    "jobs": [
-      {
-        "title": "Write Baby Bedtime Story",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/content-writing/Write-Baby-Bedtime-Story.html",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Beginner-Friendly How-To Blog Posts",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-How-Blog-Posts.html",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-03T12:49:16.333944+00:00",
     "matched_count": 8,
     "all_count": 4349,
@@ -3222,5 +3199,20 @@
     "matched_count": 0,
     "all_count": 4309,
     "jobs": []
+  },
+  {
+    "date": "2026-12-07T16:46:18.599578+00:00",
+    "matched_count": 1,
+    "all_count": 4321,
+    "jobs": [
+      {
+        "title": "English Copywriting Support",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/business-writing/English-Copywriting-Support",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      }
+    ]
   }
 ]
