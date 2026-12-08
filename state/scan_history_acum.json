@@ -1,60 +1,5 @@
 [
   {
-    "date": "2026-11-03T20:07:39.434510+00:00",
-    "matched_count": 6,
-    "all_count": 4438,
-    "jobs": [
-      {
-        "title": "Document Annotation Specialist (Northern Europe)",
-        "company": "Lifted (an Upwork Company)",
-        "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/document-annotation-specialist-northern-europe-1751860028?utm_source=api",
-        "score": 100,
-        "category": "Admin",
-        "source": "himalayas"
-      },
-      {
-        "title": "YouTube Transcription & Thumbnail Creation",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/graphic-design/YouTube-Transcription-Thumbnail-Creation",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Academic Paper Proofreading",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/academic-writing/Academic-Paper-Proofreading-40800942",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Creative Writer for Couples' Quiz App Questions",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/article-writing/Creative-Writer-for-Couples-Quiz.html",
-        "score": 82,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "YouTube Vlog/Event Videography -- 2",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/video-services/YouTube-Vlog-Event-Videography",
-        "score": 82,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "AI-Driven AEO Content Creation",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/ai-content-creation/Driven-AEO-Content-Creation",
-        "score": 67,
-        "category": "Editing",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-04T00:33:50.534770+00:00",
     "matched_count": 3,
     "all_count": 4451,
@@ -3182,5 +3127,11 @@
         "source": "linkedin"
       }
     ]
+  },
+  {
+    "date": "2026-12-08T06:46:30.709388+00:00",
+    "matched_count": 0,
+    "all_count": 4337,
+    "jobs": []
   }
 ]
