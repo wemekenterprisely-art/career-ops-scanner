@@ -1,36 +1,5 @@
 [
   {
-    "date": "2026-11-04T00:33:50.534770+00:00",
-    "matched_count": 3,
-    "all_count": 4451,
-    "jobs": [
-      {
-        "title": "Professional Business Writing Support",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/business-writing/Professional-Business-Writing-Support-40801604.html",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Email Response Virtual Assistant",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/email-handling/Email-Response-Virtual-Assistant-40801444",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "English Second Language Teacher",
-        "company": "4level1",
-        "url": "https://eg.linkedin.com/jobs/view/english-second-language-teacher-at-4level1-4484696151",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-04T12:59:18.305263+00:00",
     "matched_count": 5,
     "all_count": 4439,
@@ -3133,5 +3102,20 @@
     "matched_count": 0,
     "all_count": 4337,
     "jobs": []
+  },
+  {
+    "date": "2026-12-08T16:21:32.743952+00:00",
+    "matched_count": 1,
+    "all_count": 4349,
+    "jobs": [
+      {
+        "title": "NGO Website Content Writer Needed -- 2",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/seo-writing/NGO-Website-Content-Writer-Needed",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      }
+    ]
   }
 ]
