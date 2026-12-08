@@ -1,76 +1,5 @@
 [
   {
-    "date": "2026-11-03T12:49:16.333944+00:00",
-    "matched_count": 8,
-    "all_count": 4349,
-    "jobs": [
-      {
-        "title": "Versatile Design & Content Creation",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/adobe-creative-cloud/Versatile-Design-Content-Creation.html",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "British English Book Proofreading",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/microsoft-word/British-English-Book-Proofreading",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Ebook Proofreading (US English)",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/content-writing/Ebook-Proofreading-English",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Document Annotation Specialist (Africa)",
-        "company": "Lifted (an Upwork Company)",
-        "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/document-annotation-specialist-africa-1396369325?utm_source=api",
-        "score": 100,
-        "category": "Admin",
-        "source": "himalayas"
-      },
-      {
-        "title": "Malayalam & English Title Copywriting",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/english-translation/Malayalam-English-Title-Copywriting",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Lockbox Data Entry",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/data-processing/Lockbox-Data-Entry",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Find 100 Gulf Arabic Education Creators",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/instagram-marketing/Find-Gulf-Arabic-Education-Creators",
-        "score": 97,
-        "category": "Arabic Translation",
-        "source": "freelancer"
-      },
-      {
-        "title": "YouTube Vlog/Event Videography",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/content-creation/YouTube-Vlog-Event-Videography",
-        "score": 82,
-        "category": "Editing",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-03T20:07:39.434510+00:00",
     "matched_count": 6,
     "all_count": 4438,
@@ -3212,6 +3141,45 @@
         "score": 97,
         "category": "Editing",
         "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08T02:57:05.909219+00:00",
+    "matched_count": 4,
+    "all_count": 4347,
+    "jobs": [
+      {
+        "title": "Construction Company Virtual Assistant Needed",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/digital-marketing/Construction-Company-Virtual-Assistant",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Pakistan Virtual Assistant for Legal Follow-Ups",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/legal-assistance/Pakistan-Virtual-Assistant-for-Legal",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Konten Facebook Kuliner Menguntungkan",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/content-creation/Konten-Facebook-Kuliner-Menguntungkan.html",
+        "score": 82,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Spoken English Tutor",
+        "company": "EnglishYaari: English For Professionals",
+        "url": "https://in.linkedin.com/jobs/view/spoken-english-tutor-at-englishyaari-english-for-professionals-4498612895",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
       }
     ]
   }
