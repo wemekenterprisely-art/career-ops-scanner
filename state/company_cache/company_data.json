@@ -797,5 +797,17 @@
     ],
     "positive_signals": [],
     "last_updated": "2026-12-06T14:16:18.774423+00:00"
+  },
+  "EnglishYaari: English For Professionals": {
+    "name": "EnglishYaari: English For Professionals",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-08T02:55:44.294136+00:00"
   }
 }
