@@ -1,52 +1,5 @@
 [
   {
-    "date": "2026-11-04T12:59:18.305263+00:00",
-    "matched_count": 5,
-    "all_count": 4439,
-    "jobs": [
-      {
-        "title": "Exact PDF Text Transcription",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/data-entry/Exact-PDF-Text-Transcription",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Virtual Assistant: Research & Summaries",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/email-marketing/Virtual-Assistant-Research-Summaries",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Thesis Proofreading work",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/academic-writing/Thesis-Proofreading-work",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Arabic Certificate Translation Needed",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/arabic-translator/Arabic-Certificate-Translation-Needed",
-        "score": 97,
-        "category": "Arabic Translation",
-        "source": "freelancer"
-      },
-      {
-        "title": "Creative Designer and Manager",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/social-media-marketing/Creative-Designer-Manager",
-        "score": 92,
-        "category": "Editing",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-04T20:25:05.724096+00:00",
     "matched_count": 2,
     "all_count": 4434,
@@ -3115,6 +3068,21 @@
         "score": 97,
         "category": "Editing",
         "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09T00:00:05.376223+00:00",
+    "matched_count": 1,
+    "all_count": 4356,
+    "jobs": [
+      {
+        "title": "Proofreader & Content Contributor",
+        "company": "Businesssolution",
+        "url": "https://eg.linkedin.com/jobs/view/proofreader-content-contributor-at-businesssolution-4497473480",
+        "score": 100,
+        "category": "Editing",
+        "source": "linkedin"
       }
     ]
   }
