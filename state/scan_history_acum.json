@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-05T00:51:40.598904+00:00",
-    "matched_count": 0,
-    "all_count": 4434,
-    "jobs": []
-  },
-  {
     "date": "2026-11-05T13:04:09.883646+00:00",
     "matched_count": 5,
     "all_count": 4441,
@@ -3075,6 +3069,53 @@
         "score": 87,
         "category": "Editing",
         "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09T18:51:37.649728+00:00",
+    "matched_count": 5,
+    "all_count": 4294,
+    "jobs": [
+      {
+        "title": "Write Clear, Engaging Content",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/editing/Write-Clear-Engaging-Content.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Virtual Assistant \u2013 Long-Term Data Entry Support",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/data-entry/Virtual-Assistant-Long-Term-Data",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Precise Document Proofreading",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/copy-editing/Precise-Document-Proofreading",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "CAT III Arabic Linguists",
+        "company": "Global Dimensions, LLC",
+        "url": "https://www.linkedin.com/jobs/view/cat-iii-arabic-linguists-at-global-dimensions-llc-4500266328",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "linkedin"
+      },
+      {
+        "title": "English Teacher",
+        "company": "Speakify Academy LLP",
+        "url": "https://in.linkedin.com/jobs/view/english-teacher-at-speakify-academy-llp-4499313636",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
       }
     ]
   }
