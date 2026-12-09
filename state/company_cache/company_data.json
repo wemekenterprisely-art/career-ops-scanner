@@ -2,18 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Esther Schipper": {
-    "name": "Esther Schipper",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-08T23:33:30.213558+00:00"
-  },
   "ProLingua Bridge": {
     "name": "ProLingua Bridge",
     "legitimacy_score": 60,
@@ -809,5 +797,17 @@
       "Listed on major job board"
     ],
     "last_updated": "2026-12-08T02:55:44.294136+00:00"
+  },
+  "Businesssolution": {
+    "name": "Businesssolution",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-08T23:59:33.794095+00:00"
   }
 }
