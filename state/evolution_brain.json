@@ -1,21 +1,12 @@
 {
-  "total_scans": 296,
-  "total_matches": 955,
+  "total_scans": 297,
+  "total_matches": 960,
   "streak_days": 96,
   "last_scan_date": "2026-12-09",
-  "total_jobs_scanned": 1341280,
+  "total_jobs_scanned": 1345574,
   "best_day_matches": 12,
   "best_day_date": "2026-09-09",
   "daily_history": [
-    {
-      "date": "2026-11-08",
-      "total_fetched": 4426,
-      "matches": 7,
-      "old_verified": 0,
-      "near_misses": 0,
-      "sources": 18,
-      "fresh_count": 1311
-    },
     {
       "date": "2026-11-08",
       "total_fetched": 4447,
@@ -816,29 +807,38 @@
       "near_misses": 0,
       "sources": 17,
       "fresh_count": 989
+    },
+    {
+      "date": "2026-12-09",
+      "total_fetched": 4294,
+      "matches": 5,
+      "old_verified": 2,
+      "near_misses": 0,
+      "sources": 17,
+      "fresh_count": 972
     }
   ],
   "category_trends": {
     "Arabic Translation": {
-      "count": 115,
-      "last_seen": "2026-12-02"
+      "count": 116,
+      "last_seen": "2026-12-09"
     },
     "Editing": {
-      "count": 348,
+      "count": 350,
       "last_seen": "2026-12-09"
     },
     "ESL": {
-      "count": 242,
-      "last_seen": "2026-12-08"
+      "count": 243,
+      "last_seen": "2026-12-09"
     },
     "Admin": {
-      "count": 248,
-      "last_seen": "2026-12-08"
+      "count": 249,
+      "last_seen": "2026-12-09"
     }
   },
   "source_trends": {
     "freelancer": {
-      "matches": 543,
+      "matches": 546,
       "last_seen": "2026-12-09"
     },
     "gotranscript": {
@@ -886,7 +886,7 @@
       "last_seen": "2026-09-06"
     },
     "linkedin": {
-      "matches": 345,
+      "matches": 347,
       "last_seen": "2026-12-09"
     },
     "impactpool": {
