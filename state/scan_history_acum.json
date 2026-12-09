@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-11-04T20:25:05.724096+00:00",
-    "matched_count": 2,
-    "all_count": 4434,
-    "jobs": [
-      {
-        "title": "AI Content Creation Platform",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/ai-content-creation/Content-Creation-Platform",
-        "score": 67,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "High School English Teacher",
-        "company": "EduBloom Talent Solutions",
-        "url": "https://in.linkedin.com/jobs/view/high-school-english-teacher-at-edubloom-talent-solutions-4485072389",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-05T00:51:40.598904+00:00",
     "matched_count": 0,
     "all_count": 4434,
@@ -3083,6 +3060,21 @@
         "score": 100,
         "category": "Editing",
         "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09T04:39:42.743605+00:00",
+    "matched_count": 1,
+    "all_count": 4326,
+    "jobs": [
+      {
+        "title": "Gulf Arabic Product Copywriting",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/arabic-translator/Gulf-Arabic-Product-Copywriting",
+        "score": 87,
+        "category": "Editing",
+        "source": "freelancer"
       }
     ]
   }
