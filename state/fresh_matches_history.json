@@ -1791,6 +1791,116 @@
     "scan_date": "2026-12-09T18:51:21.837217+00:00"
   },
   {
+    "title": "New job:",
+    "company": "TRANSLATOR, ARABIC",
+    "url": "https://www.impactpool.org/jobs/1252421",
+    "location": "UNSMIL - United Nations Support Mission in Libya",
+    "posted": "",
+    "description": "TRANSLATOR, ARABIC \u00b7 UNSMIL - United Nations Support Mission in Libya \u00b7 Tripoli \u00b7 NO-C",
+    "salary": "",
+    "source": "impactpool",
+    "postedISO": "2026-12-10T08:46:58.672586+00:00",
+    "score": 100,
+    "category": "Arabic Translation",
+    "why": [
+      "translator translation interpreter linguist editor proofreader localisation specialist .{0,40}arabic (description)",
+      "translator translation specialist staff translator freelance translator (description)"
+    ],
+    "is_fresh": false,
+    "age_hours": Infinity,
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 90,
+        "reason": "The job requires Arabic-English translation, ESL teaching, and academic supervision, which aligns with the candidate's skills and experience."
+      },
+      "experience_match": {
+        "score": 90,
+        "reason": "The candidate has extensive experience in ESL teaching, academic supervision, and legal translation, which are all relevant to the job requirements."
+      },
+      "behavioral_fit": {
+        "score": 90,
+        "reason": "The candidate's background in academic services and language education aligns well with the remote, flexible, and academic environment of the job."
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "The job is located in Tripoli, Libya, which is worldwide and can be remote, making the location logistics pass."
+      },
+      "career_alignment": {
+        "score": 90,
+        "reason": "The candidate's career goals align with the role, including building long-term client relationships and contributing to research supervision."
+      },
+      "overall_score": 88,
+      "verdict": "Strong Fit",
+      "strengths": [
+        "ESL teaching",
+        "Academic supervision",
+        "Legal translation"
+      ],
+      "gaps": [
+        "No specific skills or experience gaps noted"
+      ],
+      "recommendation": "The candidate is well-suited for the job, with a strong background in language education and research supervision, making it a strong fit.",
+      "interview_prep": "1. What is your experience in academic supervision and research guidance? 2. Can you describe a time when you translated legal documents? 3. How do you stay updated with the latest research in your field?",
+      "one_line_summary": "Strong fit for the job with a background in ESL teaching and academic supervision."
+    },
+    "ai_insight": "Strong fit for the job with a background in ESL teaching and academic supervision.",
+    "ai_overall_score": 88,
+    "ai_verdict": "Strong Fit",
+    "ai_strengths": [
+      "ESL teaching",
+      "Academic supervision",
+      "Legal translation"
+    ],
+    "ai_gaps": [
+      "No specific skills or experience gaps noted"
+    ],
+    "ai_recommendation": "The candidate is well-suited for the job, with a strong background in language education and research supervision, making it a strong fit.",
+    "ai_interview_prep": "1. What is your experience in academic supervision and research guidance? 2. Can you describe a time when you translated legal documents? 3. How do you stay updated with the latest research in your field?",
+    "ai_technical_skills": 90,
+    "ai_experience_match": 90,
+    "ai_behavioral_fit": 90,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 90,
+    "is_old_verified": true,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "Needs native Arabic speaker (rare)",
+    "email_guessed": true,
+    "hiring_email": "careers@impactpool.org",
+    "email_verified": false,
+    "all_emails": [
+      "careers@impactpool.org",
+      "hr@impactpool.org",
+      "jobs@impactpool.org"
+    ],
+    "opportunity_score": 30,
+    "company_research": {
+      "name": "TRANSLATOR, ARABIC",
+      "legitimacy_score": 50,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [],
+      "positive_signals": [],
+      "last_updated": "2026-12-10T08:48:43.089288+00:00"
+    },
+    "company_legitimacy": 50,
+    "company_summary": "",
+    "ai_cover_letter_content": {
+      "opening": "I am writing to express my strong interest in the Translator, Arabic position at TRANSLATOR, ARABIC, as advertised. With a Master's degree in Applied Linguistics and a Bachelor's degree in English Language, I am well-equipped to meet the demanding requirements of this role. My expertise in academic supervision, research guidance, and translation across multiple fields makes me a valuable asset to your team.",
+      "experience": "In my role as an ESL Teacher at Anwar Al-Hayat School for Private Education, I have consistently provided effective instruction and guidance to students, including preparing them for academic examinations and enhancing their overall language proficiency. My experience in curriculum development and online/in-person teaching has prepared me to handle the detailed and diverse tasks of this position.",
+      "skills": "My skills in academic translation, legal translation, Microsoft Office, Adobe Photoshop, SPSS, and cross-cultural communication make me adept at meeting the translation needs of this organization. My native Arabic and advanced English proficiency, coupled with my ability to adapt to diverse teaching environments, ensure I can seamlessly contribute to your team.",
+      "closing": "I am excited about the opportunity to contribute to the success of your organization and am eager to discuss how my skills and experience align with the requirements of this position. Please consider me for the interview and thank you for your time. I look forward to the possibility of discussing this opportunity further. Thank you for considering my application. I look forward to the possibility of contributing to your team and am available for an interview at your earliest convenience."
+    },
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/TRANSLATOR, ARABIC_New job-_20261210.pdf",
+    "cover_letter_type": "translation",
+    "cover_letter_ai": true,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/TRANSLATOR, ARABIC_New job-_20261210.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "scan_date": "2026-12-10T08:49:11.960674+00:00"
+  },
+  {
     "title": "Grammar Proofreading for High School Essay",
     "company": "Freelancer.com",
     "url": "https://www.freelancer.com/projects/academic-writing/Grammar-Proofreading-for-High-School",
@@ -4904,6 +5014,118 @@
     "interview_prep_generated": true,
     "interview_question_count": 12,
     "scan_date": "2026-12-10T04:04:16.399585+00:00"
+  },
+  {
+    "title": "Accurate Word Document Proofreading",
+    "company": "Freelancer.com",
+    "url": "https://www.freelancer.com/projects/microsoft-word/Accurate-Word-Document-Proofreading",
+    "location": "Remote (Worldwide)",
+    "posted": "2026-12-10T06:28:32+00:00",
+    "description": "I need Word documents proofread accurately, with careful attention to spelling, grammar, punctuation, and overall readability. Please return clean, polished documents with all edits clearly tracked in Microsoft Word.",
+    "salary": "750.0-1250.0 INR",
+    "source": "freelancer",
+    "postedISO": "2026-12-10T06:28:32+00:00",
+    "score": 97,
+    "category": "Editing",
+    "why": [
+      "proofreader proofreading proofread (title+description)"
+    ],
+    "is_fresh": true,
+    "age_hours": 2.307339113055556,
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 80,
+        "reason": "The job requires proofreading Word documents, which is a language and writing task, and the candidate has relevant skills in ESL/EFL instruction and academic supervision."
+      },
+      "experience_match": {
+        "score": 90,
+        "reason": "The candidate has direct experience in ESL teaching, academic supervision, and legal translation, which aligns with the job requirements."
+      },
+      "behavioral_fit": {
+        "score": 95,
+        "reason": "The candidate's background in academic services and language instruction is highly compatible with the remote, flexible, and academic environment of the job."
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "The job is remote and worldwide, and the candidate can work from any location, which is compatible with their preference."
+      },
+      "career_alignment": {
+        "score": 95,
+        "reason": "The candidate's career goals align with the job, as they aim to secure stable remote work in translation or ESL teaching."
+      },
+      "overall_score": 88,
+      "verdict": "Strong Fit",
+      "strengths": [
+        "Native Arabic speaker",
+        "C1 Advanced English proficiency",
+        "Experience in ESL/EFL instruction",
+        "Academic supervision and research experience"
+      ],
+      "gaps": [
+        "None"
+      ],
+      "recommendation": "Waleed Ballag's strong fit with the job as a proofreader aligns perfectly with their skills and career aspirations. They can focus on building long-term client relationships in academic services and contributing to graduate-level research supervision.",
+      "interview_prep": [
+        "What are your strengths and how do they match the job requirements?",
+        "How do you handle proofreading and ensuring the quality of documents?"
+      ],
+      "one_line_summary": "Waleed Ballag's strong fit with the job as a proofreader aligns perfectly with their skills and career aspirations."
+    },
+    "ai_insight": "Waleed Ballag's strong fit with the job as a proofreader aligns perfectly with their skills and career aspirations.",
+    "ai_overall_score": 88,
+    "ai_verdict": "Strong Fit",
+    "ai_strengths": [
+      "Native Arabic speaker",
+      "C1 Advanced English proficiency",
+      "Experience in ESL/EFL instruction",
+      "Academic supervision and research experience"
+    ],
+    "ai_gaps": [
+      "None"
+    ],
+    "ai_recommendation": "Waleed Ballag's strong fit with the job as a proofreader aligns perfectly with their skills and career aspirations. They can focus on building long-term client relationships in academic services and contributing to graduate-level research supervision.",
+    "ai_interview_prep": [
+      "What are your strengths and how do they match the job requirements?",
+      "How do you handle proofreading and ensuring the quality of documents?"
+    ],
+    "ai_technical_skills": 80,
+    "ai_experience_match": 90,
+    "ai_behavioral_fit": 95,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 95,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "General hiring need",
+    "email_guessed": false,
+    "hiring_email": "support@freelancer.com",
+    "email_verified": false,
+    "all_emails": [
+      "support@freelancer.com",
+      "press@freelancer.com"
+    ],
+    "opportunity_score": 30,
+    "company_research": {
+      "name": "Freelancer.com",
+      "legitimacy_score": 40,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [
+        "Freelance platform (may not be full-time)"
+      ],
+      "positive_signals": [],
+      "last_updated": "2026-12-06T14:16:18.774423+00:00"
+    },
+    "company_legitimacy": 40,
+    "company_summary": "1 red flags",
+    "score_adjustment": -3,
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/Freelancer.com_Accurate Word Document Proofreading_20261210.pdf",
+    "cover_letter_type": "general",
+    "cover_letter_ai": false,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/Freelancer.com_Accurate Word Document Proofreading_20261210.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "scan_date": "2026-12-10T08:49:11.960674+00:00"
   },
   {
     "title": "Engaging IG & FB Content Writer",
