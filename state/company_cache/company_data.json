@@ -2,30 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Candellar": {
-    "name": "Candellar",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-10T13:24:01.894591+00:00"
-  },
-  "Tonic3": {
-    "name": "Tonic3",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-10T20:25:16.875855+00:00"
-  },
   "Gambit Search": {
     "name": "Gambit Search",
     "legitimacy_score": 60,
@@ -795,5 +771,17 @@
     "red_flags": [],
     "positive_signals": [],
     "last_updated": "2026-12-10T08:48:43.089288+00:00"
+  },
+  "Akelius Languages GmbH": {
+    "name": "Akelius Languages GmbH",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-10T20:43:15.128816+00:00"
   }
 }
