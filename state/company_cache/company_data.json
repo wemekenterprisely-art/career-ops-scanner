@@ -2,43 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "IOM - UN Migration": {
-    "name": "IOM - UN Migration",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-09T22:58:12.192910+00:00"
-  },
-  "Prashanthi Balamandira Trust": {
-    "name": "Prashanthi Balamandira Trust",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-09T22:58:12.193975+00:00"
-  },
-  "Information Security Media Group (ISMG)": {
-    "name": "Information Security Media Group (ISMG)",
-    "legitimacy_score": 65,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board",
-      "Appears to be registered business"
-    ],
-    "last_updated": "2026-11-10T02:38:19.308285+00:00"
-  },
   "Candellar": {
     "name": "Candellar",
     "legitimacy_score": 60,
