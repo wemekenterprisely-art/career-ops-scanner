@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-11-06T00:58:09.609119+00:00",
-    "matched_count": 2,
-    "all_count": 4436,
-    "jobs": [
-      {
-        "title": "Lithuanian proofread of AI Website Localisation",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/copywriting/Polish-Lithuanian-Website-Text",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Regional Brand Protection Analyst - Data Labeling & Enforcement (Arabic Speaker)",
-        "company": "Corsearch",
-        "url": "https://ae.linkedin.com/jobs/view/regional-brand-protection-analyst-data-labeling-enforcement-arabic-speaker-at-corsearch-4488057291",
-        "score": 100,
-        "category": "Arabic Translation",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-06T13:00:26.009185+00:00",
     "matched_count": 8,
     "all_count": 4445,
@@ -3044,6 +3021,37 @@
         "score": 100,
         "category": "Arabic Translation",
         "source": "impactpool"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10T20:44:23.859063+00:00",
+    "matched_count": 3,
+    "all_count": 4338,
+    "jobs": [
+      {
+        "title": "Johor Bahru Employment Verification Visit",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/field-research/Johor-Bahru-Employment-Verification.html",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "We are looking for a Creative Video Creator & Content Creation Freelancer for InstantCheff Studio. We need a talented freelancer who can help us create engaging",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/content-creation/are-looking-for-Creative-Video",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Arabic Editor",
+        "company": "Akelius Languages GmbH",
+        "url": "https://cy.linkedin.com/jobs/view/arabic-editor-at-akelius-languages-gmbh-4500846061",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "linkedin"
       }
     ]
   }
