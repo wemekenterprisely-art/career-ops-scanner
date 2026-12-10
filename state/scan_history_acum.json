@@ -1,52 +1,5 @@
 [
   {
-    "date": "2026-11-05T13:04:09.883646+00:00",
-    "matched_count": 5,
-    "all_count": 4441,
-    "jobs": [
-      {
-        "title": "Undergrad Paper Proofreading Needed",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/academic-writing/Undergrad-Paper-Proofreading-Needed",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Build Long-Term Digital Collaborations",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/video-editing/Build-Long-Term-Digital-Collaborations",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Data Linguistic (Arabic and Dutch)",
-        "company": "PRACYVA",
-        "url": "https://pl.linkedin.com/jobs/view/data-linguistic-arabic-and-dutch-at-pracyva-4485823326",
-        "score": 100,
-        "category": "Arabic Translation",
-        "source": "linkedin"
-      },
-      {
-        "title": "Quality Expert Reviewer - Iraqi Arabic Speaker",
-        "company": "TP",
-        "url": "https://ie.linkedin.com/jobs/view/quality-expert-reviewer-iraqi-arabic-speaker-at-tp-4486731386",
-        "score": 100,
-        "category": "Arabic Translation",
-        "source": "linkedin"
-      },
-      {
-        "title": "English Tutor",
-        "company": "Private Business",
-        "url": "https://eg.linkedin.com/jobs/view/english-tutor-at-private-business-4485828222",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-05T20:42:30.784413+00:00",
     "matched_count": 9,
     "all_count": 4434,
@@ -3116,6 +3069,37 @@
         "score": 100,
         "category": "ESL",
         "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10T04:04:36.842796+00:00",
+    "matched_count": 3,
+    "all_count": 4305,
+    "jobs": [
+      {
+        "title": "Virtual Assistant for AI Business",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/administrative-support/Virtual-Assistant-for-Business-40859129",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Entry level English content writer and blog writers needed",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/blog-writing/Entry-level-English-content-writer",
+        "score": 87,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "English Blog Writer Needed",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/blog-writing/English-Blog-Writer-Needed-40858993",
+        "score": 87,
+        "category": "Editing",
+        "source": "freelancer"
       }
     ]
   }
