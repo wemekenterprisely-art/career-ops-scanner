@@ -5561,6 +5561,115 @@
     "scan_date": "2026-12-10T20:44:00.399933+00:00"
   },
   {
+    "title": "PDF Data Entry to Excel",
+    "company": "Freelancer.com",
+    "url": "https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Excel-40861378.html",
+    "location": "Remote (Worldwide)",
+    "posted": "Fri, 11 Dec 2026 04:24:42 -0500",
+    "description": "I need information from PDF files typed accurately into an Excel spreadsheet. This is a data-entry task, so attention to detail and consistent formatting are important. Please transfer the required PDF... (Budget: \u20b912500 - \u20b937500 INR, Jobs: Copy Typing, Copywriting, Data Analysis, Data Annotation, Data Cleansing, Data Entry, Data Management, Data Processing, Excel, PDF)",
+    "salary": "",
+    "source": "freelancer",
+    "postedISO": "2026-12-11T04:24:42-05:00",
+    "score": 97,
+    "category": "Admin",
+    "why": [
+      "data entry (title+description)",
+      "data annotation data labeling data labeler data entry specialist clerk operator agent (description)"
+    ],
+    "is_fresh": true,
+    "age_hours": 0.6309200208333333,
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 80,
+        "reason": "The job requires data entry, which is a transferable skill from the candidate's background in ESL teaching and academic supervision."
+      },
+      "experience_match": {
+        "score": 85,
+        "reason": "The candidate has relevant experience in ESL teaching, academic supervision, and legal translation, which aligns well with the data entry task."
+      },
+      "behavioral_fit": {
+        "score": 90,
+        "reason": "The candidate's remote work experience and ability to work with data entry tasks make them a good fit for the job."
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "The job is remote and worldwide, which is compatible with the candidate's location."
+      },
+      "career_alignment": {
+        "score": 95,
+        "reason": "The candidate's career goals align well with the role, as they aim to secure stable remote work in translation or ESL teaching."
+      },
+      "overall_score": 88,
+      "verdict": "Strong Fit",
+      "strengths": [
+        "Remote work experience",
+        "Transferable skills from ESL teaching and academic supervision"
+      ],
+      "gaps": [
+        "None"
+      ],
+      "recommendation": "Waleed Ballag's strong fit for this job aligns perfectly with their career goals and experience. They are well-suited for the data entry task and can contribute to the company's needs in a remote environment.",
+      "interview_prep": "1. What is your experience with data entry tasks? 2. How do you approach handling PDF files? 3. Can you provide an example of a time when you had to ensure consistent formatting?",
+      "one_line_summary": "Waleed Ballag is a strong fit for the PDF Data Entry to Excel job due to their relevant experience and remote work capabilities."
+    },
+    "ai_insight": "Waleed Ballag is a strong fit for the PDF Data Entry to Excel job due to their relevant experience and remote work capabilities.",
+    "ai_overall_score": 88,
+    "ai_verdict": "Strong Fit",
+    "ai_strengths": [
+      "Remote work experience",
+      "Transferable skills from ESL teaching and academic supervision"
+    ],
+    "ai_gaps": [
+      "None"
+    ],
+    "ai_recommendation": "Waleed Ballag's strong fit for this job aligns perfectly with their career goals and experience. They are well-suited for the data entry task and can contribute to the company's needs in a remote environment.",
+    "ai_interview_prep": "1. What is your experience with data entry tasks? 2. How do you approach handling PDF files? 3. Can you provide an example of a time when you had to ensure consistent formatting?",
+    "ai_technical_skills": 80,
+    "ai_experience_match": 85,
+    "ai_behavioral_fit": 90,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 95,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "General hiring need",
+    "email_guessed": false,
+    "hiring_email": "support@freelancer.com",
+    "email_verified": false,
+    "all_emails": [
+      "support@freelancer.com",
+      "press@freelancer.com"
+    ],
+    "opportunity_score": 30,
+    "company_research": {
+      "name": "Freelancer.com",
+      "legitimacy_score": 40,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [
+        "Freelance platform (may not be full-time)"
+      ],
+      "positive_signals": [],
+      "last_updated": "2026-12-06T14:16:18.774423+00:00"
+    },
+    "company_legitimacy": 40,
+    "company_summary": "1 red flags",
+    "score_adjustment": -3,
+    "ai_cover_letter_content": {
+      "opening": "I am excited about the opportunity to join the Freelancer.com team as a PDF Data Entry to Excel position. My detailed attention to accuracy and consistent formatting are highly valued in this role. I am confident in my ability to efficiently handle the transfer of required PDF files into an Excel spreadsheet, ensuring all information is accurately and consistently formatted.",
+      "experience": "In my previous roles as an ESL Teacher & Secondary Supervisor at Higher Institute of Science and Technology and ESL Teacher & Partner at Al-Safwa Smart School for Private Education, I have honed my skills in academic supervision, research guidance, and teaching. These experiences have equipped me with a strong foundation in language instruction and curriculum development.",
+      "skills": "My proficiency in Microsoft Office Suite (especially Excel), Adobe Photoshop, SPSS Statistical Analysis, and Adobe Acrobat (for PDF management) are crucial for this role. Additionally, my native Arabic and C1 Advanced English are vital for effective communication and cross-cultural understanding in the job.",
+      "closing": "I am eager to discuss my qualifications and demonstrate how I can contribute to the Freelancer.com team. I am available for an interview to discuss my experience, skills, and how they align with the needs of this position. Thank you for considering my application."
+    },
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/Freelancer.com_PDF Data Entry to Excel_20261211.pdf",
+    "cover_letter_type": "writing",
+    "cover_letter_ai": true,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/Freelancer.com_PDF Data Entry to Excel_20261211.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "scan_date": "2026-12-11T10:06:25.318962+00:00"
+  },
+  {
     "title": "Engaging IG & FB Content Writer",
     "company": "Freelancer.com",
     "url": "https://www.freelancer.com/projects/copywriting/Engaging-Content-Writer",
@@ -6401,6 +6510,110 @@
     "interview_prep_generated": true,
     "interview_question_count": 12,
     "scan_date": "2026-12-10T04:04:16.399585+00:00"
+  },
+  {
+    "title": "Luxury SEO Blog Writer",
+    "company": "Freelancer.com",
+    "url": "https://www.freelancer.com/projects/blog-writing/Luxury-SEO-Blog-Writer",
+    "location": "Remote (Worldwide)",
+    "posted": "2026-12-11T09:51:45+00:00",
+    "description": "I need professionally written English SEO blog articles for US lifestyle and luxury brands, with a focus on fashion, beauty, and premium products like Jewelry & Gemstones The writing should reflect an elegant and high-end brand voice while remaining clear, engaging, and valuable to the reader. Each article should be optimized to attract relevant search traffic without sounding overly promotional or keyword-stuffed. Please share relevant samples of SEO content you have written for US-market luxury, fashion, beauty, (Jewelry preferably) or premium lifestyle brands.",
+    "salary": "8.0-15.0 USD",
+    "source": "freelancer",
+    "postedISO": "2026-12-11T09:51:45+00:00",
+    "score": 87,
+    "category": "Editing",
+    "why": [
+      "content writer copywriter copywriting blog writer article writer content editor content creator (title)"
+    ],
+    "is_fresh": true,
+    "age_hours": 0.179964715,
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 90,
+        "reason": "The job requires language skills, writing, and academic work, which aligns with the candidate's background and certifications."
+      },
+      "experience_match": {
+        "score": 85,
+        "reason": "The candidate has experience in ESL teaching, academic supervision, and legal translation, which are relevant to the job requirements."
+      },
+      "behavioral_fit": {
+        "score": 85,
+        "reason": "The candidate's experience and skills align well with a remote, academic environment, and a focus on writing and research."
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "The job is remote and worldwide, which the candidate is comfortable with."
+      },
+      "career_alignment": {
+        "score": 90,
+        "reason": "The candidate's career goals align with the job, including secure stable remote work and building client relationships."
+      },
+      "overall_score": 87,
+      "verdict": "Strong Fit",
+      "strengths": [
+        "Native Arabic speaker",
+        "C1 Advanced English proficiency",
+        "Experience in academic supervision and research guidance"
+      ],
+      "gaps": [
+        "No direct experience in engineering or development"
+      ],
+      "recommendation": "Waleed Ballag's strong background in ESL, academic supervision, and language skills makes him a strong fit for the Luxury SEO Blog Writer role. His ability to work remotely and align with a remote, academic environment is a significant advantage.",
+      "interview_prep": "1. Can you provide examples of your experience in academic supervision and research guidance? 2. How do you approach SEO content writing for luxury brands? 3. Can you share a sample of your work for a US-market luxury, fashion, or premium lifestyle brand?",
+      "one_line_summary": "Waleed Ballag's strong background in ESL, academic supervision, and language skills makes him a strong fit for the Luxury SEO Blog Writer role."
+    },
+    "ai_insight": "Waleed Ballag's strong background in ESL, academic supervision, and language skills makes him a strong fit for the Luxury SEO Blog Writer role.",
+    "ai_overall_score": 87,
+    "ai_verdict": "Strong Fit",
+    "ai_strengths": [
+      "Native Arabic speaker",
+      "C1 Advanced English proficiency",
+      "Experience in academic supervision and research guidance"
+    ],
+    "ai_gaps": [
+      "No direct experience in engineering or development"
+    ],
+    "ai_recommendation": "Waleed Ballag's strong background in ESL, academic supervision, and language skills makes him a strong fit for the Luxury SEO Blog Writer role. His ability to work remotely and align with a remote, academic environment is a significant advantage.",
+    "ai_interview_prep": "1. Can you provide examples of your experience in academic supervision and research guidance? 2. How do you approach SEO content writing for luxury brands? 3. Can you share a sample of your work for a US-market luxury, fashion, or premium lifestyle brand?",
+    "ai_technical_skills": 90,
+    "ai_experience_match": 85,
+    "ai_behavioral_fit": 85,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 90,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "General hiring need",
+    "email_guessed": false,
+    "hiring_email": "support@freelancer.com",
+    "email_verified": false,
+    "all_emails": [
+      "support@freelancer.com",
+      "press@freelancer.com"
+    ],
+    "opportunity_score": 27,
+    "company_research": {
+      "name": "Freelancer.com",
+      "legitimacy_score": 40,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [
+        "Freelance platform (may not be full-time)"
+      ],
+      "positive_signals": [],
+      "last_updated": "2026-12-06T14:16:18.774423+00:00"
+    },
+    "company_legitimacy": 40,
+    "company_summary": "1 red flags",
+    "score_adjustment": -3,
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/Freelancer.com_Luxury SEO Blog Writer_20261211.pdf",
+    "cover_letter_type": "writing",
+    "cover_letter_ai": false,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/Freelancer.com_Luxury SEO Blog Writer_20261211.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "scan_date": "2026-12-11T10:06:25.318962+00:00"
   },
   {
     "title": "WordPress Comparison Guide Articles",
