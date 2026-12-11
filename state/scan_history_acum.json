@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-07T00:05:02.267986+00:00",
-    "matched_count": 1,
-    "all_count": 4442,
-    "jobs": [
-      {
-        "title": "English Teacher",
-        "company": "The Anglo Foundation",
-        "url": "https://mx.linkedin.com/jobs/view/english-teacher-at-the-anglo-foundation-4488439665",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-07T11:39:27.676477+00:00",
     "matched_count": 4,
     "all_count": 4437,
@@ -2987,6 +2972,69 @@
         "url": "https://www.freelancer.com/projects/blog-writing/Luxury-SEO-Blog-Writer",
         "score": 87,
         "category": "Editing",
+        "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11T21:54:01.773179+00:00",
+    "matched_count": 7,
+    "all_count": 4323,
+    "jobs": [
+      {
+        "title": "Content Writing Project",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/editing/Content-Writing-Project-40862205.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Office Assistant \u2014 Full-Time, Calls, Scheduling & Marketing (Remote)",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/marketing/Office-Assistant-Full-Time-Calls",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Classic Proofreading",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/copy-editing/Classic-Proofreading",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Creative Arabic Content Creator for Instagram Reels & Carousels \u2013 Monthly Collaboration",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/content-creation/Creative-Arabic-Content-Creator-for",
+        "score": 97,
+        "category": "Arabic Translation",
+        "source": "freelancer"
+      },
+      {
+        "title": "Proofread Hospitality Research Article",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/academic-writing/Proofread-Hospitality-Research-Article",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "B2B Product Blog Writer",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/article-writing/Product-Blog-Writer",
+        "score": 87,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Dual-Language Affiliate Marketing Platform Development -- 2",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/website-design/Dual-Language-Affiliate-Marketing-40860359",
+        "score": 72,
+        "category": "Arabic Translation",
         "source": "freelancer"
       }
     ]
