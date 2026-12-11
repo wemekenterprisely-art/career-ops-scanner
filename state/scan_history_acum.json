@@ -1,76 +1,5 @@
 [
   {
-    "date": "2026-11-06T13:00:26.009185+00:00",
-    "matched_count": 8,
-    "all_count": 4445,
-    "jobs": [
-      {
-        "title": "Accurate Scanned Contacts Entry",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/data-annotation/Accurate-Scanned-Contacts-Entry.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Experienced Indian Article Writer for Digital PR Press Releases & Brand Features",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/article-writing/Experienced-Article-Writer-for-Digital",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Virtual Assistant (Sales for Event Venue)",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/lead-generation/Virtual-Assistant-Sales-for-Event",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Web Article Proofreading & Polishing",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/content-writing/Web-Article-Proofreading-Polishing",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Academic Paper Proofreader Needed -- 2",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/proofreading/Academic-Paper-Proofreader-Needed-40805668",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Urgent Arabic-English Court Document Translation",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/legal-translation/Urgent-Arabic-English-Court-Document",
-        "score": 97,
-        "category": "Arabic Translation",
-        "source": "freelancer"
-      },
-      {
-        "title": "Panduan Pendapatan Freelancer",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/content-writing/Panduan-Pendapatan-Freelancer.html",
-        "score": 92,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "PSAT English Teacher",
-        "company": "JaswantSir",
-        "url": "https://in.linkedin.com/jobs/view/psat-english-teacher-at-jaswantsir-4486982448",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-06T19:55:09.435636+00:00",
     "matched_count": 3,
     "all_count": 4464,
@@ -3051,6 +2980,21 @@
         "url": "https://cy.linkedin.com/jobs/view/arabic-editor-at-akelius-languages-gmbh-4500846061",
         "score": 100,
         "category": "Arabic Translation",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11T06:30:20.469887+00:00",
+    "matched_count": 1,
+    "all_count": 4345,
+    "jobs": [
+      {
+        "title": "Copy Editor \u2013 E4A Scientific writing",
+        "company": "Sanofi",
+        "url": "https://in.linkedin.com/jobs/view/copy-editor-%E2%80%93-e4a-scientific-writing-at-sanofi-4500881356",
+        "score": 100,
+        "category": "Editing",
         "source": "linkedin"
       }
     ]
