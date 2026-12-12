@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-07T18:00:18.723585+00:00",
-    "matched_count": 1,
-    "all_count": 4417,
-    "jobs": [
-      {
-        "title": "Marketing Operations Co-Pilot | Virtual Assistant for Business Launch",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/content-creation/Marketing-Operations-Pilot-Virtual",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-07T23:34:04.700369+00:00",
     "matched_count": 0,
     "all_count": 4431,
@@ -3011,6 +2996,53 @@
         "url": "https://bh.linkedin.com/jobs/view/arabic-linguist-cat-iii-at-amentum-4501378947",
         "score": 100,
         "category": "Arabic Translation",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12T10:33:10.531508+00:00",
+    "matched_count": 5,
+    "all_count": 4321,
+    "jobs": [
+      {
+        "title": "Build Zero-Cost Online Income Plan",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/social-media-management/Build-Zero-Cost-Online-Income",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Native French speaker who reads Arabic: French counterparts in 34 short texts + review 3 translations (24h)",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/language-tutoring/Native-French-speaker-who-reads",
+        "score": 97,
+        "category": "Arabic Translation",
+        "source": "freelancer"
+      },
+      {
+        "title": "English Instructor to teach remotely based in Egypt",
+        "company": "qapool.",
+        "url": "https://eg.linkedin.com/jobs/view/english-instructor-to-teach-remotely-based-in-egypt-at-qapool-4501707026",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "English Language Instructor (CELTA holders)",
+        "company": "Recro.Hive",
+        "url": "https://eg.linkedin.com/jobs/view/english-language-instructor-celta-holders-at-recro-hive-4501535366",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "ESL Faculty (Tenure Track)",
+        "company": "Contra Costa Community College District",
+        "url": "https://www.linkedin.com/jobs/view/esl-faculty-tenure-track-at-contra-costa-community-college-district-4496808816",
+        "score": 100,
+        "category": "ESL",
         "source": "linkedin"
       }
     ]
