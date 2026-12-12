@@ -771,5 +771,41 @@
       "Listed on major job board"
     ],
     "last_updated": "2026-12-12T06:26:11.282100+00:00"
+  },
+  "qapool.": {
+    "name": "qapool.",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-12T10:32:02.175345+00:00"
+  },
+  "Recro.Hive": {
+    "name": "Recro.Hive",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-12T10:32:02.176264+00:00"
+  },
+  "Contra Costa Community College District": {
+    "name": "Contra Costa Community College District",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-12T10:32:02.176842+00:00"
   }
 }
