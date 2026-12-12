@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-07T23:34:04.700369+00:00",
-    "matched_count": 0,
-    "all_count": 4431,
-    "jobs": []
-  },
-  {
     "date": "2026-11-08T11:50:38.219336+00:00",
     "matched_count": 7,
     "all_count": 4426,
@@ -3044,6 +3038,37 @@
         "score": 100,
         "category": "ESL",
         "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12T20:33:19.843716+00:00",
+    "matched_count": 3,
+    "all_count": 4300,
+    "jobs": [
+      {
+        "title": "Mobile Contact Data Entry -- 2",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/mobile-app-development/Mobile-Contact-Data-Entry.html",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Earn 10% on Every Successful Referral | ThesisWala",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/academic-writing/Earn-Every-Successful-Referral",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Editor/a Instagram Est\u00e9tica Lifestyle (Reels & Carruseles)",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/video-editing/Editor-Instagram-Est-tica-Lifestyle.html",
+        "score": 92,
+        "category": "Editing",
+        "source": "freelancer"
       }
     ]
   }
