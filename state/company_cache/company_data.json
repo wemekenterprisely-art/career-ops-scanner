@@ -2,30 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "eQOURSE": {
-    "name": "eQOURSE",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-12T13:41:03.372228+00:00"
-  },
-  "Lima Learning": {
-    "name": "Lima Learning",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-12T13:41:03.373321+00:00"
-  },
   "Saudi Film Commission": {
     "name": "Saudi Film Commission",
     "legitimacy_score": 60,
