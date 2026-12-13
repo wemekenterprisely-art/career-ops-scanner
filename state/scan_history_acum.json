@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-08T18:17:56.491648+00:00",
-    "matched_count": 0,
-    "all_count": 4447,
-    "jobs": []
-  },
-  {
     "date": "2026-11-08T23:34:03.012181+00:00",
     "matched_count": 1,
     "all_count": 4428,
@@ -3021,6 +3015,45 @@
         "score": 97,
         "category": "Admin",
         "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13T08:32:22.631310+00:00",
+    "matched_count": 4,
+    "all_count": 4314,
+    "jobs": [
+      {
+        "title": "Beginner-Friendly English Article Writing",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-English-Article.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Creative Reel Editor & Content Creator",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/video-editing/Creative-Reel-Editor-Content-Creator",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "SEO Articles for Customer Questions",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/research/SEO-Articles-for-Customer-Questions.html",
+        "score": 82,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Proofreader # 26-29440",
+        "company": "US Tech Solutions",
+        "url": "https://www.linkedin.com/jobs/view/proofreader-%23-26-29440-at-us-tech-solutions-4492844051",
+        "score": 100,
+        "category": "Editing",
+        "source": "linkedin"
       }
     ]
   }
