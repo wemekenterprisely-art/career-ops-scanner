@@ -1,36 +1,5 @@
 [
   {
-    "date": "2026-11-09T13:43:57.117545+00:00",
-    "matched_count": 3,
-    "all_count": 4417,
-    "jobs": [
-      {
-        "title": "Oromo Interview Audio Transcription",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/audio-editing/Oromo-Interview-Audio-Transcription",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Online English Teacher Needed",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/teaching-lecturing/Online-English-Teacher-Needed",
-        "score": 97,
-        "category": "ESL",
-        "source": "freelancer"
-      },
-      {
-        "title": "BPO Language Instructor \u2013 English",
-        "company": "ProLingua Bridge",
-        "url": "https://eg.linkedin.com/jobs/view/bpo-language-instructor-%E2%80%93-english-at-prolingua-bridge-4488853918",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-09T22:59:15.774727+00:00",
     "matched_count": 3,
     "all_count": 4441,
@@ -3060,6 +3029,29 @@
         "company": "Freelancer.com",
         "url": "https://www.freelancer.com/projects/blog-writing/Promotional-Blog-Copywriting-Editing",
         "score": 87,
+        "category": "Editing",
+        "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14T04:13:38.034880+00:00",
+    "matched_count": 2,
+    "all_count": 4310,
+    "jobs": [
+      {
+        "title": "B2B & B2G SaaS / CPaaS Copywriter Needed for Global Omnichannel Communication Platform",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/seo/SaaS-CPaaS-Copywriter-Needed-for",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "AI Mentor for Marketing Agency Growth",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/ai-consulting/Mentor-for-Marketing-Agency-Growth",
+        "score": 82,
         "category": "Editing",
         "source": "freelancer"
       }
