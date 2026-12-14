@@ -1,36 +1,5 @@
 [
   {
-    "date": "2026-11-09T22:59:15.774727+00:00",
-    "matched_count": 3,
-    "all_count": 4441,
-    "jobs": [
-      {
-        "title": "PDF-to-Word Typing & Data Entry",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/microsoft-word/PDF-Word-Typing-Data-Entry",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Interpreter (Arabic)",
-        "company": "IOM - UN Migration",
-        "url": "https://gr.linkedin.com/jobs/view/interpreter-arabic-at-iom-un-migration-4488896155",
-        "score": 100,
-        "category": "Arabic Translation",
-        "source": "linkedin"
-      },
-      {
-        "title": "Telugu Proofreader",
-        "company": "Prashanthi Balamandira Trust",
-        "url": "https://in.linkedin.com/jobs/view/telugu-proofreader-at-prashanthi-balamandira-trust-4488840048",
-        "score": 100,
-        "category": "Editing",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-10T02:38:47.811530+00:00",
     "matched_count": 1,
     "all_count": 4412,
@@ -3052,6 +3021,29 @@
         "company": "Freelancer.com",
         "url": "https://www.freelancer.com/projects/ai-consulting/Mentor-for-Marketing-Agency-Growth",
         "score": 82,
+        "category": "Editing",
+        "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14T08:59:28.645694+00:00",
+    "matched_count": 2,
+    "all_count": 4322,
+    "jobs": [
+      {
+        "title": "Bilingual Electronics Product Data Entry",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/ecommerce/Bilingual-Electronics-Product-Data-Entry",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Engaging Product Video Presenter Needed",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/video-editing/Engaging-Product-Video-Presenter-Needed.html",
+        "score": 92,
         "category": "Editing",
         "source": "freelancer"
       }
