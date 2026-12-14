@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-10T02:38:47.811530+00:00",
-    "matched_count": 1,
-    "all_count": 4412,
-    "jobs": [
-      {
-        "title": "Copy Editor",
-        "company": "Information Security Media Group (ISMG)",
-        "url": "https://in.linkedin.com/jobs/view/copy-editor-at-information-security-media-group-ismg-4489176371",
-        "score": 100,
-        "category": "Editing",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-10T13:25:42.667465+00:00",
     "matched_count": 5,
     "all_count": 4417,
@@ -3044,6 +3029,53 @@
         "company": "Freelancer.com",
         "url": "https://www.freelancer.com/projects/video-editing/Engaging-Product-Video-Presenter-Needed.html",
         "score": 92,
+        "category": "Editing",
+        "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14T22:08:17.325257+00:00",
+    "matched_count": 5,
+    "all_count": 4295,
+    "jobs": [
+      {
+        "title": "Multilingual Social Content Creator for Qabail.co",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/content-creation/Multilingual-Social-Content-Creator-for",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Simple Data Labeling Task (Beginners Welcome)",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/data-entry/Simple-Data-Labeling-Task-Beginners",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Post Financial Deals on RedFlagDeals",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/content-writing/Post-Financial-Deals-RedFlagDeals.html",
+        "score": 82,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Arabic Linguist",
+        "company": "Medure International Ayurveda Hospital ,Kottakkal",
+        "url": "https://in.linkedin.com/jobs/view/arabic-linguist-at-medure-international-ayurveda-hospital-kottakkal-4501265268",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "linkedin"
+      },
+      {
+        "title": "Gujarati Book Proofreading Expert Needed",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/book-review/Gujarati-Book-Proofreading-Expert-Needed",
+        "score": 97,
         "category": "Editing",
         "source": "freelancer"
       }
