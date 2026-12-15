@@ -1,52 +1,5 @@
 [
   {
-    "date": "2026-11-10T13:25:42.667465+00:00",
-    "matched_count": 5,
-    "all_count": 4417,
-    "jobs": [
-      {
-        "title": "Proofread & PDF Conversion -2",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/microsoft-word/Proofread-PDF-Conversion",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Social Media Content Creator for Restaurant Brand",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Content-Creator-for-40811002",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Celta or Tefl certified teachers",
-        "company": "4level1",
-        "url": "https://eg.linkedin.com/jobs/view/celta-or-tefl-certified-teachers-at-4level1-4489454818",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "English Teacher (Remote)",
-        "company": "Candellar",
-        "url": "https://mm.linkedin.com/jobs/view/english-teacher-remote-at-candellar-4487998326",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "English Language Instructor",
-        "company": "4level1",
-        "url": "https://eg.linkedin.com/jobs/view/english-language-instructor-at-4level1-4489480056",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-10T20:27:12.586224+00:00",
     "matched_count": 6,
     "all_count": 4426,
@@ -3078,6 +3031,53 @@
         "score": 97,
         "category": "Editing",
         "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15T10:45:08.481059+00:00",
+    "matched_count": 5,
+    "all_count": 4270,
+    "jobs": [
+      {
+        "title": "Ongoing Data Entry & Admin Support",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/google-sheets/Ongoing-Data-Entry-Admin-Support",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Proofreading & Editing Bahasa Melayu Article Content",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/proofreading/Proofreading-Editing-Bahasa-Melayu",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Ouba (ouba.art) - Interactive Romance & Visual Novel Story Blueprints",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/creative-writing/Ouba-ouba-art-Interactive-Romance.html",
+        "score": 92,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Remote GTA6Bible \u2013 Content Creator at GAMURS Group - NoDesk",
+        "company": "Nodesk",
+        "url": "https://nodesk.co/remote-jobs/gamurs-group-gta6bible-content-creator/",
+        "score": 100,
+        "category": "Editing",
+        "source": "nodesk"
+      },
+      {
+        "title": "Binance Content Editor",
+        "company": "Jobspresso",
+        "url": "https://jobspresso.co/job/binance-content-editor-binance/",
+        "score": 90,
+        "category": "Editing",
+        "source": "jobspresso"
       }
     ]
   }
