@@ -1,60 +1,5 @@
 [
   {
-    "date": "2026-11-10T20:27:12.586224+00:00",
-    "matched_count": 6,
-    "all_count": 4426,
-    "jobs": [
-      {
-        "title": "Tutor Pemahaman Bahasa Inggris",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/english-tutoring/Tutor-Pemahaman-Bahasa-Inggris.html",
-        "score": 97,
-        "category": "ESL",
-        "source": "freelancer"
-      },
-      {
-        "title": "Swedish proofread of AI Website Localisation",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/swedish-translator/Swedish-proofread-Website-Localisation",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Mongolian Interview Audio Transcription",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/audio-editing/Mongolian-Interview-Audio-Transcription",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "English Second Language Tutor",
-        "company": "Private Business",
-        "url": "https://eg.linkedin.com/jobs/view/english-second-language-tutor-at-private-business-4489605858",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "Proofreader",
-        "company": "Tonic3",
-        "url": "https://www.linkedin.com/jobs/view/proofreader-at-tonic3-4488374859",
-        "score": 100,
-        "category": "Editing",
-        "source": "linkedin"
-      },
-      {
-        "title": "Proofreader",
-        "company": "Tonic3",
-        "url": "https://www.linkedin.com/jobs/view/proofreader-at-tonic3-4489493392",
-        "score": 100,
-        "category": "Editing",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-11T00:33:10.779853+00:00",
     "matched_count": 2,
     "all_count": 4412,
@@ -3078,6 +3023,45 @@
         "score": 90,
         "category": "Editing",
         "source": "jobspresso"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15T15:05:56.877985+00:00",
+    "matched_count": 4,
+    "all_count": 4242,
+    "jobs": [
+      {
+        "title": "Brand Assistant for TikTok Shop",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/social-media-management/Brand-Assistant-for-TikTok-Shop.html",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "English as a Second Language Instructor",
+        "company": "TESL Toronto",
+        "url": "https://ca.linkedin.com/jobs/view/english-as-a-second-language-instructor-at-tesl-toronto-4501276263",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "English Teacher",
+        "company": "Ezskul365",
+        "url": "https://co.linkedin.com/jobs/view/english-teacher-at-ezskul365-4502605047",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "English Teachers (Fresh Graduates Can Apply)",
+        "company": "PROTEC",
+        "url": "https://gh.linkedin.com/jobs/view/english-teachers-fresh-graduates-can-apply-at-protec-4501418370",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
       }
     ]
   }
