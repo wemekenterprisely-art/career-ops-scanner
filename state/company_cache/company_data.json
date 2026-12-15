@@ -704,5 +704,41 @@
       "Listed on major job board"
     ],
     "last_updated": "2026-12-14T22:06:38.828869+00:00"
+  },
+  "TESL Toronto": {
+    "name": "TESL Toronto",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-15T15:04:33.400193+00:00"
+  },
+  "Ezskul365": {
+    "name": "Ezskul365",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-15T15:04:33.401224+00:00"
+  },
+  "PROTEC": {
+    "name": "PROTEC",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-15T15:04:33.402071+00:00"
   }
 }
