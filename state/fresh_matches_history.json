@@ -3226,6 +3226,114 @@
     "scan_date": "2026-12-15T15:05:33.770815+00:00"
   },
   {
+    "title": "Localization Associate - Arabic Speaker",
+    "company": "EcoVadis",
+    "url": "https://pl.linkedin.com/jobs/view/localization-associate-arabic-speaker-at-ecovadis-4502699126",
+    "location": "Remote \u2014 Warsaw, Mazowieckie, Poland",
+    "posted": "2026-12-15",
+    "description": "Remote (LinkedIn workplace filter). Open the posting for the full description.",
+    "salary": "",
+    "source": "linkedin",
+    "matched_query": "arabic translator",
+    "postedISO": "2026-12-15T00:00:00",
+    "score": 100,
+    "category": "Arabic Translation",
+    "why": [
+      "arabic speaker native fluent bilingual (title)",
+      "remote-friendly"
+    ],
+    "is_fresh": false,
+    "age_hours": 24.98389002027778,
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 85,
+        "reason": "Requires Arabic-English translation, ESL teaching, and academic supervision skills, partially matched by the job description."
+      },
+      "experience_match": {
+        "score": 80,
+        "reason": "Has experience in ESL teaching, academic supervision, and legal translation, partially matched by the job description."
+      },
+      "behavioral_fit": {
+        "score": 85,
+        "reason": "Remote work, flexible schedule, and academic environment, partially aligned with the job requirements."
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "Remote, worldwide, and compatible with the job location."
+      },
+      "career_alignment": {
+        "score": 85,
+        "reason": "Builds toward translation/teaching/academic career, partially aligned with the job description."
+      },
+      "overall_score": 85,
+      "verdict": "Strong Fit",
+      "strengths": [
+        "ESL teaching",
+        "Academic supervision",
+        "Legal translation"
+      ],
+      "gaps": [
+        "US/EU citizenship or visa sponsorship"
+      ],
+      "recommendation": "Waleed has strong skills in ESL teaching, academic supervision, and legal translation, which aligns well with the job's requirements. However, the need for US/EU citizenship or visa sponsorship is a dealbreaker, making this a moderate fit.",
+      "interview_prep": "1. Can you provide examples of how you've supervised graduate-level research studies? 2. How do you approach legal translation in a professional setting? 3. Can you discuss your experience in academic editing and thesis review?",
+      "one_line_summary": "Waleed has strong skills in ESL teaching and legal translation, but requires US/EU citizenship or visa sponsorship, making this a moderate fit for the Localization Associate position."
+    },
+    "ai_insight": "Waleed has strong skills in ESL teaching and legal translation, but requires US/EU citizenship or visa sponsorship, making this a moderate fit for the Localization Associate position.",
+    "ai_overall_score": 85,
+    "ai_verdict": "Strong Fit",
+    "ai_strengths": [
+      "ESL teaching",
+      "Academic supervision",
+      "Legal translation"
+    ],
+    "ai_gaps": [
+      "US/EU citizenship or visa sponsorship"
+    ],
+    "ai_recommendation": "Waleed has strong skills in ESL teaching, academic supervision, and legal translation, which aligns well with the job's requirements. However, the need for US/EU citizenship or visa sponsorship is a dealbreaker, making this a moderate fit.",
+    "ai_interview_prep": "1. Can you provide examples of how you've supervised graduate-level research studies? 2. How do you approach legal translation in a professional setting? 3. Can you discuss your experience in academic editing and thesis review?",
+    "ai_technical_skills": 85,
+    "ai_experience_match": 80,
+    "ai_behavioral_fit": 85,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 85,
+    "is_old_verified": true,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "Needs native Arabic speaker (rare)",
+    "email_guessed": true,
+    "hiring_email": "careers@pl.linkedin.com",
+    "email_verified": false,
+    "all_emails": [
+      "careers@pl.linkedin.com",
+      "hr@pl.linkedin.com",
+      "jobs@pl.linkedin.com"
+    ],
+    "opportunity_score": 30,
+    "company_research": {
+      "name": "EcoVadis",
+      "legitimacy_score": 60,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [],
+      "positive_signals": [
+        "Listed on major job board"
+      ],
+      "last_updated": "2026-12-16T01:02:18.920928+00:00"
+    },
+    "company_legitimacy": 60,
+    "company_summary": "1 positive signals",
+    "score_adjustment": 2,
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/EcoVadis_Localization Associate - Arabic Speaker_20261216.pdf",
+    "cover_letter_type": "translation",
+    "cover_letter_ai": false,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/EcoVadis_Localization Associate - Arabic Speaker_20261216.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "scan_date": "2026-12-16T01:02:34.060414+00:00"
+  },
+  {
     "title": "Grammar Proofreading for High School Essay",
     "company": "Freelancer.com",
     "url": "https://www.freelancer.com/projects/academic-writing/Grammar-Proofreading-for-High-School",
