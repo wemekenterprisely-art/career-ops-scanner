@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-12T01:55:47.929457+00:00",
-    "matched_count": 1,
-    "all_count": 4431,
-    "jobs": [
-      {
-        "title": "Teaching Statement Draft Needed",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/research-writing/Teaching-Statement-Draft-Needed",
-        "score": 97,
-        "category": "Arabic Translation",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-12T13:43:28.785157+00:00",
     "matched_count": 8,
     "all_count": 4361,
@@ -3012,6 +2997,29 @@
         "company": "Freelancer.com",
         "url": "https://www.freelancer.com/projects/article-writing/LinkedIn-Employer-Brand-Strategy.html",
         "score": 82,
+        "category": "Editing",
+        "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16T15:54:26.008113+00:00",
+    "matched_count": 2,
+    "all_count": 4270,
+    "jobs": [
+      {
+        "title": "Job Application Virtual Assistant Needed",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/linkedin/Job-Application-Virtual-Assistant-Needed",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Translate and Proofread Documents",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/content-writing/Translate-Proofread-Documents",
+        "score": 97,
         "category": "Editing",
         "source": "freelancer"
       }
