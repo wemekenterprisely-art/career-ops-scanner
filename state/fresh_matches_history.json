@@ -3677,6 +3677,126 @@
     "scan_date": "2026-12-16T21:35:08.420683+00:00"
   },
   {
+    "title": "Copy Editor (K-10)",
+    "company": "Viva Books Private Limited",
+    "url": "https://in.linkedin.com/jobs/view/copy-editor-k-10-at-viva-books-private-limited-4501642433",
+    "location": "Remote \u2014 New Delhi, Delhi, India",
+    "posted": "2026-12-17",
+    "description": "Remote (LinkedIn workplace filter). Open the posting for the full description.",
+    "salary": "",
+    "source": "linkedin",
+    "matched_query": "proofreader editor",
+    "postedISO": "2026-12-17T00:00:00",
+    "score": 100,
+    "category": "Editing",
+    "why": [
+      "academic editor editing copy editor (title)",
+      "remote-friendly"
+    ],
+    "is_fresh": false,
+    "age_hours": 18.272068246944446,
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 90,
+        "reason": "Job requires Arabic-English translation and academic supervision, which aligns with the candidate's skills and experience."
+      },
+      "experience_match": {
+        "score": 85,
+        "reason": "Candidate has experience in ESL teaching, academic supervision, and legal translation, which are all relevant to the job."
+      },
+      "behavioral_fit": {
+        "score": 80,
+        "reason": "The candidate has experience in remote work and can adapt to a flexible academic environment, which matches the job's requirements."
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "The job is remote, and the candidate is open to worldwide locations, which aligns with the candidate's skills and experience."
+      },
+      "career_alignment": {
+        "score": 90,
+        "reason": "The candidate's career goals align with the job, including translating, teaching, and academic supervision, which is a strong fit."
+      },
+      "overall_score": 87,
+      "verdict": "Strong Fit",
+      "strengths": [
+        "ESL teaching",
+        "Academic supervision",
+        "Legal translation"
+      ],
+      "gaps": [
+        "None"
+      ],
+      "recommendation": "Waleed Ballag's skills and experience make him a strong fit for the Copy Editor role at Viva Books Private Limited. His ability to translate, supervise academic work, and handle legal translation aligns well with the job requirements, making this a highly recommended opportunity.",
+      "interview_prep": [
+        "Can you discuss your experience in academic supervision and how it prepared you for this role?",
+        "How do you approach translating legal documents, and what challenges have you faced in this area?"
+      ],
+      "one_line_summary": "Waleed Ballag's skills in ESL teaching, academic supervision, and legal translation make him a strong fit for the Copy Editor role."
+    },
+    "ai_insight": "Waleed Ballag's skills in ESL teaching, academic supervision, and legal translation make him a strong fit for the Copy Editor role.",
+    "ai_overall_score": 87,
+    "ai_verdict": "Strong Fit",
+    "ai_strengths": [
+      "ESL teaching",
+      "Academic supervision",
+      "Legal translation"
+    ],
+    "ai_gaps": [
+      "None"
+    ],
+    "ai_recommendation": "Waleed Ballag's skills and experience make him a strong fit for the Copy Editor role at Viva Books Private Limited. His ability to translate, supervise academic work, and handle legal translation aligns well with the job requirements, making this a highly recommended opportunity.",
+    "ai_interview_prep": [
+      "Can you discuss your experience in academic supervision and how it prepared you for this role?",
+      "How do you approach translating legal documents, and what challenges have you faced in this area?"
+    ],
+    "ai_technical_skills": 90,
+    "ai_experience_match": 85,
+    "ai_behavioral_fit": 80,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 90,
+    "is_old_verified": true,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "General hiring need",
+    "email_guessed": true,
+    "hiring_email": "careers@in.linkedin.com",
+    "email_verified": false,
+    "all_emails": [
+      "careers@in.linkedin.com",
+      "hr@in.linkedin.com",
+      "jobs@in.linkedin.com"
+    ],
+    "opportunity_score": 30,
+    "company_research": {
+      "name": "Viva Books Private Limited",
+      "legitimacy_score": 60,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [],
+      "positive_signals": [
+        "Listed on major job board"
+      ],
+      "last_updated": "2026-12-17T18:17:18.424036+00:00"
+    },
+    "company_legitimacy": 60,
+    "company_summary": "1 positive signals",
+    "score_adjustment": 2,
+    "ai_cover_letter_content": {
+      "opening": "Hello [Hiring Manager's Name], I am writing to express my enthusiasm for the Copy Editor (K-10) position at Viva Books Private Limited. The job requirements mention expertise in ESL/EFL instruction, which aligns perfectly with my experience as an ESL teacher at esteemed institutions.",
+      "experience": "In my role as an ESL teacher at Higher Institute of Science and Technology and Anwar Al-Hayat School for Private Education, I have had the opportunity to instruct students in both Arabic and English. This has equipped me with a strong foundation in academic supervision and research guidance, as well as the ability to adapt teaching methods to diverse learning styles. My experience as a partner in Al-Safwa Smart School for Private Education has further honed my skills in curriculum development and online teaching, which I believe will be beneficial for the Copy Editor position.",
+      "skills": "I am proficient in academic translation, legal translation, and Microsoft Office Suite (Expert), including expert use of Adobe Photoshop, SPSS Statistical Analysis, and advanced skills in Arabic (Native) and English (C1 Advanced). My ability to provide bidirectional translation and manage cross-cultural communication makes me a valuable asset for the Copy Editor role.",
+      "closing": "I am eager to discuss how my skills and experience can contribute to the success of Viva Books Private Limited. I am available to meet at your earliest convenience and am confident that I can bring a fresh perspective and a dedication to excellence to the Copy Editor position. Please feel free to contact me at [Your Email] to arrange an interview. I look forward to the possibility of this opportunity. Thank you for considering my application. Best regards, Mr. Waleed Ballag"
+    },
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/Viva Books Private Limited_Copy Editor (K-10)_20261217.pdf",
+    "cover_letter_type": "proofreading",
+    "cover_letter_ai": true,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/Viva Books Private Limited_Copy Editor (K-10)_20261217.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "scan_date": "2026-12-17T18:17:43.930429+00:00"
+  },
+  {
     "title": "Grammar Proofreading for High School Essay",
     "company": "Freelancer.com",
     "url": "https://www.freelancer.com/projects/academic-writing/Grammar-Proofreading-for-High-School",
@@ -10267,6 +10387,122 @@
     "interview_prep_generated": true,
     "interview_question_count": 12,
     "scan_date": "2026-12-17T11:33:19.853350+00:00"
+  },
+  {
+    "title": "Proofread English Converter Text",
+    "company": "Freelancer.com",
+    "url": "https://www.freelancer.com/projects/content-writing/Proofread-English-Converter-Text",
+    "location": "Remote (Worldwide)",
+    "posted": "2026-12-17T16:30:40+00:00",
+    "description": "I need the English text used in my Word-to-PDF converter proofread for spelling and grammar only. Please correct errors while preserving the original wording, meaning, and tone. The final deliverable should be a clean, corrected version of the text ready to use in the converter.",
+    "salary": "750.0-1250.0 INR",
+    "source": "freelancer",
+    "postedISO": "2026-12-17T16:30:40+00:00",
+    "score": 97,
+    "category": "Editing",
+    "why": [
+      "proofreader proofreading proofread (title+description)"
+    ],
+    "is_fresh": true,
+    "age_hours": 1.7609633569444445,
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 85,
+        "reason": "Job requires proofreading and correction of English text, which matches ESL/EFL instruction and academic supervision skills."
+      },
+      "experience_match": {
+        "score": 85,
+        "reason": "Direct experience in proofreading and correcting English text, aligning with the job description."
+      },
+      "behavioral_fit": {
+        "score": 90,
+        "reason": "Remote work, flexible schedule, and academic environment align well with the candidate's career goals."
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "Remote work is compatible with the candidate's location and lifestyle."
+      },
+      "career_alignment": {
+        "score": 95,
+        "reason": "Job aligns with the candidate's career goals of secure stable remote work in translation or ESL teaching."
+      },
+      "overall_score": 88,
+      "verdict": "Strong Fit",
+      "strengths": [
+        "Strong proofreading skills",
+        "Experience in academic supervision",
+        "Remote work compatibility"
+      ],
+      "gaps": [
+        "None"
+      ],
+      "recommendation": "Waleed Ballag's skills and experience align well with the job requirements, making this a strong fit. The candidate's ability to proofread English text and supervise academic research studies will be valuable in this role.",
+      "interview_prep": [
+        "Can you describe a time when you had to proofread and correct academic text?",
+        "How do you approach proofreading and ensuring the tone and meaning are preserved in a translation project?"
+      ],
+      "one_line_summary": "A strong fit for the Proofread English Converter Text job, with proven skills in academic supervision and proofreading."
+    },
+    "ai_insight": "A strong fit for the Proofread English Converter Text job, with proven skills in academic supervision and proofreading.",
+    "ai_overall_score": 88,
+    "ai_verdict": "Strong Fit",
+    "ai_strengths": [
+      "Strong proofreading skills",
+      "Experience in academic supervision",
+      "Remote work compatibility"
+    ],
+    "ai_gaps": [
+      "None"
+    ],
+    "ai_recommendation": "Waleed Ballag's skills and experience align well with the job requirements, making this a strong fit. The candidate's ability to proofread English text and supervise academic research studies will be valuable in this role.",
+    "ai_interview_prep": [
+      "Can you describe a time when you had to proofread and correct academic text?",
+      "How do you approach proofreading and ensuring the tone and meaning are preserved in a translation project?"
+    ],
+    "ai_technical_skills": 85,
+    "ai_experience_match": 85,
+    "ai_behavioral_fit": 90,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 95,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "General hiring need",
+    "email_guessed": false,
+    "hiring_email": "support@freelancer.com",
+    "email_verified": false,
+    "all_emails": [
+      "support@freelancer.com",
+      "press@freelancer.com"
+    ],
+    "opportunity_score": 30,
+    "company_research": {
+      "name": "Freelancer.com",
+      "legitimacy_score": 40,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [
+        "Freelance platform (may not be full-time)"
+      ],
+      "positive_signals": [],
+      "last_updated": "2026-12-06T14:16:18.774423+00:00"
+    },
+    "company_legitimacy": 40,
+    "company_summary": "1 red flags",
+    "score_adjustment": -3,
+    "ai_cover_letter_content": {
+      "opening": "Dear [Recipient's Name],\n\nI am writing to express my enthusiasm for the Proofread English Converter Text position at Freelancer.com. My extensive experience in ESL education, coupled with my native proficiency in both Arabic and English, makes me an ideal candidate for this role.\n\nSpecifically, I have the skills and experience necessary to correct errors while preserving the original wording, meaning, and tone of the text, ensuring that the final deliverable is clean and ready for use in the converter. I am eager to contribute my expertise and ensure that the quality of work meets the high standards of this project.",
+      "experience": "In my role as an ESL teacher and secondary supervisor at Higher Institute of Science and Technology, I have been instrumental in teaching English as a second language. This experience has equipped me with the necessary skills to identify and correct grammatical errors, maintaining the integrity of the original text while ensuring clarity and coherence.",
+      "skills": "My skills include Academic Supervision & Research Guidance, Academic Editing & Thesis Review, and ESL/EFL Instruction. I possess the ability to translate between Arabic and English, ensuring seamless bidirectional communication and understanding. Additionally, my proficiency in Microsoft Office Suite (Expert), Adobe Photoshop, SPSS Statistical Analysis, and academic integrity compliance are valuable assets in the job description.",
+      "closing": "Thank you for considering my application. I am available for an interview and would be delighted to discuss how my qualifications align with the requirements of this position. Please contact me at [Your Email] or [Your Phone Number] to set up a time to meet. I look forward to the opportunity to contribute my skills and knowledge to your team. Best regards,\n\nMr. Waleed Ballag"
+    },
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/Freelancer.com_Proofread English Converter Text_20261217.pdf",
+    "cover_letter_type": "general",
+    "cover_letter_ai": true,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/Freelancer.com_Proofread English Converter Text_20261217.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "scan_date": "2026-12-17T18:17:43.930429+00:00"
   },
   {
     "title": "Editor/a Instagram Est\u00e9tica Lifestyle (Reels & Carruseles)",
