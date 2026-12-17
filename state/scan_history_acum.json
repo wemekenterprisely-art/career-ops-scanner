@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-11-13T01:01:53.328656+00:00",
-    "matched_count": 2,
-    "all_count": 4394,
-    "jobs": [
-      {
-        "title": "Short-Form Video & Content Creator",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/ai-content-creation/Short-Form-Video-Content-Creator",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Social Media Copywriter Needed",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/social-media-marketing/Social-Media-Copywriter-Needed-40815640",
-        "score": 87,
-        "category": "Editing",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-13T13:05:10.993999+00:00",
     "matched_count": 7,
     "all_count": 4396,
@@ -2984,5 +2961,36 @@
     "matched_count": 0,
     "all_count": 4253,
     "jobs": []
+  },
+  {
+    "date": "2026-12-17T11:33:42.536043+00:00",
+    "matched_count": 3,
+    "all_count": 4264,
+    "jobs": [
+      {
+        "title": "Entry level content writers and blog writers needed",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/blog-writing/Entry-level-content-writers-blog-40871399.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Data Entry Specialist (Hourly, 3-4 Hours Daily, 3-Day Starter)",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/administrative-support/Ongoing-Data-Entry-Admin-Support-40867465",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Virtual Assistant for Email Scheduling -- 2",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/data-processing/Virtual-Assistant-for-Email-Scheduling",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      }
+    ]
   }
 ]
