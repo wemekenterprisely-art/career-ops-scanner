@@ -2,31 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "ReliefWeb": {
-    "name": "ReliefWeb",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-16T22:53:12.219302+00:00"
-  },
-  "Witherslack Group": {
-    "name": "Witherslack Group",
-    "legitimacy_score": 65,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board",
-      "Appears to be registered business"
-    ],
-    "last_updated": "2026-11-16T22:53:12.220055+00:00"
-  },
   "EnglishLab Academy": {
     "name": "EnglishLab Academy",
     "legitimacy_score": 60,
