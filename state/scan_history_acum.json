@@ -1,52 +1,5 @@
 [
   {
-    "date": "2026-11-13T20:29:29.306965+00:00",
-    "matched_count": 5,
-    "all_count": 4385,
-    "jobs": [
-      {
-        "title": "Content Creator \u2013 Short Form Video & AI Content",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/content-creation/Content-Creator-Short-Form-Video",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Junior Copywriter",
-        "company": "Who Gives A Crap",
-        "url": "https://jobicy.com/jobs/161948-junior-copywriter",
-        "score": 100,
-        "category": "Editing",
-        "source": "jobicy"
-      },
-      {
-        "title": "Bilingual (Arabic/English) Social Media & Performance Marketer \u2013 Multi-Brand (UAE)",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/social-media-management/Bilingual-Arabic-English-Social-Media",
-        "score": 97,
-        "category": "Arabic Translation",
-        "source": "freelancer"
-      },
-      {
-        "title": "Virtual Assistant for Marketing Automation",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/video-editing/Virtual-Assistant-for-Marketing",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Qualified ESL Teachers for Young Learners",
-        "company": "LANGUAGE POINT",
-        "url": "https://it.linkedin.com/jobs/view/qualified-esl-teachers-for-young-learners-at-language-point-4488237246",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-14T00:49:19.375576+00:00",
     "matched_count": 1,
     "all_count": 4387,
@@ -2949,6 +2902,45 @@
         "url": "https://in.linkedin.com/jobs/view/copy-editor-k-10-at-viva-books-private-limited-4501642433",
         "score": 100,
         "category": "Editing",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17T23:35:07.890125+00:00",
+    "matched_count": 4,
+    "all_count": 4250,
+    "jobs": [
+      {
+        "title": "Dari Audio Transcription and Translation",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/dari-translator/Dari-Audio-Transcription-Translation",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Remote Job Hunter Needed \u2014 Find & Track Hourly Remote Roles That Match My Resume",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/copywriting/Desired-Results-You-are-highly",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Arabic, Farsi, Pashto, Urdo, Turkish and Hindi Translator and interpreter",
+        "company": "Arabic Language Service, LLC",
+        "url": "https://www.linkedin.com/jobs/view/arabic-farsi-pashto-urdo-turkish-and-hindi-translator-and-interpreter-at-arabic-language-service-llc-4502462998",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "linkedin"
+      },
+      {
+        "title": "English Instructor",
+        "company": "4level1",
+        "url": "https://eg.linkedin.com/jobs/view/english-instructor-at-4level1-4502436391",
+        "score": 100,
+        "category": "ESL",
         "source": "linkedin"
       }
     ]
