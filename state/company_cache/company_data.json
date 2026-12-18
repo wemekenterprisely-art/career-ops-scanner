@@ -2,18 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Suvidha Holding": {
-    "name": "Suvidha Holding",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-18T13:51:31.252512+00:00"
-  },
   "4level1": {
     "name": "4level1",
     "legitimacy_score": 60,
@@ -716,5 +704,41 @@
       "Listed on major job board"
     ],
     "last_updated": "2026-12-18T11:03:20.626356+00:00"
+  },
+  "English for Life": {
+    "name": "English for Life",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-18T18:05:20.140322+00:00"
+  },
+  "Kansas City Kansas Community College": {
+    "name": "Kansas City Kansas Community College",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-18T18:05:20.141103+00:00"
+  },
+  "Wise Education": {
+    "name": "Wise Education",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-18T18:05:20.141618+00:00"
   }
 }
