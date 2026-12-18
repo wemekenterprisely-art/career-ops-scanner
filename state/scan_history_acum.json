@@ -1,84 +1,5 @@
 [
   {
-    "date": "2026-11-14T18:41:55.165918+00:00",
-    "matched_count": 9,
-    "all_count": 4327,
-    "jobs": [
-      {
-        "title": "Excel Data Entry Kaam",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/data-management/Excel-Data-Entry-Kaam.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Romantic Narrative Poem Creation",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/content-writing/Romantic-Narrative-Poem-Creation.html",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Romantic Story Proofreading Needed",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/copy-editing/Romantic-Story-Proofreading-Needed",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Hard-to-Read Handwriting Transcription",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/copy-editing/Hard-Read-Handwriting-Transcription",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Sehyog: Senior English Tutor (UK Curriculum)",
-        "company": "Sehyog",
-        "url": "https://weworkremotely.com/remote-jobs/sehyog-senior-english-tutor-uk-curriculum",
-        "score": 100,
-        "category": "ESL",
-        "source": "weworkremotely"
-      },
-      {
-        "title": "Professional Proofreader Needed for Document Editing and Proofreading",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/writing/Professional-Proofreader-Needed-for",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Proofreader Needed for Grammar Corrections",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/copy-editing/Proofreader-Needed-for-Grammar",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "ComPsych Corporation: \u0645\u0633\u062a\u0634\u0627\u0631 \u062a\u0648\u062c\u064a\u0647 (Guidance Consultant)",
-        "company": "ComPsych Corporation",
-        "url": "https://weworkremotely.com/remote-jobs/compsych-corporation-guidance-consultant",
-        "score": 72,
-        "category": "Arabic Translation",
-        "source": "weworkremotely"
-      },
-      {
-        "title": "Full-Service YouTube Content Creation",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/script-writing/Full-Service-YouTube-Content-Creation",
-        "score": 67,
-        "category": "Editing",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-14T23:49:41.910387+00:00",
     "matched_count": 2,
     "all_count": 4318,
@@ -2949,6 +2870,29 @@
         "url": "https://ph.linkedin.com/jobs/view/home-based-online-esl-teacher-at-wise-education-4503973027",
         "score": 100,
         "category": "ESL",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18T23:31:02.883689+00:00",
+    "matched_count": 2,
+    "all_count": 4244,
+    "jobs": [
+      {
+        "title": "English Teacher",
+        "company": "Think Academy U.S",
+        "url": "https://ca.linkedin.com/jobs/view/english-teacher-at-think-academy-u-s-4504139705",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Proofreader- GN Hearing",
+        "company": "ReSound",
+        "url": "https://www.linkedin.com/jobs/view/proofreader-gn-hearing-at-resound-4502941782",
+        "score": 100,
+        "category": "Editing",
         "source": "linkedin"
       }
     ]
