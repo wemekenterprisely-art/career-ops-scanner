@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-14T00:49:19.375576+00:00",
-    "matched_count": 1,
-    "all_count": 4387,
-    "jobs": [
-      {
-        "title": "English Language Expert (Ireland)",
-        "company": "micro1",
-        "url": "https://himalayas.app/companies/micro1/jobs/english-language-expert-ireland?utm_source=api",
-        "score": 100,
-        "category": "ESL",
-        "source": "himalayas"
-      }
-    ]
-  },
-  {
     "date": "2026-11-14T12:01:33.500450+00:00",
     "matched_count": 3,
     "all_count": 4381,
@@ -2941,6 +2926,29 @@
         "url": "https://eg.linkedin.com/jobs/view/english-instructor-at-4level1-4502436391",
         "score": 100,
         "category": "ESL",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18T11:04:10.794138+00:00",
+    "matched_count": 2,
+    "all_count": 4237,
+    "jobs": [
+      {
+        "title": "Nightlife Content Creator \u2013 Videography & Instagram Reels Editing",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/instagram-marketing/Nightlife-Content-Creator-Videography",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Arabic Translator - Future Opportunity",
+        "company": "Wasael Property Management",
+        "url": "https://ae.linkedin.com/jobs/view/arabic-translator-future-opportunity-at-wasael-property-management-4502918415",
+        "score": 100,
+        "category": "Arabic Translation",
         "source": "linkedin"
       }
     ]
