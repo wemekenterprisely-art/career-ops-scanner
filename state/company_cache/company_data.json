@@ -740,5 +740,29 @@
       "Listed on major job board"
     ],
     "last_updated": "2026-12-18T18:05:20.141618+00:00"
+  },
+  "Think Academy U.S": {
+    "name": "Think Academy U.S",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-18T23:30:21.181076+00:00"
+  },
+  "ReSound": {
+    "name": "ReSound",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-18T23:30:21.182039+00:00"
   }
 }
