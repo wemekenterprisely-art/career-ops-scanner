@@ -1,36 +1,5 @@
 [
   {
-    "date": "2026-11-14T12:01:33.500450+00:00",
-    "matched_count": 3,
-    "all_count": 4381,
-    "jobs": [
-      {
-        "title": "Excel Text Proofreading & Correction",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/english-grammar/Excel-Text-Proofreading-Correction",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Handwritten Notes Typist Needed",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/typing/Handwritten-Notes-Typist-Needed",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Arabic Linguistic Expert",
-        "company": "Gradient Consulting",
-        "url": "https://no.linkedin.com/jobs/view/arabic-linguistic-expert-at-gradient-consulting-4489311026",
-        "score": 100,
-        "category": "Arabic Translation",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-14T18:41:55.165918+00:00",
     "matched_count": 9,
     "all_count": 4327,
@@ -2949,6 +2918,37 @@
         "url": "https://ae.linkedin.com/jobs/view/arabic-translator-future-opportunity-at-wasael-property-management-4502918415",
         "score": 100,
         "category": "Arabic Translation",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18T18:06:20.693859+00:00",
+    "matched_count": 3,
+    "all_count": 4236,
+    "jobs": [
+      {
+        "title": "Full-Time Bilingual English Teacher | Speaking Anxiety Support",
+        "company": "English for Life",
+        "url": "https://pt.linkedin.com/jobs/view/full-time-bilingual-english-teacher-speaking-anxiety-support-at-english-for-life-4504112167",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "English as a Second Language Instructor",
+        "company": "Kansas City Kansas Community College",
+        "url": "https://www.linkedin.com/jobs/view/english-as-a-second-language-instructor-at-kansas-city-kansas-community-college-4502078158",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Home-based Online ESL Teacher",
+        "company": "Wise Education",
+        "url": "https://ph.linkedin.com/jobs/view/home-based-online-esl-teacher-at-wise-education-4503973027",
+        "score": 100,
+        "category": "ESL",
         "source": "linkedin"
       }
     ]
