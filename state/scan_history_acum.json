@@ -1,60 +1,5 @@
 [
   {
-    "date": "2026-11-15T19:24:10.824768+00:00",
-    "matched_count": 6,
-    "all_count": 4363,
-    "jobs": [
-      {
-        "title": "Accurate Academic Document Translation and Proofreading",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/english-us-translator/Accurate-Academic-Document-Translation",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Long Term Virtual Assistant Needed only- Canada & US !",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/microsoft-office/Long-Term-Virtual-Assistant-Needed",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Hiring Now! Entry-Level English Teacher (ESL) | No Experience Needed",
-        "company": "English 1",
-        "url": "https://au.linkedin.com/jobs/view/hiring-now%21-entry-level-english-teacher-esl-no-experience-needed-at-english-1-4491252373",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "Hiring Now! Entry-Level English Teacher (ESL) | No Experience Needed",
-        "company": "English 1",
-        "url": "https://au.linkedin.com/jobs/view/hiring-now%21-entry-level-english-teacher-esl-no-experience-needed-at-english-1-4491251413",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "Remote ESL Teacher for Young Learners | Online Teaching Jobs for American Expats",
-        "company": "The Really Great Teacher Company",
-        "url": "https://th.linkedin.com/jobs/view/remote-esl-teacher-for-young-learners-online-teaching-jobs-for-american-expats-at-the-really-great-teacher-company-4489364306",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "SEO Content Editor - Native or Expert English Capability",
-        "company": "Premier Online Marketing",
-        "url": "https://mx.linkedin.com/jobs/view/seo-content-editor-native-or-expert-english-capability-at-premier-online-marketing-4490239398",
-        "score": 100,
-        "category": "Editing",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-15T23:54:29.408535+00:00",
     "matched_count": 1,
     "all_count": 4363,
@@ -2915,6 +2860,53 @@
         "title": "English Language Instructor",
         "company": "The Scholars Higher Education Route",
         "url": "https://in.linkedin.com/jobs/view/english-language-instructor-at-the-scholars-higher-education-route-4502586834",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19T22:58:15.626088+00:00",
+    "matched_count": 5,
+    "all_count": 4234,
+    "jobs": [
+      {
+        "title": "Writing and Editing Support",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/article-writing/Writing-Editing-Support.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Data Entry Task",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/data-entry/Accurate-Data-Entry-Support-Needed.html",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Data Entry Task for Bangladesh",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/typing/Data-Entry-Task-for-Bangladesh.html",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Entry-Level English Teacher",
+        "company": "English 1",
+        "url": "https://au.linkedin.com/jobs/view/entry-level-english-teacher-at-english-1-4504347991",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "English Language Trainer & Academic Educator in Guntur (Hybrid)",
+        "company": "SR Edu Technologies Pvt Ltd",
+        "url": "https://in.linkedin.com/jobs/view/english-language-trainer-academic-educator-in-guntur-hybrid-at-sr-edu-technologies-pvt-ltd-4504194385",
         "score": 100,
         "category": "ESL",
         "source": "linkedin"
