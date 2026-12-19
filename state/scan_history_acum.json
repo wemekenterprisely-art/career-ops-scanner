@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-11-14T23:49:41.910387+00:00",
-    "matched_count": 2,
-    "all_count": 4318,
-    "jobs": [
-      {
-        "title": "Accurate Handwritten Document Typing",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/transcription/Accurate-Handwritten-Document-Typing-40818511.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Proofreading, Editing, and Cover Design for Seven Books",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/editing/Proofreading-Editing-Cover-Design-for",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-15T12:37:59.295022+00:00",
     "matched_count": 2,
     "all_count": 4380,
@@ -2893,6 +2870,61 @@
         "url": "https://www.linkedin.com/jobs/view/proofreader-gn-hearing-at-resound-4502941782",
         "score": 100,
         "category": "Editing",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19T10:36:43.148944+00:00",
+    "matched_count": 6,
+    "all_count": 4239,
+    "jobs": [
+      {
+        "title": "Entry-Level Resume Writing",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/content-writing/Entry-Level-Resume-Writing-40874774.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Digitalisasi Dokumen dan Kartu Nama",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/data-management/Digitalisasi-Dokumen-dan-Kartu-Nama.html",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Proofread JioMart Beauty Listings",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/content-writing/Proofread-JioMart-Beauty-Listings",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "AD - Linguist - CAT III - Arabic - Modern Standard - FGGA",
+        "company": "Arrow Security & Training LLC",
+        "url": "https://www.linkedin.com/jobs/view/ad-linguist-cat-iii-arabic-modern-standard-fgga-at-arrow-security-training-llc-4504199181",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "linkedin"
+      },
+      {
+        "title": "BW/DH - Linguist - CAT III - Arabic-Tunisian/Algerian - FGGA",
+        "company": "Arrow Security & Training LLC",
+        "url": "https://www.linkedin.com/jobs/view/bw-dh-linguist-cat-iii-arabic-tunisian-algerian-fgga-at-arrow-security-training-llc-4504187637",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "linkedin"
+      },
+      {
+        "title": "TESOL TRAINER - Gi\u00e1o Vi\u00ean Gi\u1ea3ng D\u1ea1y TESOL",
+        "company": "ETP TESOL - TEFL International Vietnam",
+        "url": "https://vn.linkedin.com/jobs/view/tesol-trainer-gi%C3%A1o-vi%C3%AAn-gi%E1%BA%A3ng-d%E1%BA%A1y-tesol-at-etp-tesol-tefl-international-vietnam-4503311777",
+        "score": 100,
+        "category": "ESL",
         "source": "linkedin"
       }
     ]
