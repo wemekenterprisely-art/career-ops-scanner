@@ -2,16 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Pavago": {
-    "name": "Pavago",
-    "legitimacy_score": 50,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [],
-    "last_updated": "2026-11-20T01:45:42.807893+00:00"
-  },
   "WPP Production": {
     "name": "WPP Production",
     "legitimacy_score": 60,
@@ -782,5 +772,17 @@
       "Appears to be registered business"
     ],
     "last_updated": "2026-12-19T22:56:50.356632+00:00"
+  },
+  "Gateway International Montessori School": {
+    "name": "Gateway International Montessori School",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-20T10:43:29.564075+00:00"
   }
 }
