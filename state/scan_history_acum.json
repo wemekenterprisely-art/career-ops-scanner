@@ -1,76 +1,5 @@
 [
   {
-    "date": "2026-11-16T13:34:32.061099+00:00",
-    "matched_count": 8,
-    "all_count": 4336,
-    "jobs": [
-      {
-        "title": "Excel Data Entry & Cleanup",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/data-analysis/Excel-Data-Entry-Cleanup-40820821.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Email Reply Drafting Assistants",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/email-handling/Email-Reply-Drafting-Assistants.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "English Letter Handwriting Transcription",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/copy-editing/English-Letter-Handwriting-Transcription",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Contact List Transcription & Cleanup",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/proofreading/Contact-List-Transcription-Cleanup",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Virtual Assistant for Tutoring Business",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/social-media-management/Virtual-Assistant-for-Tutoring-Business",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Transcribe English Handwritten Notes",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/editing/Transcribe-English-Handwritten-Notes",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Quick Academic Proofreading Needed",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/microsoft-word/Quick-Academic-Proofreading-Needed",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Android App Review Article Writer",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/technical-writing/Android-App-Review-Article-Writer",
-        "score": 87,
-        "category": "Editing",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-16T22:55:14.690590+00:00",
     "matched_count": 7,
     "all_count": 4360,
@@ -2923,6 +2852,85 @@
         "title": "English Teacher",
         "company": "Gateway International Montessori School",
         "url": "https://eg.linkedin.com/jobs/view/english-teacher-at-gateway-international-montessori-school-4502599989",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20T17:48:42.274439+00:00",
+    "matched_count": 9,
+    "all_count": 4217,
+    "jobs": [
+      {
+        "title": "Write 40 Spoiler-Free Movie Reviews",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/blog-writing/Write-Spoiler-Free-Movie-Reviews.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Irish (Gaeilge) Language Project Contributor",
+        "company": "Productive Playhouse",
+        "url": "https://himalayas.app/companies/productive-playhouse/jobs/irish-gaeilge-language-project-contributor?utm_source=api",
+        "score": 100,
+        "category": "Admin",
+        "source": "himalayas"
+      },
+      {
+        "title": "Burmese Language Project Contributor",
+        "company": "Productive Playhouse",
+        "url": "https://himalayas.app/companies/productive-playhouse/jobs/burmese-language-project-contributor?utm_source=api",
+        "score": 100,
+        "category": "Admin",
+        "source": "himalayas"
+      },
+      {
+        "title": "Proofread Business Word Document",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/business-writing/Proofread-Business-Word-Document",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Arabic Conversion Copywriter \u2013 Saudi Market, Social, Email & Funnels",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/copywriting/Arabic-Conversion-Copywriter-Saudi",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Experienced, qualified English Teacher.",
+        "company": "New York Studio of Languages",
+        "url": "https://za.linkedin.com/jobs/view/experienced-qualified-english-teacher-at-new-york-studio-of-languages-4502813648",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "English Instructor ( CELTA & TEFL Holders Only )",
+        "company": "4level1",
+        "url": "https://eg.linkedin.com/jobs/view/english-instructor-celta-tefl-holders-only-at-4level1-4504514525",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "English tutor (Homeoffice m\u00f6glich) (m/w/d)",
+        "company": "Nachhilfeunterricht",
+        "url": "https://de.linkedin.com/jobs/view/english-tutor-homeoffice-m%C3%B6glich-m-w-d-at-nachhilfeunterricht-4503612252",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "English Teacher (TEFL-Holder)",
+        "company": "4level1",
+        "url": "https://eg.linkedin.com/jobs/view/english-teacher-tefl-holder-at-4level1-4504520044",
         "score": 100,
         "category": "ESL",
         "source": "linkedin"
