@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-15T23:54:29.408535+00:00",
-    "matched_count": 1,
-    "all_count": 4363,
-    "jobs": [
-      {
-        "title": "US/Canada Virtual Assistant Needed",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/social-media-management/Canada-Virtual-Assistant-Needed.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-16T13:34:32.061099+00:00",
     "matched_count": 8,
     "all_count": 4336,
@@ -2907,6 +2892,37 @@
         "title": "English Language Trainer & Academic Educator in Guntur (Hybrid)",
         "company": "SR Edu Technologies Pvt Ltd",
         "url": "https://in.linkedin.com/jobs/view/english-language-trainer-academic-educator-in-guntur-hybrid-at-sr-edu-technologies-pvt-ltd-4504194385",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20T10:44:37.711250+00:00",
+    "matched_count": 3,
+    "all_count": 4209,
+    "jobs": [
+      {
+        "title": "Modern Real Estate Content Creation",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/social-media-marketing/Modern-Real-Estate-Content-Creation",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Professional Virtual Assistant, Data Entry & Digital Services Versatile Online Support Assistant",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/canva/Professional-Virtual-Assistant-Data",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "English Teacher",
+        "company": "Gateway International Montessori School",
+        "url": "https://eg.linkedin.com/jobs/view/english-teacher-at-gateway-international-montessori-school-4502599989",
         "score": 100,
         "category": "ESL",
         "source": "linkedin"
