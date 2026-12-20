@@ -1,68 +1,5 @@
 [
   {
-    "date": "2026-11-16T22:55:14.690590+00:00",
-    "matched_count": 7,
-    "all_count": 4360,
-    "jobs": [
-      {
-        "title": "Proofread 10k-Word Stage Play",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/script-writing/Proofread-Word-Stage-Play",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Data Entry 400 Records from PDF + Cleaning + Excel Analysis Report",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/data-analysis/Data-Entry-Records-from-PDF",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Engaging Marketing Content Creation -- 2",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/email-marketing/Engaging-Marketing-Content-Creation",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Lifestyle Video Content Creator",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/content-creation/Lifestyle-Video-Content-Creator",
-        "score": 87,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Translator (Arabic/English)",
-        "company": "ReliefWeb",
-        "url": "https://cd.linkedin.com/jobs/view/translator-arabic-english-at-reliefweb-4490903650",
-        "score": 100,
-        "category": "Arabic Translation",
-        "source": "linkedin"
-      },
-      {
-        "title": "English Teacher - Online",
-        "company": "Witherslack Group",
-        "url": "https://uk.linkedin.com/jobs/view/english-teacher-online-at-witherslack-group-4490693313",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "Hiring Now! Entry-Level English Teacher (ESL) | No Experience Needed",
-        "company": "English 1",
-        "url": "https://au.linkedin.com/jobs/view/hiring-now%21-entry-level-english-teacher-esl-no-experience-needed-at-english-1-4490125989",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-17T02:51:44.776130+00:00",
     "matched_count": 1,
     "all_count": 4350,
@@ -2931,6 +2868,37 @@
         "title": "English Teacher (TEFL-Holder)",
         "company": "4level1",
         "url": "https://eg.linkedin.com/jobs/view/english-teacher-tefl-holder-at-4level1-4504520044",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20T23:16:36.444152+00:00",
+    "matched_count": 3,
+    "all_count": 4209,
+    "jobs": [
+      {
+        "title": "Luxury Lifestyle Content Creation",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/photography/Luxury-Lifestyle-Content-Creation.html",
+        "score": 87,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Computational Linguist (Arabic) - AI Training",
+        "company": "Braintrust",
+        "url": "https://pl.linkedin.com/jobs/view/computational-linguist-arabic-ai-training-at-braintrust-4504547196",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "linkedin"
+      },
+      {
+        "title": "Remote Online English Tutor (Long-Term Stability & Global Growth | Work From Home)",
+        "company": "Beacon Academy Ltd",
+        "url": "https://eg.linkedin.com/jobs/view/remote-online-english-tutor-long-term-stability-global-growth-work-from-home-at-beacon-academy-ltd-4504543145",
         "score": 100,
         "category": "ESL",
         "source": "linkedin"
