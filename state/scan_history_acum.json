@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-17T02:51:44.776130+00:00",
-    "matched_count": 1,
-    "all_count": 4350,
-    "jobs": [
-      {
-        "title": "PhD Mathematics Thesis Proofreading",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/academic-writing/PhD-Mathematics-Thesis-Proofreading",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-17T14:15:51.243748+00:00",
     "matched_count": 4,
     "all_count": 729,
@@ -2902,6 +2887,21 @@
         "score": 100,
         "category": "ESL",
         "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21T12:44:02.325688+00:00",
+    "matched_count": 1,
+    "all_count": 4168,
+    "jobs": [
+      {
+        "title": "Social Media Management for Coaching",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Management-for-Coaching.html",
+        "score": 82,
+        "category": "Editing",
+        "source": "freelancer"
       }
     ]
   }
