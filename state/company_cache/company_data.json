@@ -2,42 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "ENRICHY Academy": {
-    "name": "ENRICHY Academy",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-21T13:20:24.710646+00:00"
-  },
-  "National Heritage Academies": {
-    "name": "National Heritage Academies",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-21T13:20:24.711484+00:00"
-  },
-  "ninety9cents": {
-    "name": "ninety9cents",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-21T20:01:14.670619+00:00"
-  },
   "Ysleta Independent School District": {
     "name": "Ysleta Independent School District",
     "legitimacy_score": 60,
@@ -843,5 +807,17 @@
       "Appears to be registered business"
     ],
     "last_updated": "2026-12-20T23:15:51.699284+00:00"
+  },
+  "OTCA": {
+    "name": "OTCA",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-21T21:33:13.338306+00:00"
   }
 }
