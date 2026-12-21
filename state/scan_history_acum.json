@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-11-17T14:15:51.243748+00:00",
-    "matched_count": 4,
-    "all_count": 729,
-    "jobs": [
-      {
-        "title": "Exact Handwritten Letter Transcription",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/word-processing/Exact-Handwritten-Letter-Transcription",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "sehat sehat orang baik, jangan lupa selalu bersedekah",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/content-writing/sehat-sehat-orang-baik-jangan.html",
-        "score": 82,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Hiring English Teacher (Remote)",
-        "company": "Candellar",
-        "url": "https://mm.linkedin.com/jobs/view/hiring-english-teacher-remote-at-candellar-4490986409",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "English Tutor Online (Remote)",
-        "company": "EnglishLab Academy",
-        "url": "https://eg.linkedin.com/jobs/view/english-tutor-online-remote-at-englishlab-academy-4490423243",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-17T21:39:01.762724+00:00",
     "matched_count": 4,
     "all_count": 4323,
@@ -2902,6 +2863,29 @@
         "score": 82,
         "category": "Editing",
         "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21T21:33:57.114907+00:00",
+    "matched_count": 2,
+    "all_count": 4175,
+    "jobs": [
+      {
+        "title": "Virtual Assistant for Customer Engagement",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/customer-service/Virtual-Assistant-for-Customer-40878202.html",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "IELTS & English Tutor (Remote)",
+        "company": "OTCA",
+        "url": "https://id.linkedin.com/jobs/view/ielts-english-tutor-remote-at-otca-4503673025",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
       }
     ]
   }
