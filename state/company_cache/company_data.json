@@ -2,18 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Shabak - Israeli Security Agency - Career": {
-    "name": "Shabak - Israeli Security Agency - Career",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-22T13:10:00.514412+00:00"
-  },
   "resonads GmbH": {
     "name": "resonads GmbH",
     "legitimacy_score": 50,
@@ -819,5 +807,29 @@
       "Listed on major job board"
     ],
     "last_updated": "2026-12-22T02:02:14.176689+00:00"
+  },
+  "FunFox Program": {
+    "name": "FunFox Program",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-22T19:54:55.652286+00:00"
+  },
+  "Guided Search Partners": {
+    "name": "Guided Search Partners",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-22T19:54:55.653299+00:00"
   }
 }
