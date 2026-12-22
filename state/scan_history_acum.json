@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-18T02:16:23.281453+00:00",
-    "matched_count": 0,
-    "all_count": 4368,
-    "jobs": []
-  },
-  {
     "date": "2026-11-18T13:53:27.005752+00:00",
     "matched_count": 6,
     "all_count": 4383,
@@ -2862,6 +2856,53 @@
         "score": 100,
         "category": "Editing",
         "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22T12:32:31.427958+00:00",
+    "matched_count": 5,
+    "all_count": 4198,
+    "jobs": [
+      {
+        "title": "Shona Language Project Contributor",
+        "company": "Productive Playhouse",
+        "url": "https://himalayas.app/companies/productive-playhouse/jobs/shona-language-project-contributor?utm_source=api",
+        "score": 100,
+        "category": "Admin",
+        "source": "himalayas"
+      },
+      {
+        "title": "Kamba Language Project Contributor",
+        "company": "Productive Playhouse",
+        "url": "https://himalayas.app/companies/productive-playhouse/jobs/kamba-language-project-contributor?utm_source=api",
+        "score": 100,
+        "category": "Admin",
+        "source": "himalayas"
+      },
+      {
+        "title": "Maltese Language Project Contributor",
+        "company": "Productive Playhouse",
+        "url": "https://himalayas.app/companies/productive-playhouse/jobs/maltese-language-project-contributor?utm_source=api",
+        "score": 100,
+        "category": "Admin",
+        "source": "himalayas"
+      },
+      {
+        "title": "Biostatistics Review and Proofreading",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/biostatistics/Biostatistics-Review-Proofreading",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Brand Ambassador Content Creation",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/photography/Brand-Ambassador-Content-Creation",
+        "score": 67,
+        "category": "Editing",
+        "source": "freelancer"
       }
     ]
   }
