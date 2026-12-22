@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-11-17T21:39:01.762724+00:00",
-    "matched_count": 4,
-    "all_count": 4323,
-    "jobs": [
-      {
-        "title": "Pulido ingl\u00e9s para web personal",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/copywriting/Pulido-ingl-para-web-personal.html",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Customer Contact Data Entry",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/data-management/Customer-Contact-Data-Entry-40823233.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Part-Time Virtual Assistant \u2014 Research & Admin Support (Long-Term, Flexible Hours)",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/data-entry/Part-Time-Virtual-Assistant-Research",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Beginner Marketing Blog Articles",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/blog-writing/Beginner-Marketing-Blog-Articles.html",
-        "score": 82,
-        "category": "Editing",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-18T02:16:23.281453+00:00",
     "matched_count": 0,
     "all_count": 4368,
@@ -2885,6 +2846,21 @@
         "url": "https://id.linkedin.com/jobs/view/ielts-english-tutor-remote-at-otca-4503673025",
         "score": 100,
         "category": "ESL",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22T02:02:48.634452+00:00",
+    "matched_count": 1,
+    "all_count": 4177,
+    "jobs": [
+      {
+        "title": "Senior Content Editor",
+        "company": "DBS Solutions",
+        "url": "https://pk.linkedin.com/jobs/view/senior-content-editor-at-dbs-solutions-4502893591",
+        "score": 100,
+        "category": "Editing",
         "source": "linkedin"
       }
     ]
