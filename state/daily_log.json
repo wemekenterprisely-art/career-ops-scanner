@@ -1,16 +1,6 @@
 [
   {
     "date": "2026-11-19",
-    "slot": "Morning (5 AM)",
-    "scanned": 4455,
-    "matches": 3,
-    "old_verified": 2,
-    "near_misses": 0,
-    "sources": 19,
-    "time": "03:53 AM"
-  },
-  {
-    "date": "2026-11-19",
     "slot": "Afternoon (1 PM)",
     "scanned": 4423,
     "matches": 3,
@@ -998,5 +988,15 @@
     "near_misses": 0,
     "sources": 18,
     "time": "02:19 AM"
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "Afternoon (1 PM)",
+    "scanned": 4169,
+    "matches": 3,
+    "old_verified": 1,
+    "near_misses": 0,
+    "sources": 18,
+    "time": "02:04 PM"
   }
 ]
