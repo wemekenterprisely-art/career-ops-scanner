@@ -2,16 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "resonads GmbH": {
-    "name": "resonads GmbH",
-    "legitimacy_score": 50,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [],
-    "last_updated": "2026-11-23T15:44:28.093765+00:00"
-  },
   "Beacon Hill": {
     "name": "Beacon Hill",
     "legitimacy_score": 60,
@@ -843,5 +833,17 @@
       "Listed on major job board"
     ],
     "last_updated": "2026-12-23T12:03:53.515269+00:00"
+  },
+  "Codeyoung": {
+    "name": "Codeyoung",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-23T19:33:17.638846+00:00"
   }
 }
