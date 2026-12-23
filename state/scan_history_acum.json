@@ -1,36 +1,5 @@
 [
   {
-    "date": "2026-11-19T14:13:04.039588+00:00",
-    "matched_count": 3,
-    "all_count": 4423,
-    "jobs": [
-      {
-        "title": "Virtual assistant - On-Site Company Verification Photos- Lisbon - Portugal",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/image-processing/Virtual-assistant-Site-Company.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "English to Arabic Translation",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/english-translation/English-Arabic-Translation-40826144",
-        "score": 97,
-        "category": "Arabic Translation",
-        "source": "freelancer"
-      },
-      {
-        "title": "Video Editing Form Data Entry",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/data-management/Video-Editing-Form-Data-Entry",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-19T21:22:12.876446+00:00",
     "matched_count": 6,
     "all_count": 4426,
@@ -2911,6 +2880,29 @@
         "url": "https://ch.linkedin.com/jobs/view/legal-transcriber-editor-at-planet-depos-4504667342",
         "score": 100,
         "category": "Admin",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23T19:33:55.006510+00:00",
+    "matched_count": 2,
+    "all_count": 4193,
+    "jobs": [
+      {
+        "title": "English Tutors (online)",
+        "company": "Codeyoung",
+        "url": "https://in.linkedin.com/jobs/view/english-tutors-online-at-codeyoung-4504693487",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "English Teacher (Full timers)",
+        "company": "4level1",
+        "url": "https://eg.linkedin.com/jobs/view/english-teacher-full-timers-at-4level1-4505911950",
+        "score": 100,
+        "category": "ESL",
         "source": "linkedin"
       }
     ]
