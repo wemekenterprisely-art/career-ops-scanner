@@ -845,5 +845,18 @@
       "Listed on major job board"
     ],
     "last_updated": "2026-12-23T19:33:17.638846+00:00"
+  },
+  "Allied Printing Services Inc.": {
+    "name": "Allied Printing Services Inc.",
+    "legitimacy_score": 65,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board",
+      "Appears to be registered business"
+    ],
+    "last_updated": "2026-12-24T00:04:51.716164+00:00"
   }
 }
