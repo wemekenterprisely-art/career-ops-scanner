@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-11-20T01:46:26.503168+00:00",
-    "matched_count": 2,
-    "all_count": 4351,
-    "jobs": [
-      {
-        "title": "1777 Product Data & Image Scrape",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/data-scraping/Product-Data-Image-Scrape.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Virtual Assistant",
-        "company": "Pavago",
-        "url": "https://himalayas.app/companies/pavago/jobs/virtual-assistant-6464655014?utm_source=api",
-        "score": 100,
-        "category": "Admin",
-        "source": "himalayas"
-      }
-    ]
-  },
-  {
     "date": "2026-11-20T13:56:00.936764+00:00",
     "matched_count": 2,
     "all_count": 4379,
@@ -2864,6 +2841,61 @@
         "score": 100,
         "category": "Editing",
         "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24T12:17:17.188355+00:00",
+    "matched_count": 6,
+    "all_count": 4172,
+    "jobs": [
+      {
+        "title": "Native Arabic Reviewer for Software Translation Review",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/proofreading/Native-Arabic-Reviewer-for-Software",
+        "score": 97,
+        "category": "Arabic Translation",
+        "source": "freelancer"
+      },
+      {
+        "title": "ESL Teacher (Online English Instructor)",
+        "company": "InTouch",
+        "url": "https://za.linkedin.com/jobs/view/esl-teacher-online-english-instructor-at-intouch-4504968442",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Hiring Now! Entry-Level English Teacher (ESL) | No Experience Needed",
+        "company": "English 1",
+        "url": "https://au.linkedin.com/jobs/view/hiring-now%21-entry-level-english-teacher-esl-no-experience-needed-at-english-1-4506123554",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "ESL Faculty (Tenure Track)",
+        "company": "The Global Institute for Health and Human Rights",
+        "url": "https://www.linkedin.com/jobs/view/esl-faculty-tenure-track-at-the-global-institute-for-health-and-human-rights-4506133029",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Remote Virtual Assistant for Remodeler",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/customer-service/Remote-Virtual-Assistant-for-Remodeler",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "\u2013 Administrative Assistant IBG",
+        "company": "CTG - Committed To Good",
+        "url": "https://www.impactpool.org/jobs/1255039",
+        "score": 100,
+        "category": "Admin",
+        "source": "impactpool"
       }
     ]
   }
