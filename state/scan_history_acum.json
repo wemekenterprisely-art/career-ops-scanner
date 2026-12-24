@@ -1,60 +1,5 @@
 [
   {
-    "date": "2026-11-19T21:22:12.876446+00:00",
-    "matched_count": 6,
-    "all_count": 4426,
-    "jobs": [
-      {
-        "title": "Global Outreach Virtual Assistants Needed",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/virtual-assistant/Global-Outreach-Virtual-Assistants.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "AI Training Operations Virtual Assistant",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/data-annotation/Training-Operations-Virtual-Assistant",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Celta certified English Instructors",
-        "company": "4level1",
-        "url": "https://eg.linkedin.com/jobs/view/celta-certified-english-instructors-at-4level1-4490879996",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "English Teachers - (Online - Morning)",
-        "company": "4level1",
-        "url": "https://eg.linkedin.com/jobs/view/english-teachers-online-morning-at-4level1-4492457428",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "Regional English Teacher",
-        "company": "OneSchool Global",
-        "url": "https://uk.linkedin.com/jobs/view/regional-english-teacher-at-oneschool-global-4492498130",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "3D Data Annotation Specialist",
-        "company": "Jobspresso",
-        "url": "https://jobspresso.co/job/3d-data-annotation-specialist/",
-        "score": 85,
-        "category": "Admin",
-        "source": "jobspresso"
-      }
-    ]
-  },
-  {
     "date": "2026-11-20T01:46:26.503168+00:00",
     "matched_count": 2,
     "all_count": 4351,
@@ -2903,6 +2848,21 @@
         "url": "https://eg.linkedin.com/jobs/view/english-teacher-full-timers-at-4level1-4505911950",
         "score": 100,
         "category": "ESL",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24T00:05:23.252221+00:00",
+    "matched_count": 1,
+    "all_count": 4164,
+    "jobs": [
+      {
+        "title": "Proofreader",
+        "company": "Allied Printing Services Inc.",
+        "url": "https://www.linkedin.com/jobs/view/proofreader-at-allied-printing-services-inc-4504933379",
+        "score": 100,
+        "category": "Editing",
         "source": "linkedin"
       }
     ]
