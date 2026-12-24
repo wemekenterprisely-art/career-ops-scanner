@@ -2,31 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Beacon Hill": {
-    "name": "Beacon Hill",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-24T00:41:56.248219+00:00"
-  },
-  "Are Media Pty Ltd": {
-    "name": "Are Media Pty Ltd",
-    "legitimacy_score": 65,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board",
-      "Appears to be registered business"
-    ],
-    "last_updated": "2026-11-24T00:41:56.248957+00:00"
-  },
   "Speak Up Egypt": {
     "name": "Speak Up Egypt",
     "legitimacy_score": 60,
@@ -858,5 +833,39 @@
       "Appears to be registered business"
     ],
     "last_updated": "2026-12-24T00:04:51.716164+00:00"
+  },
+  "InTouch": {
+    "name": "InTouch",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-24T12:15:33.538783+00:00"
+  },
+  "The Global Institute for Health and Human Rights": {
+    "name": "The Global Institute for Health and Human Rights",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-24T12:15:33.540025+00:00"
+  },
+  "CTG - Committed To Good": {
+    "name": "CTG - Committed To Good",
+    "legitimacy_score": 50,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [],
+    "last_updated": "2026-12-24T12:15:33.540994+00:00"
   }
 }
