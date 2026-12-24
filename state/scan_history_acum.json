@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-11-20T13:56:00.936764+00:00",
-    "matched_count": 2,
-    "all_count": 4379,
-    "jobs": [
-      {
-        "title": "Linguist (Translator and Copyeditor) Arabic",
-        "company": "WPP Production",
-        "url": "https://uk.linkedin.com/jobs/view/linguist-translator-and-copyeditor-arabic-at-wpp-production-4492450940",
-        "score": 100,
-        "category": "Arabic Translation",
-        "source": "linkedin"
-      },
-      {
-        "title": "Administrative Assistant Resume Revamp",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/microsoft-365/Administrative-Assistant-Resume-Revamp",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-20T21:01:08.422943+00:00",
     "matched_count": 0,
     "all_count": 4414,
@@ -2896,6 +2873,37 @@
         "score": 100,
         "category": "Admin",
         "source": "impactpool"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24T19:30:52.985442+00:00",
+    "matched_count": 3,
+    "all_count": 4176,
+    "jobs": [
+      {
+        "title": "Proactive Virtual Assistant for Client Communication(in US, CA, UK",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/ai-chatbot/Proactive-Virtual-Assistant-for-Client",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Arabic Social Media Content Creator",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/graphic-design/Arabic-Social-Media-Content-Creator",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "English Teaching and Translation",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/english-teaching/English-Teaching-Translation",
+        "score": 97,
+        "category": "ESL",
+        "source": "freelancer"
       }
     ]
   }
