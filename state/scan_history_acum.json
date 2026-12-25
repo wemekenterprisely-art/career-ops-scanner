@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-20T21:01:08.422943+00:00",
-    "matched_count": 0,
-    "all_count": 4414,
-    "jobs": []
-  },
-  {
     "date": "2026-11-21T01:16:25.303513+00:00",
     "matched_count": 3,
     "all_count": 4411,
@@ -2903,6 +2897,29 @@
         "url": "https://www.freelancer.com/projects/english-teaching/English-Teaching-Translation",
         "score": 97,
         "category": "ESL",
+        "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25T00:03:50.009633+00:00",
+    "matched_count": 2,
+    "all_count": 4168,
+    "jobs": [
+      {
+        "title": "Preserve Mungandi Namakando\u2019s Family History",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/biography-writing/Preserve-Mungandi-Namakando-Family.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Developer Partner and Virtual Assistant",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/web-development/Developer-Partner-Virtual-Assistant.html",
+        "score": 97,
+        "category": "Admin",
         "source": "freelancer"
       }
     ]
