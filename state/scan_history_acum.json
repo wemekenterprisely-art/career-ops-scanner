@@ -1,68 +1,5 @@
 [
   {
-    "date": "2026-11-21T13:21:48.359327+00:00",
-    "matched_count": 7,
-    "all_count": 4398,
-    "jobs": [
-      {
-        "title": "Persuasive Product Copywriting",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/seo-writing/Persuasive-Product-Copywriting-40828944.html",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Proofread Word Doc & PDF",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/word-processing/Proofread-Word-Doc-PDF",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "English Teacher",
-        "company": "ENRICHY Academy",
-        "url": "https://eg.linkedin.com/jobs/view/english-teacher-at-enrichy-academy-4492313315",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "7-12 Teacher (English Language Arts) at National Heritage Online Academy \u2013 North Carolina",
-        "company": "National Heritage Academies",
-        "url": "https://www.linkedin.com/jobs/view/7-12-teacher-english-language-arts-at-national-heritage-online-academy-%E2%80%93-north-carolina-at-national-heritage-academies-4493241126",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "Asynchronous English Language Arts (ELA) Teacher (7th-12th) at PrepNet Virtual Academy",
-        "company": "National Heritage Academies",
-        "url": "https://www.linkedin.com/jobs/view/asynchronous-english-language-arts-ela-teacher-7th-12th-at-prepnet-virtual-academy-at-national-heritage-academies-4493236241",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "Online English Tutor",
-        "company": "COREnglish",
-        "url": "https://eg.linkedin.com/jobs/view/online-english-tutor-at-corenglish-4492303557",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "English Language Teacher",
-        "company": "I CAN READ Indonesia",
-        "url": "https://id.linkedin.com/jobs/view/english-language-teacher-at-i-can-read-indonesia-4492892237",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-21T20:01:39.303797+00:00",
     "matched_count": 1,
     "all_count": 4418,
@@ -2937,6 +2874,29 @@
         "score": 100,
         "category": "Editing",
         "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25T19:17:23.021714+00:00",
+    "matched_count": 2,
+    "all_count": 4146,
+    "jobs": [
+      {
+        "title": "News Video Editor & Content Creator",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/adobe-premiere-pro/News-Video-Editor-Content-Creator",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Virtual Assistant and Translation Support",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/translation/Virtual-Assistant-Translation-Support",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
       }
     ]
   }
