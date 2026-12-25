@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-21T20:01:39.303797+00:00",
-    "matched_count": 1,
-    "all_count": 4418,
-    "jobs": [
-      {
-        "title": "Proofreader",
-        "company": "ninety9cents",
-        "url": "https://za.linkedin.com/jobs/view/proofreader-at-ninety9cents-4493230792",
-        "score": 100,
-        "category": "Editing",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-22T00:14:29.900758+00:00",
     "matched_count": 2,
     "all_count": 4370,
@@ -2896,6 +2881,21 @@
         "url": "https://www.freelancer.com/projects/translation/Virtual-Assistant-Translation-Support",
         "score": 97,
         "category": "Admin",
+        "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25T23:49:59.958794+00:00",
+    "matched_count": 1,
+    "all_count": 4166,
+    "jobs": [
+      {
+        "title": "Engaging Blog Article Writing",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/blog-writing/Engaging-Blog-Article-Writing-40883625.html",
+        "score": 97,
+        "category": "Editing",
         "source": "freelancer"
       }
     ]
