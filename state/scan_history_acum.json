@@ -1,36 +1,5 @@
 [
   {
-    "date": "2026-11-21T01:16:25.303513+00:00",
-    "matched_count": 3,
-    "all_count": 4411,
-    "jobs": [
-      {
-        "title": "Penulisan Artikel Edukatif Blog",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/blog-writing/Penulisan-Artikel-Edukatif-Blog.html",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "YouTube Thumbnail & Title Makeover",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/branding/YouTube-Thumbnail-Title-Makeover.html",
-        "score": 82,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "V\u00eddeos IA para Redes Sociais",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/ai-video-editing/deos-para-Redes-Sociais.html",
-        "score": 82,
-        "category": "Editing",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-21T13:21:48.359327+00:00",
     "matched_count": 7,
     "all_count": 4398,
@@ -2921,6 +2890,53 @@
         "score": 97,
         "category": "Admin",
         "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25T12:05:03.747495+00:00",
+    "matched_count": 5,
+    "all_count": 4185,
+    "jobs": [
+      {
+        "title": "UI/UX Designer & Content Creator",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/ui-design/Designer-Content-Creator",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Ongoing Social Media Creative Support",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/adobe-creative-cloud/Ongoing-Social-Media-Creative-Support.html",
+        "score": 82,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Entry-Level English Teacher (ESL) | No Experience Needed",
+        "company": "English 1",
+        "url": "https://au.linkedin.com/jobs/view/entry-level-english-teacher-esl-no-experience-needed-at-english-1-4506353033",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Entry-Level English Teacher (ESL) | No Experience Needed",
+        "company": "English 1",
+        "url": "https://au.linkedin.com/jobs/view/entry-level-english-teacher-esl-no-experience-needed-at-english-1-4506339425",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Editor- Intel Production/Copy Editor",
+        "company": "BAE Systems, Inc.",
+        "url": "https://www.linkedin.com/jobs/view/editor-intel-production-copy-editor-at-bae-systems-inc-4495447291",
+        "score": 100,
+        "category": "Editing",
+        "source": "linkedin"
       }
     ]
   }
