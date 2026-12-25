@@ -2,28 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "UHS": {
-    "name": "UHS",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-25T03:29:29.097824+00:00"
-  },
-  "Wing Assistant": {
-    "name": "Wing Assistant",
-    "legitimacy_score": 50,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [],
-    "last_updated": "2026-11-25T03:29:29.098768+00:00"
-  },
   "CERP | Evidence Matters": {
     "name": "CERP | Evidence Matters",
     "legitimacy_score": 60,
@@ -843,5 +821,18 @@
     "red_flags": [],
     "positive_signals": [],
     "last_updated": "2026-12-24T12:15:33.540994+00:00"
+  },
+  "BAE Systems, Inc.": {
+    "name": "BAE Systems, Inc.",
+    "legitimacy_score": 65,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board",
+      "Appears to be registered business"
+    ],
+    "last_updated": "2026-12-25T12:03:33.341872+00:00"
   }
 }
