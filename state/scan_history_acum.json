@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-11-22T00:14:29.900758+00:00",
-    "matched_count": 2,
-    "all_count": 4370,
-    "jobs": [
-      {
-        "title": "Hiring Now! Entry-Level English Teacher (ESL) | No Experience Needed",
-        "company": "English 1",
-        "url": "https://au.linkedin.com/jobs/view/hiring-now%21-entry-level-english-teacher-esl-no-experience-needed-at-english-1-4493295483",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "English ESL DC Teacher",
-        "company": "Ysleta Independent School District",
-        "url": "https://www.linkedin.com/jobs/view/english-esl-dc-teacher-at-ysleta-independent-school-district-4493251087",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-22T13:10:55.099547+00:00",
     "matched_count": 2,
     "all_count": 4426,
@@ -2894,6 +2871,53 @@
         "title": "Engaging Blog Article Writing",
         "company": "Freelancer.com",
         "url": "https://www.freelancer.com/projects/blog-writing/Engaging-Blog-Article-Writing-40883625.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26T11:37:23.788746+00:00",
+    "matched_count": 5,
+    "all_count": 4139,
+    "jobs": [
+      {
+        "title": "Practice Test Content Editor, Math (Contract)",
+        "company": "Study.com",
+        "url": "https://himalayas.app/companies/study-com/jobs/practice-test-content-editor-math-contract?utm_source=api",
+        "score": 100,
+        "category": "Editing",
+        "source": "himalayas"
+      },
+      {
+        "title": "Professional ATS-Friendly Resume Design and Formatting",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/microsoft-word/Professional-ATS-Friendly-Resume-Design",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Urgent English Content Writing",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/writing/Urgent-English-Content-Writing-40884191.html",
+        "score": 82,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Artikel Iman Hari Kiamat SD",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/academic-writing/Artikel-Iman-Hari-Kiamat.html",
+        "score": 82,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Proofread Hypnosis Audio Recordings",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/audio-editing/Proofread-Hypnosis-Audio-Recordings",
         "score": 97,
         "category": "Editing",
         "source": "freelancer"
