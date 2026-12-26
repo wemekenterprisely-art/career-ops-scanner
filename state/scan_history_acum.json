@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-11-22T13:10:55.099547+00:00",
-    "matched_count": 2,
-    "all_count": 4426,
-    "jobs": [
-      {
-        "title": "Convert Printed Book to Word",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/word-processing/Convert-Printed-Book-Word.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Arabic Content Intelligence Analyst",
-        "company": "Shabak - Israeli Security Agency - Career",
-        "url": "https://il.linkedin.com/jobs/view/arabic-content-intelligence-analyst-at-shabak-israeli-security-agency-career-4492352408",
-        "score": 100,
-        "category": "Arabic Translation",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-22T20:15:40.919136+00:00",
     "matched_count": 1,
     "all_count": 4387,
@@ -2921,6 +2898,45 @@
         "score": 97,
         "category": "Editing",
         "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26T18:02:45.119279+00:00",
+    "matched_count": 4,
+    "all_count": 4123,
+    "jobs": [
+      {
+        "title": "Blog writing and article writing task new joined freelancers",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/blog-writing/Blog-writing-article-writing-task.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Data Entry and Research Support",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/data-entry/Data-Entry-Research-Support",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Content Creator Marathi \u2013 Video & Social Media Content",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/copywriting/Content-Creator-Marathi-Video-Social",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Financial Translator - Arabic & French (12-Month Fixed-Term Contract)",
+        "company": "Moody's Corporation",
+        "url": "https://uk.linkedin.com/jobs/view/financial-translator-arabic-french-12-month-fixed-term-contract-at-moody-s-corporation-4498833115",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "linkedin"
       }
     ]
   }
