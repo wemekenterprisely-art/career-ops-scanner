@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-22T20:15:40.919136+00:00",
-    "matched_count": 1,
-    "all_count": 4387,
-    "jobs": [
-      {
-        "title": "English Instructor- (CELTA Holder)",
-        "company": "4level1",
-        "url": "https://eg.linkedin.com/jobs/view/english-instructor-celta-holder-at-4level1-4493363571",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-23T00:41:54.641917+00:00",
     "matched_count": 0,
     "all_count": 4424,
@@ -2937,6 +2922,29 @@
         "score": 100,
         "category": "Arabic Translation",
         "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26T23:32:33.054490+00:00",
+    "matched_count": 2,
+    "all_count": 4173,
+    "jobs": [
+      {
+        "title": "Beginner Content Writing Projects",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/writing/Beginner-Content-Writing-Projects.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "General Writing Needed",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/writing/General-Writing-Needed.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
       }
     ]
   }
