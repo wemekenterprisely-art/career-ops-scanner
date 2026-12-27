@@ -2,18 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Proclinical Staffing": {
-    "name": "Proclinical Staffing",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-27T14:52:02.840012+00:00"
-  },
   "Activate Learning": {
     "name": "Activate Learning",
     "legitimacy_score": 60,
@@ -763,5 +751,29 @@
       "Appears to be registered business"
     ],
     "last_updated": "2026-12-26T18:01:29.765171+00:00"
+  },
+  "4level 1": {
+    "name": "4level 1",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-27T18:27:32.867243+00:00"
+  },
+  "Locked-In Careers": {
+    "name": "Locked-In Careers",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-27T18:27:32.868740+00:00"
   }
 }
