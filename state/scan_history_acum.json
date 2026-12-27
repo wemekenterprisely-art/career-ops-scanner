@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-23T00:41:54.641917+00:00",
-    "matched_count": 0,
-    "all_count": 4424,
-    "jobs": []
-  },
-  {
     "date": "2026-11-23T15:44:43.990936+00:00",
     "matched_count": 3,
     "all_count": 4296,
@@ -2944,6 +2938,53 @@
         "url": "https://www.freelancer.com/projects/writing/General-Writing-Needed.html",
         "score": 97,
         "category": "Editing",
+        "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27T11:44:13.584504+00:00",
+    "matched_count": 5,
+    "all_count": 4178,
+    "jobs": [
+      {
+        "title": "Content Writing for Maksihsuda",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/translation/Content-Writing-for-Maksihsuda.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Type Phone-Photo Notes",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/content-writing/Type-Phone-Photo-Notes.html",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Bilingual Arabic-English Content Coding",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/english-translation/Bilingual-Arabic-English-Content-Coding",
+        "score": 97,
+        "category": "Arabic Translation",
+        "source": "freelancer"
+      },
+      {
+        "title": "Handwritten PDF Transcription to Word",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/microsoft-word/Handwritten-PDF-Transcription-Word",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "White-Label Postal & Listmonk Deployment",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/devops/White-Label-Postal-Listmonk-Deployment",
+        "score": 62,
+        "category": "Arabic Translation",
         "source": "freelancer"
       }
     ]
