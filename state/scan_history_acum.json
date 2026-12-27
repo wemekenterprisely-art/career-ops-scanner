@@ -1,36 +1,5 @@
 [
   {
-    "date": "2026-11-23T15:44:43.990936+00:00",
-    "matched_count": 3,
-    "all_count": 4296,
-    "jobs": [
-      {
-        "title": "SEO Trend Blog Article Writer for digital marketing",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/blog-writing/SEO-Trend-Blog-Article-Writer.html",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Direct Response Copywriter - Vollzeit (m/w/d)",
-        "company": "resonads GmbH",
-        "url": "https://himalayas.app/companies/resonads-gmbh/jobs/direct-response-copywriter-vollzeit-m-w-d-3709758426?utm_source=api",
-        "score": 100,
-        "category": "Editing",
-        "source": "himalayas"
-      },
-      {
-        "title": "Tech & Business Blog Articles",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/blog-writing/Tech-Business-Blog-Articles.html",
-        "score": 82,
-        "category": "Editing",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-24T00:43:12.303235+00:00",
     "matched_count": 4,
     "all_count": 4345,
@@ -2986,6 +2955,45 @@
         "score": 62,
         "category": "Arabic Translation",
         "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27T18:28:53.018454+00:00",
+    "matched_count": 4,
+    "all_count": 4177,
+    "jobs": [
+      {
+        "title": "PDF Data Entry Into Excel",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/data-management/PDF-Data-Entry-Into-Excel-40885843.html",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "English instructors (TEFL)",
+        "company": "4level 1",
+        "url": "https://eg.linkedin.com/jobs/view/english-instructors-tefl-at-4level-1-4506653241",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "English Instructors - (TEFL - CELTA) Holders",
+        "company": "4level 1",
+        "url": "https://eg.linkedin.com/jobs/view/english-instructors-tefl-celta-holders-at-4level-1-4506644715",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "English Instructor",
+        "company": "Locked-In Careers",
+        "url": "https://eg.linkedin.com/jobs/view/english-instructor-at-locked-in-careers-4504736627",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
       }
     ]
   }
