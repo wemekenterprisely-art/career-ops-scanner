@@ -1,21 +1,12 @@
 {
-  "total_scans": 352,
-  "total_matches": 1127,
-  "streak_days": 114,
-  "last_scan_date": "2026-12-27",
-  "total_jobs_scanned": 1578739,
+  "total_scans": 353,
+  "total_matches": 1128,
+  "streak_days": 115,
+  "last_scan_date": "2026-12-28",
+  "total_jobs_scanned": 1582913,
   "best_day_matches": 12,
   "best_day_date": "2026-09-09",
   "daily_history": [
-    {
-      "date": "2026-11-27",
-      "total_fetched": 4410,
-      "matches": 1,
-      "old_verified": 0,
-      "near_misses": 0,
-      "sources": 18,
-      "fresh_count": 1019
-    },
     {
       "date": "2026-11-27",
       "total_fetched": 4402,
@@ -816,6 +807,15 @@
       "near_misses": 0,
       "sources": 18,
       "fresh_count": 827
+    },
+    {
+      "date": "2026-12-28",
+      "total_fetched": 4174,
+      "matches": 1,
+      "old_verified": 0,
+      "near_misses": 0,
+      "sources": 18,
+      "fresh_count": 762
     }
   ],
   "category_trends": {
@@ -824,8 +824,8 @@
       "last_seen": "2026-12-27"
     },
     "Editing": {
-      "count": 420,
-      "last_seen": "2026-12-27"
+      "count": 421,
+      "last_seen": "2026-12-28"
     },
     "ESL": {
       "count": 279,
@@ -838,8 +838,8 @@
   },
   "source_trends": {
     "freelancer": {
-      "matches": 647,
-      "last_seen": "2026-12-27"
+      "matches": 648,
+      "last_seen": "2026-12-28"
     },
     "gotranscript": {
       "matches": 2,
