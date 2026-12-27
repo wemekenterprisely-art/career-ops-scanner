@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-11-24T00:43:12.303235+00:00",
-    "matched_count": 4,
-    "all_count": 4345,
-    "jobs": [
-      {
-        "title": "Romanian Virtual Assistant Needed",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/research/Romanian-Virtual-Assistant-Needed",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Neat English Notebook Transcription",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/copywriting/Neat-English-Notebook-Transcription",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Arabic Linguist",
-        "company": "Beacon Hill",
-        "url": "https://www.linkedin.com/jobs/view/arabic-linguist-at-beacon-hill-4494070417",
-        "score": 100,
-        "category": "Arabic Translation",
-        "source": "linkedin"
-      },
-      {
-        "title": "Copy Editor",
-        "company": "Are Media Pty Ltd",
-        "url": "https://au.linkedin.com/jobs/view/copy-editor-at-are-media-pty-ltd-4493933233",
-        "score": 100,
-        "category": "Editing",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-24T04:42:44.063180+00:00",
     "matched_count": 0,
     "all_count": 4330,
@@ -2994,6 +2955,21 @@
         "score": 100,
         "category": "ESL",
         "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27T23:36:15.305931+00:00",
+    "matched_count": 1,
+    "all_count": 4174,
+    "jobs": [
+      {
+        "title": "We are looking for skilled English content writers Urgently needed",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/blog-writing/are-looking-for-skilled-English-40886110.html",
+        "score": 82,
+        "category": "Editing",
+        "source": "freelancer"
       }
     ]
   }
