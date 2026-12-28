@@ -1,11 +1,5 @@
 [
   {
-    "date": "2026-11-24T04:42:44.063180+00:00",
-    "matched_count": 0,
-    "all_count": 4330,
-    "jobs": []
-  },
-  {
     "date": "2026-11-24T15:41:44.344572+00:00",
     "matched_count": 1,
     "all_count": 4299,
@@ -2970,6 +2964,53 @@
         "score": 82,
         "category": "Editing",
         "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28T14:05:54.886461+00:00",
+    "matched_count": 5,
+    "all_count": 4172,
+    "jobs": [
+      {
+        "title": "Academic Science Introduction Proofreading",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/academic-writing/Academic-Science-Introduction",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Engaging Insurance Deck for Women",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/insurance/Engaging-Insurance-Deck-for-Women.html",
+        "score": 82,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Entry-Level English Teacher (ESL) | No Experience Needed",
+        "company": "English 1",
+        "url": "https://au.linkedin.com/jobs/view/entry-level-english-teacher-esl-no-experience-needed-at-english-1-4506658763",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Online English as a Foreign Language Tutor - Part Time",
+        "company": "FindTutors",
+        "url": "https://uk.linkedin.com/jobs/view/online-english-as-a-foreign-language-tutor-part-time-at-findtutors-4506815304",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Global Business Learning Content Editor / English Translation Editor",
+        "company": "Pasona Group Inc. Global Network",
+        "url": "https://jp.linkedin.com/jobs/view/global-business-learning-content-editor-english-translation-editor-at-pasona-group-inc-global-network-4506682367",
+        "score": 100,
+        "category": "Editing",
+        "source": "linkedin"
       }
     ]
   }
