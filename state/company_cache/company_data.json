@@ -2,18 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Allocation Assist Middle East": {
-    "name": "Allocation Assist Middle East",
-    "legitimacy_score": 60,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [
-      "Listed on major job board"
-    ],
-    "last_updated": "2026-11-29T14:06:31.759586+00:00"
-  },
   "Nodesk": {
     "name": "Nodesk",
     "legitimacy_score": 50,
