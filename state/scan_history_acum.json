@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-11-25T03:30:07.412988+00:00",
-    "matched_count": 2,
-    "all_count": 4410,
-    "jobs": [
-      {
-        "title": "Quality Assurance Specialist (Proofreader)- Marketing and Advertising",
-        "company": "UHS",
-        "url": "https://www.linkedin.com/jobs/view/quality-assurance-specialist-proofreader-marketing-and-advertising-at-uhs-4494448947",
-        "score": 100,
-        "category": "Editing",
-        "source": "linkedin"
-      },
-      {
-        "title": "Real Estate Executive Assistant 21370",
-        "company": "Wing Assistant",
-        "url": "https://remoteOK.com/remote-jobs/remote-real-estate-executive-assistant-21370-wing-assistant-1138078",
-        "score": 100,
-        "category": "Admin",
-        "source": "remoteok"
-      }
-    ]
-  },
-  {
     "date": "2026-11-25T15:23:17.821980+00:00",
     "matched_count": 4,
     "all_count": 4378,
@@ -3003,6 +2980,21 @@
         "score": 100,
         "category": "ESL",
         "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29T13:23:54.245412+00:00",
+    "matched_count": 1,
+    "all_count": 4122,
+    "jobs": [
+      {
+        "title": "Content Editing and Transcription Support",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/copy-editing/Content-Editing-Transcription-Support",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
       }
     ]
   }
