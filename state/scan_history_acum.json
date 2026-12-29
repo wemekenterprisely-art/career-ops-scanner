@@ -1,52 +1,5 @@
 [
   {
-    "date": "2026-11-24T23:04:24.507049+00:00",
-    "matched_count": 5,
-    "all_count": 4409,
-    "jobs": [
-      {
-        "title": "Proofread Wellness Article (US)",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/content-writing/Proofread-Wellness-Article",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Personal Brand Content Writer Needed",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/blog-writing/Personal-Brand-Content-Writer-Needed",
-        "score": 87,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "English Content Writer for Ongoing Projects",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/content-writing/English-Content-Writer-for-Ongoing",
-        "score": 87,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Explore English teaching jobs around the world",
-        "company": "eFLT Go",
-        "url": "https://www.linkedin.com/jobs/view/explore-english-teaching-jobs-around-the-world-at-eflt-go-4494190625",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "English Teacher",
-        "company": "OneSchool Global",
-        "url": "https://uk.linkedin.com/jobs/view/english-teacher-at-oneschool-global-4494176693",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-25T03:30:07.412988+00:00",
     "matched_count": 2,
     "all_count": 4410,
@@ -3016,6 +2969,37 @@
         "title": "English Teachers - (TEFL - CELTA)",
         "company": "4level 1",
         "url": "https://eg.linkedin.com/jobs/view/english-teachers-tefl-celta-at-4level-1-4506807974",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29T02:55:01.920159+00:00",
+    "matched_count": 3,
+    "all_count": 4163,
+    "jobs": [
+      {
+        "title": "Manual Data Entry Work",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/google-sheets/Manual-Product-Data-Entry-40886623.html",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Gi\u00e1o Vi\u00ean / Gia S\u01b0 Ti\u1ebfng Anh Online (Online English Tutor) - To\u00e0n Qu\u1ed1c - T\u1ef1 Ch\u1ecdn L\u1ecbch D\u1ea1y T\u1ed1i & Cu\u1ed1i Tu\u1ea7n",
+        "company": "Edupia",
+        "url": "https://vn.linkedin.com/jobs/view/gi%C3%A1o-vi%C3%AAn-gia-s%C6%B0-ti%E1%BA%BFng-anh-online-online-english-tutor-to%C3%A0n-qu%E1%BB%91c-t%E1%BB%B1-ch%E1%BB%8Dn-l%E1%BB%8Bch-d%E1%BA%A1y-t%E1%BB%91i-cu%E1%BB%91i-tu%E1%BA%A7n-at-edupia-4502909631",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Entry-Level English Teacher (ESL) | No Experience Needed",
+        "company": "English 1",
+        "url": "https://uk.linkedin.com/jobs/view/entry-level-english-teacher-esl-no-experience-needed-at-english-1-4506678186",
         "score": 100,
         "category": "ESL",
         "source": "linkedin"
