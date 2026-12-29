@@ -754,5 +754,17 @@
       "Appears to be registered business"
     ],
     "last_updated": "2026-12-28T14:04:17.374665+00:00"
+  },
+  "Edupia": {
+    "name": "Edupia",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-29T02:54:05.382153+00:00"
   }
 }
