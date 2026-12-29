@@ -5012,6 +5012,109 @@
     "scan_date": "2026-12-29T13:23:39.213486+00:00"
   },
   {
+    "title": "Editing and Proofreading Support",
+    "company": "Freelancer.com",
+    "url": "https://www.freelancer.com/projects/content-writing/Editing-Proofreading-Support",
+    "location": "Remote (Worldwide)",
+    "posted": "2026-12-29T14:17:54+00:00",
+    "description": "I need help editing written content to improve its overall quality. Please review the material carefully for grammar, spelling, clarity, flow, and readability while preserving the original meaning and voice. The final deliverable should be a polished, error-free version of the content with clear, natural wording.",
+    "salary": "250.0-750.0 CAD",
+    "source": "freelancer",
+    "postedISO": "2026-12-29T14:17:54+00:00",
+    "score": 97,
+    "category": "Editing",
+    "why": [
+      "proofreader proofreading proofread (title)"
+    ],
+    "is_fresh": true,
+    "age_hours": 6.367754060277777,
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 80,
+        "reason": "Matches the requirement for editing and proofreading support, which is not translation/teaching/writing/academic."
+      },
+      "experience_match": {
+        "score": 80,
+        "reason": "Related experience in academic supervision and language services, which aligns with the job requirements."
+      },
+      "behavioral_fit": {
+        "score": 80,
+        "reason": "Remote, flexible, and academic environment, which is compatible with the job requirements."
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "Remote, worldwide, and compatible with the job requirements."
+      },
+      "career_alignment": {
+        "score": 80,
+        "reason": "Builds toward translation/teaching/academic career, which is aligned with the job requirements."
+      },
+      "overall_score": 80,
+      "verdict": "Strong Fit",
+      "strengths": [
+        "Native Arabic speaker",
+        "C1 Advanced English proficiency"
+      ],
+      "gaps": [
+        "No direct experience with engineering or development"
+      ],
+      "recommendation": "Strong fit for the job. Focus on improving technical skills and experience in engineering/development-related areas to align with the career goals.",
+      "interview_prep": "1. Can you provide examples of how you've improved the quality of written content in the past? 2. How do you approach proofreading and editing in a way that preserves the original meaning and voice?",
+      "one_line_summary": "Strong fit for editing and proofreading support role."
+    },
+    "ai_insight": "Strong fit for editing and proofreading support role.",
+    "ai_overall_score": 80,
+    "ai_verdict": "Strong Fit",
+    "ai_strengths": [
+      "Native Arabic speaker",
+      "C1 Advanced English proficiency"
+    ],
+    "ai_gaps": [
+      "No direct experience with engineering or development"
+    ],
+    "ai_recommendation": "Strong fit for the job. Focus on improving technical skills and experience in engineering/development-related areas to align with the career goals.",
+    "ai_interview_prep": "1. Can you provide examples of how you've improved the quality of written content in the past? 2. How do you approach proofreading and editing in a way that preserves the original meaning and voice?",
+    "ai_technical_skills": 80,
+    "ai_experience_match": 80,
+    "ai_behavioral_fit": 80,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 80,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "General hiring need",
+    "email_guessed": true,
+    "hiring_email": "careers@freelancer.com",
+    "email_verified": false,
+    "all_emails": [
+      "careers@freelancer.com",
+      "hr@freelancer.com",
+      "jobs@freelancer.com"
+    ],
+    "opportunity_score": 30,
+    "company_research": {
+      "name": "Freelancer.com",
+      "legitimacy_score": 40,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [
+        "Freelance platform (may not be full-time)"
+      ],
+      "positive_signals": [],
+      "last_updated": "2026-12-06T14:16:18.774423+00:00"
+    },
+    "company_legitimacy": 40,
+    "company_summary": "1 red flags",
+    "score_adjustment": -3,
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/Freelancer.com_Editing and Proofreading Support_20261229.pdf",
+    "cover_letter_type": "proofreading",
+    "cover_letter_ai": false,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/Freelancer.com_Editing and Proofreading Support_20261229.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "scan_date": "2026-12-29T20:42:30.791534+00:00"
+  },
+  {
     "title": "Ongoing Social Media Creative Support",
     "company": "Freelancer.com",
     "url": "https://www.freelancer.com/projects/adobe-creative-cloud/Ongoing-Social-Media-Creative-Support.html",
