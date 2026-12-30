@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-11-26T02:47:08.259630+00:00",
-    "matched_count": 2,
-    "all_count": 4402,
-    "jobs": [
-      {
-        "title": "\u20b910/Page PDF Notes Typing",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/google-docs/Page-PDF-Notes-Typing-40836201.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Polished Word Document Transcription",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/microsoft-word/Polished-Word-Document-Transcription",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-26T14:56:36.629092+00:00",
     "matched_count": 8,
     "all_count": 4412,
@@ -2965,5 +2942,11 @@
         "source": "linkedin"
       }
     ]
+  },
+  {
+    "date": "2026-12-30T12:37:28.998029+00:00",
+    "matched_count": 0,
+    "all_count": 4126,
+    "jobs": []
   }
 ]
