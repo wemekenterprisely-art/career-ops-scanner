@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-11-25T22:14:37.691638+00:00",
-    "matched_count": 4,
-    "all_count": 4381,
-    "jobs": [
-      {
-        "title": "Argentina Developer for Virtual Assistant",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/typescript/Argentina-Developer-for-Virtual",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Virtual Assistant for Scheduling",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/time-management/Virtual-Assistant-for-Scheduling",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "English Teachers - CELTA Holders",
-        "company": "Private Business",
-        "url": "https://eg.linkedin.com/jobs/view/english-teachers-celta-holders-at-private-business-4494637483",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      },
-      {
-        "title": "Senior Content Editor",
-        "company": "CERP | Evidence Matters",
-        "url": "https://pk.linkedin.com/jobs/view/senior-content-editor-at-cerp-evidence-matters-4494774698",
-        "score": 100,
-        "category": "Editing",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-26T02:47:08.259630+00:00",
     "matched_count": 2,
     "all_count": 4402,
@@ -2971,6 +2932,37 @@
         "score": 97,
         "category": "Editing",
         "source": "freelancer"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30T01:20:04.093949+00:00",
+    "matched_count": 3,
+    "all_count": 4135,
+    "jobs": [
+      {
+        "title": "English Language Arts Teacher (K-8)-4",
+        "company": "Innovative Network of Knowledge",
+        "url": "https://www.linkedin.com/jobs/view/english-language-arts-teacher-k-8-4-at-innovative-network-of-knowledge-4506238349",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Entry-Level English Teacher (ESL) | No Experience Needed",
+        "company": "English 1",
+        "url": "https://ie.linkedin.com/jobs/view/entry-level-english-teacher-esl-no-experience-needed-at-english-1-4507045835",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "Entry-Level English Teacher (ESL) | No Experience Needed",
+        "company": "English 1",
+        "url": "https://ie.linkedin.com/jobs/view/entry-level-english-teacher-esl-no-experience-needed-at-english-1-4507048714",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
       }
     ]
   }
