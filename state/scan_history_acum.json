@@ -1,36 +1,5 @@
 [
   {
-    "date": "2026-11-27T14:53:11.562248+00:00",
-    "matched_count": 3,
-    "all_count": 4402,
-    "jobs": [
-      {
-        "title": "Data Entry: 500 Records from PDF/Scans into Excel Sheet",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/google-sheets/Data-Entry-Records-from-PDF.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Word-PDF Conversion Proofreading",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/word-processing/Word-PDF-Conversion-Proofreading",
-        "score": 97,
-        "category": "Editing",
-        "source": "freelancer"
-      },
-      {
-        "title": "Labelling Operations Proofreader",
-        "company": "Proclinical Staffing",
-        "url": "https://uk.linkedin.com/jobs/view/labelling-operations-proofreader-at-proclinical-staffing-4495585847",
-        "score": 100,
-        "category": "Editing",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-27T21:55:59.369610+00:00",
     "matched_count": 1,
     "all_count": 4507,
@@ -2889,6 +2858,53 @@
         "score": 90,
         "category": "Editing",
         "source": "jobspresso"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31T20:33:09.869508+00:00",
+    "matched_count": 5,
+    "all_count": 4138,
+    "jobs": [
+      {
+        "title": "Bilingual Social Media Community Management",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/social-media-management/Bilingual-Social-Media-Community.html",
+        "score": 97,
+        "category": "Arabic Translation",
+        "source": "freelancer"
+      },
+      {
+        "title": "Translator- Arabic Speaker",
+        "company": "INDEX Media UAE",
+        "url": "https://ae.linkedin.com/jobs/view/translator-arabic-speaker-at-index-media-uae-4505727744",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "linkedin"
+      },
+      {
+        "title": "English Teachers - (TEFL - CELTA) Certified",
+        "company": "4level 1",
+        "url": "https://eg.linkedin.com/jobs/view/english-teachers-tefl-celta-certified-at-4level-1-4507800797",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "English Second Language Instructor",
+        "company": "American Egyptian Academy",
+        "url": "https://eg.linkedin.com/jobs/view/english-second-language-instructor-at-american-egyptian-academy-4507801663",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
+      },
+      {
+        "title": "English Teacher",
+        "company": "BEL\u00edngue - Escola Online de Ingl\u00eas",
+        "url": "https://br.linkedin.com/jobs/view/english-teacher-at-bel%C3%ADngue-escola-online-de-ingl%C3%AAs-4505753831",
+        "score": 100,
+        "category": "ESL",
+        "source": "linkedin"
       }
     ]
   }
