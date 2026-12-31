@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-27T02:44:38.660224+00:00",
-    "matched_count": 1,
-    "all_count": 4410,
-    "jobs": [
-      {
-        "title": "Experienced O level English Tutor for Grade 9 GCSE",
-        "company": "Tutoria Learning Academy",
-        "url": "https://in.linkedin.com/jobs/view/experienced-o-level-english-tutor-for-grade-9-gcse-at-tutoria-learning-academy-4494993057",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-27T14:53:11.562248+00:00",
     "matched_count": 3,
     "all_count": 4402,
@@ -2875,5 +2860,36 @@
     "matched_count": 0,
     "all_count": 4124,
     "jobs": []
+  },
+  {
+    "date": "2026-12-31T13:00:14.737668+00:00",
+    "matched_count": 3,
+    "all_count": 4135,
+    "jobs": [
+      {
+        "title": "Essay Humanization and Proofreading",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/academic-writing/Essay-Humanization-Proofreading",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Bilingual SaaS Email Platform Copywriter",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/b2b-marketing/Bilingual-SaaS-Email-Platform-Copywriter",
+        "score": 97,
+        "category": "Arabic Translation",
+        "source": "freelancer"
+      },
+      {
+        "title": "(Fluent English and Ukrainian) Content Writer",
+        "company": "Jobspresso",
+        "url": "https://jobspresso.co/job/fluent-english-and-ukrainian-content-writer-supportyourapp/",
+        "score": 90,
+        "category": "Editing",
+        "source": "jobspresso"
+      }
+    ]
   }
 ]
