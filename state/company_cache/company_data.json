@@ -788,5 +788,41 @@
     "red_flags": [],
     "positive_signals": [],
     "last_updated": "2026-12-31T12:59:07.888756+00:00"
+  },
+  "INDEX Media UAE": {
+    "name": "INDEX Media UAE",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-31T20:31:33.003550+00:00"
+  },
+  "American Egyptian Academy": {
+    "name": "American Egyptian Academy",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-31T20:31:33.004872+00:00"
+  },
+  "BEL\u00edngue - Escola Online de Ingl\u00eas": {
+    "name": "BEL\u00edngue - Escola Online de Ingl\u00eas",
+    "legitimacy_score": 60,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [
+      "Listed on major job board"
+    ],
+    "last_updated": "2026-12-31T20:31:33.005753+00:00"
   }
 }
