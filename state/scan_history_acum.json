@@ -1,28 +1,5 @@
 [
   {
-    "date": "2026-11-28T02:36:48.109886+00:00",
-    "matched_count": 2,
-    "all_count": 4482,
-    "jobs": [
-      {
-        "title": "Human Translation Across Key Languages",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/kurdish-translator/Human-Translation-Across-Key-Languages.html",
-        "score": 97,
-        "category": "Arabic Translation",
-        "source": "freelancer"
-      },
-      {
-        "title": "Access to Higher Education (HE) Online Tutor",
-        "company": "Activate Learning",
-        "url": "https://uk.linkedin.com/jobs/view/access-to-higher-education-he-online-tutor-at-activate-learning-4495327335",
-        "score": 100,
-        "category": "ESL",
-        "source": "linkedin"
-      }
-    ]
-  },
-  {
     "date": "2026-11-28T14:02:59.394779+00:00",
     "matched_count": 4,
     "all_count": 4495,
@@ -2915,5 +2892,11 @@
         "source": "freelancer"
       }
     ]
+  },
+  {
+    "date": "2027-01-01T13:32:20.367970+00:00",
+    "matched_count": 0,
+    "all_count": 4116,
+    "jobs": []
   }
 ]
