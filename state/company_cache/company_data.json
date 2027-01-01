@@ -792,5 +792,15 @@
       "Listed on major job board"
     ],
     "last_updated": "2026-12-31T20:31:33.005753+00:00"
+  },
+  "UNOG - United Nations Office at Geneva": {
+    "name": "UNOG - United Nations Office at Geneva",
+    "legitimacy_score": 50,
+    "remote_friendly": true,
+    "size_estimate": "unknown",
+    "industry": "unknown",
+    "red_flags": [],
+    "positive_signals": [],
+    "last_updated": "2027-01-01T20:45:46.001179+00:00"
   }
 }
