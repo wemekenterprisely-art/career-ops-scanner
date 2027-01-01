@@ -2969,6 +2969,115 @@
     "scan_date": "2026-12-31T20:32:47.635720+00:00"
   },
   {
+    "title": "LINGUIST, ARABIC (Documentation)",
+    "company": "UNOG - United Nations Office at Geneva",
+    "url": "https://www.impactpool.org/jobs/1256172",
+    "location": "Geneva",
+    "posted": "",
+    "description": "UNOG - United Nations Office at Geneva \u00b7 Geneva \u00b7 P-4, International Professional - Internationally recruited position - Mid level",
+    "salary": "",
+    "source": "impactpool",
+    "postedISO": "2027-01-01T20:42:36.709365+00:00",
+    "score": 100,
+    "category": "Arabic Translation",
+    "why": [
+      "translator translation interpreter linguist editor proofreader localisation specialist .{0,40}arabic (title)"
+    ],
+    "is_fresh": false,
+    "age_hours": Infinity,
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 85,
+        "reason": "Matches the job description for Arabic-English translation, ESL teaching, and academic supervision"
+      },
+      "experience_match": {
+        "score": 80,
+        "reason": "Direct experience in ESL teaching, academic supervision, and legal translation"
+      },
+      "behavioral_fit": {
+        "score": 90,
+        "reason": "Remote and flexible, academic environment"
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "Remote, worldwide, and compatible"
+      },
+      "career_alignment": {
+        "score": 90,
+        "reason": "Builds toward translation/teaching/academic career"
+      },
+      "overall_score": 85,
+      "verdict": "Strong Fit",
+      "strengths": [
+        "ESL teaching",
+        "Academic supervision",
+        "Legal translation"
+      ],
+      "gaps": [
+        "No experience in engineering or development"
+      ],
+      "recommendation": "Aligns well with the job description and career goals.",
+      "interview_prep": "1. What is your experience in academic supervision and research guidance? 2. How do you approach legal translation and editing? 3. Can you describe a time when you had to adapt to a remote work environment?",
+      "one_line_summary": "Strong fit for the LINGUIST, ARABIC (Documentation) position."
+    },
+    "ai_insight": "Strong fit for the LINGUIST, ARABIC (Documentation) position.",
+    "ai_overall_score": 85,
+    "ai_verdict": "Strong Fit",
+    "ai_strengths": [
+      "ESL teaching",
+      "Academic supervision",
+      "Legal translation"
+    ],
+    "ai_gaps": [
+      "No experience in engineering or development"
+    ],
+    "ai_recommendation": "Aligns well with the job description and career goals.",
+    "ai_interview_prep": "1. What is your experience in academic supervision and research guidance? 2. How do you approach legal translation and editing? 3. Can you describe a time when you had to adapt to a remote work environment?",
+    "ai_technical_skills": 85,
+    "ai_experience_match": 80,
+    "ai_behavioral_fit": 90,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 90,
+    "is_old_verified": true,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "Needs native Arabic speaker (rare)",
+    "email_guessed": true,
+    "hiring_email": "careers@impactpool.org",
+    "email_verified": false,
+    "all_emails": [
+      "careers@impactpool.org",
+      "hr@impactpool.org",
+      "jobs@impactpool.org"
+    ],
+    "opportunity_score": 30,
+    "company_research": {
+      "name": "UNOG - United Nations Office at Geneva",
+      "legitimacy_score": 50,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [],
+      "positive_signals": [],
+      "last_updated": "2027-01-01T20:45:46.001179+00:00"
+    },
+    "company_legitimacy": 50,
+    "company_summary": "",
+    "ai_cover_letter_content": {
+      "opening": "I am writing to express my keen interest in the position of LINGUIST, ARABIC (Documentation) at the United Nations Office at Geneva (UNOG). As an expert in Arabic language, with a strong background in academic supervision and research guidance, I am particularly excited about the opportunity to contribute to the documentation and translation efforts at UNOG.",
+      "experience": "My extensive experience as an ESL teacher at several esteemed schools including the Higher Institute of Science and Technology, Al-Safwa Smart School for Private Education, and Anwar Al-Hayat School for Private Education has equipped me with the skills necessary to provide high-quality teaching and instruction in English and Arabic. Additionally, my role as a partner in a private school has honed my ability to work collaboratively and adapt to diverse learning environments.",
+      "skills": "My skills in academic supervision, research guidance, thesis writing, curriculum development, and translation between Arabic and English make me well-suited for the LINGUIST, ARABIC (Documentation) position at UNOG. I am proficient in Microsoft Office, Adobe Photoshop, SPSS, and have a strong foundation in academic integrity, formatting styles, and cross-cultural communication.",
+      "closing": "I am available for an interview and am eager to discuss how my qualifications and experience align with the requirements of this position. Thank you for considering my application. I look forward to the opportunity to contribute to the important work at UNOG."
+    },
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/UNOG - United Nations Office a_LINGUIST, ARABIC (Documentation)_20270101.pdf",
+    "cover_letter_type": "virtual_assistant",
+    "cover_letter_ai": true,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/UNOG - United Nations Office a_LINGUIST, ARABIC (Documentation)_20270101.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "scan_date": "2027-01-01T20:46:27.309909+00:00"
+  },
+  {
     "title": "Native Arabic Reviewer for Software Translation Review",
     "company": "Freelancer.com",
     "url": "https://www.freelancer.com/projects/proofreading/Native-Arabic-Reviewer-for-Software",
@@ -6535,6 +6644,230 @@
     "interview_prep_generated": true,
     "interview_question_count": 12,
     "scan_date": "2027-01-01T01:20:08.717169+00:00"
+  },
+  {
+    "title": "Construction Admin Virtual Assistant -- 2",
+    "company": "Freelancer.com",
+    "url": "https://www.freelancer.com/projects/html/Construction-Admin-Virtual-Assistant.html",
+    "location": "Remote (Worldwide)",
+    "posted": "Fri, 01 Jan 2027 15:28:11 -0500",
+    "description": "I need ongoing virtual assistant support for my construction work, with a strong focus on keeping communication, paperwork, and project information organized. You will manage emails, calls and appointments,... (Budget: $60 - $120 USD, Jobs: HTML, MySQL, PHP, Virtual Assistant, Website Design)",
+    "salary": "$60",
+    "source": "freelancer",
+    "postedISO": "2027-01-01T15:28:11-05:00",
+    "score": 97,
+    "category": "Admin",
+    "why": [
+      "virtual assistant administrative assistant admin assistant executive assistant (title+description)",
+      "remote-friendly"
+    ],
+    "is_fresh": true,
+    "age_hours": 0.24051167555555555,
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 85,
+        "reason": "Matches ESL teaching, academic supervision, and legal translation"
+      },
+      "experience_match": {
+        "score": 90,
+        "reason": "Direct experience in academic supervision and research guidance"
+      },
+      "behavioral_fit": {
+        "score": 85,
+        "reason": "Remote, flexible, academic environment"
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "Remote, worldwide, and compatible"
+      },
+      "career_alignment": {
+        "score": 90,
+        "reason": "Builds toward translation/teaching/academic career"
+      },
+      "overall_score": 87,
+      "verdict": "Strong Fit",
+      "strengths": [
+        "ESL teaching",
+        "Academic supervision",
+        "Legal translation"
+      ],
+      "gaps": [
+        "No experience in engineering or development"
+      ],
+      "recommendation": "Waleed's skills and experience make him a strong fit for the Construction Admin Virtual Assistant role. He can contribute effectively to the project management and communication tasks.",
+      "interview_prep": "1. What is your experience in academic supervision and research guidance? 2. How do you handle project communication and paperwork?",
+      "one_line_summary": "Waleed's background in ESL teaching, academic supervision, and legal translation makes him a strong fit for the Construction Admin Virtual Assistant role."
+    },
+    "ai_insight": "Waleed's background in ESL teaching, academic supervision, and legal translation makes him a strong fit for the Construction Admin Virtual Assistant role.",
+    "ai_overall_score": 87,
+    "ai_verdict": "Strong Fit",
+    "ai_strengths": [
+      "ESL teaching",
+      "Academic supervision",
+      "Legal translation"
+    ],
+    "ai_gaps": [
+      "No experience in engineering or development"
+    ],
+    "ai_recommendation": "Waleed's skills and experience make him a strong fit for the Construction Admin Virtual Assistant role. He can contribute effectively to the project management and communication tasks.",
+    "ai_interview_prep": "1. What is your experience in academic supervision and research guidance? 2. How do you handle project communication and paperwork?",
+    "ai_technical_skills": 85,
+    "ai_experience_match": 90,
+    "ai_behavioral_fit": 85,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 90,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "General hiring need",
+    "email_guessed": true,
+    "hiring_email": "careers@freelancer.com",
+    "email_verified": false,
+    "all_emails": [
+      "careers@freelancer.com",
+      "hr@freelancer.com",
+      "jobs@freelancer.com"
+    ],
+    "opportunity_score": 30,
+    "company_research": {
+      "name": "Freelancer.com",
+      "legitimacy_score": 40,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [
+        "Freelance platform (may not be full-time)"
+      ],
+      "positive_signals": [],
+      "last_updated": "2026-12-06T14:16:18.774423+00:00"
+    },
+    "company_legitimacy": 40,
+    "company_summary": "1 red flags",
+    "score_adjustment": -3,
+    "ai_cover_letter_content": {
+      "opening": "I am excited to apply for the Construction Admin Virtual Assistant -- 2 position at Freelancer.com, as I align perfectly with the requirements of keeping communication, paperwork, and project information organized. With my background in ESL teaching and administration, I am confident in my ability to manage emails, calls, and appointments effectively.",
+      "experience": "My experience as an ESL Teacher and Secondary Supervisor at Higher Institute of Science and Technology, and as a Partner and ESL Teacher at Al-Safwa Smart School, has provided me with strong skills in Academic Supervision and Research Guidance, Academic Editing and Thesis Review, and Academic Translation. These experiences have honed my ability to manage complex documentation and ensure smooth project communication.",
+      "skills": "My skills include Microsoft Office Suite (Expert), Adobe Photoshop, SPSS Statistical Analysis, Arabic (Native), English (C1 Advanced), Academic Integrity Compliance, APA/MLA/Harvard Formatting, Cross-cultural Communication, and legal translation. I am proficient in using Adobe Photoshop for design projects and SPSS for statistical analysis, which are important skills for the position.",
+      "closing": "I am available for an interview to discuss how my skills and experience can contribute to the success of your project. I look forward to the possibility of further discussing how I can support your team and clients. Thank you for considering my application."
+    },
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/Freelancer.com_Construction Admin Virtual Assistant -- 2_20270101.pdf",
+    "cover_letter_type": "data_entry",
+    "cover_letter_ai": true,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/Freelancer.com_Construction Admin Virtual Assistant -- 2_20270101.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "scan_date": "2027-01-01T20:46:27.309909+00:00"
+  },
+  {
+    "title": "Rewrite Courtroom Analysis for Publication",
+    "company": "Freelancer.com",
+    "url": "https://www.freelancer.com/projects/academic-writing/Rewrite-Courtroom-Analysis-for.html",
+    "location": "Remote (Worldwide)",
+    "posted": "Fri, 01 Jan 2027 15:00:35 -0500",
+    "description": "I need my full analysis rewritten for students and academics. Keep the courtroom theme throughout, but make the writing flow naturally and hold the reader\u2019s attention from beginning to end. This must be a genuine rewrite, not simple word substitution... (Budget: \u20b9600 - \u20b91500 INR, Jobs: Academic Writing, Article Rewriting, Article Writing, Copywriting, Editing, Ghostwriting, Proofreading, Research, Research Writing)",
+    "salary": "",
+    "source": "freelancer",
+    "postedISO": "2027-01-01T15:00:35-05:00",
+    "score": 97,
+    "category": "Editing",
+    "why": [
+      "proofreader proofreading proofread (description)",
+      "content writer copywriter copywriting blog writer article writer content editor content creator (description)"
+    ],
+    "is_fresh": true,
+    "age_hours": 0.7005145580555556,
+    "ai_scoring": {
+      "technical_skills": {
+        "score": 90,
+        "reason": "Job requires writing, academic writing, and research, which aligns with the candidate's background and skills."
+      },
+      "experience_match": {
+        "score": 90,
+        "reason": "The candidate has extensive experience in ESL teaching, academic supervision, and research guidance, which are all relevant to the job."
+      },
+      "behavioral_fit": {
+        "score": 90,
+        "reason": "The candidate's background in academic services and research supervision makes them a strong fit for the academic writing role."
+      },
+      "location_logistics": {
+        "verdict": "PASS",
+        "reason": "The job is remote, and the candidate is located worldwide, making it a good fit."
+      },
+      "career_alignment": {
+        "score": 90,
+        "reason": "The candidate's career goals align closely with the job's requirements, including academic writing, research guidance, and academic services."
+      },
+      "overall_score": 85,
+      "verdict": "Strong Fit",
+      "strengths": [
+        "ESL teaching experience",
+        "Academic supervision skills",
+        "Research guidance abilities"
+      ],
+      "gaps": [
+        "None"
+      ],
+      "recommendation": "Waleed Ballag's strong background in ESL teaching, academic supervision, and research guidance makes them an excellent fit for the Rewrite Courtroom Analysis for Publication job. Their skills in academic writing and research guidance will be particularly valuable in this role.",
+      "interview_prep": "1. Can you describe a time when you supervised a research study? 2. How do you ensure the accuracy of academic writing in your work? 3. Can you provide an example of a legal translation you have done?",
+      "one_line_summary": "Waleed Ballag's strong background in ESL teaching, academic supervision, and research guidance makes them an excellent fit for the Rewrite Courtroom Analysis for Publication job."
+    },
+    "ai_insight": "Waleed Ballag's strong background in ESL teaching, academic supervision, and research guidance makes them an excellent fit for the Rewrite Courtroom Analysis for Publication job.",
+    "ai_overall_score": 85,
+    "ai_verdict": "Strong Fit",
+    "ai_strengths": [
+      "ESL teaching experience",
+      "Academic supervision skills",
+      "Research guidance abilities"
+    ],
+    "ai_gaps": [
+      "None"
+    ],
+    "ai_recommendation": "Waleed Ballag's strong background in ESL teaching, academic supervision, and research guidance makes them an excellent fit for the Rewrite Courtroom Analysis for Publication job. Their skills in academic writing and research guidance will be particularly valuable in this role.",
+    "ai_interview_prep": "1. Can you describe a time when you supervised a research study? 2. How do you ensure the accuracy of academic writing in your work? 3. Can you provide an example of a legal translation you have done?",
+    "ai_technical_skills": 90,
+    "ai_experience_match": 90,
+    "ai_behavioral_fit": 90,
+    "ai_location_verdict": "PASS",
+    "ai_career_alignment": 90,
+    "urgency_score": 0,
+    "desperation_index": 0,
+    "pain_points": "General hiring need",
+    "email_guessed": true,
+    "hiring_email": "careers@freelancer.com",
+    "email_verified": false,
+    "all_emails": [
+      "careers@freelancer.com",
+      "hr@freelancer.com",
+      "jobs@freelancer.com"
+    ],
+    "opportunity_score": 30,
+    "company_research": {
+      "name": "Freelancer.com",
+      "legitimacy_score": 40,
+      "remote_friendly": true,
+      "size_estimate": "unknown",
+      "industry": "unknown",
+      "red_flags": [
+        "Freelance platform (may not be full-time)"
+      ],
+      "positive_signals": [],
+      "last_updated": "2026-12-06T14:16:18.774423+00:00"
+    },
+    "company_legitimacy": 40,
+    "company_summary": "1 red flags",
+    "score_adjustment": -3,
+    "ai_cover_letter_content": {
+      "opening": "I am eager to apply for the Rewrite Courtroom Analysis for Publication role at Freelancer.com, as I am excited to contribute to the academic community with my genuine rewrite of the courtroom analysis. My background in academic writing and teaching ESL has equipped me with the skills necessary to ensure the writing flows naturally while maintaining the courtroom theme, and I am confident in my ability to meet the requirements of this position.",
+      "experience": "In my role as an ESL teacher at Anwar Al-Hayat School for Private Education, I have effectively conveyed complex legal concepts to students, demonstrating the capability to rewrite materials for the intended audience. My experience in academic supervision and research guidance has also contributed to my ability to accurately and respectfully represent the court's findings.",
+      "skills": "I possess the skills necessary to rewrite court analysis effectively. My native Arabic and advanced English proficiency, coupled with my ability to handle Microsoft Office Suite and Adobe Photoshop, ensures that the writing will be polished and professional. I am also adept at providing academic editing and thesis review, ensuring the accuracy and integrity of the work.",
+      "closing": "I am available to discuss my qualifications further and look forward to the opportunity to contribute to the academic community through the Rewrite Courtroom Analysis for Publication role at Freelancer.com. Please feel free to reach out to me for a possible interview."
+    },
+    "cover_letter_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/cover_letters/Freelancer.com_Rewrite Courtroom Analysis for Publication_20270101.pdf",
+    "cover_letter_type": "writing",
+    "cover_letter_ai": true,
+    "interview_prep_path": "/home/runner/work/career-ops-scanner/career-ops-scanner/output/interview_prep/Freelancer.com_Rewrite Courtroom Analysis for Publication_20270101.json",
+    "interview_prep_generated": true,
+    "interview_question_count": 12,
+    "scan_date": "2027-01-01T20:46:27.309909+00:00"
   },
   {
     "title": "(Fluent English and Ukrainian) Content Writer",
