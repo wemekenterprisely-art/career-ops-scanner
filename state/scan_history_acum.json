@@ -1,20 +1,5 @@
 [
   {
-    "date": "2026-11-27T21:55:59.369610+00:00",
-    "matched_count": 1,
-    "all_count": 4507,
-    "jobs": [
-      {
-        "title": "US-Based Virtual Assistant Needed for Daily Client Communication",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/english-tutoring/Based-Virtual-Assistant-Needed-for.html",
-        "score": 97,
-        "category": "ESL",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-28T02:36:48.109886+00:00",
     "matched_count": 2,
     "all_count": 4482,
@@ -2905,6 +2890,29 @@
         "score": 100,
         "category": "ESL",
         "source": "linkedin"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01T01:20:21.533635+00:00",
+    "matched_count": 2,
+    "all_count": 4139,
+    "jobs": [
+      {
+        "title": "Write a Heartfelt Personal Message",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/writing/Write-Heartfelt-Personal-Message-40891755.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "Konten Promosi Instagram Menguntungkan",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/content-creation/Konten-Promosi-Instagram-Menguntungkan.html",
+        "score": 82,
+        "category": "Editing",
+        "source": "freelancer"
       }
     ]
   }
