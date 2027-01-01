@@ -2,26 +2,6 @@
   "Test": {
     "legitimacy_score": 60
   },
-  "Nodesk": {
-    "name": "Nodesk",
-    "legitimacy_score": 50,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [],
-    "last_updated": "2026-12-01T23:34:37.609538+00:00"
-  },
-  "UNV - United Nations Volunteers": {
-    "name": "UNV - United Nations Volunteers",
-    "legitimacy_score": 50,
-    "remote_friendly": true,
-    "size_estimate": "unknown",
-    "industry": "unknown",
-    "red_flags": [],
-    "positive_signals": [],
-    "last_updated": "2026-12-01T23:34:37.610614+00:00"
-  },
   "OWOW": {
     "name": "OWOW",
     "legitimacy_score": 60,
