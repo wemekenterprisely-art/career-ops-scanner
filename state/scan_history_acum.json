@@ -1,44 +1,5 @@
 [
   {
-    "date": "2026-11-28T14:02:59.394779+00:00",
-    "matched_count": 4,
-    "all_count": 4495,
-    "jobs": [
-      {
-        "title": "Accurate English Handwriting Transcription",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/data-entry/Accurate-English-Handwriting",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Rs.10 Per Page Typing",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/data-entry/Per-Page-Typing-40840097.html",
-        "score": 97,
-        "category": "Admin",
-        "source": "freelancer"
-      },
-      {
-        "title": "Arabic Linguist",
-        "company": "SMA Negeri 1 Pati",
-        "url": "https://id.linkedin.com/jobs/view/arabic-linguist-at-sma-negeri-1-pati-4495309226",
-        "score": 100,
-        "category": "Arabic Translation",
-        "source": "linkedin"
-      },
-      {
-        "title": "01 - Native Arabic Linguistic QA Reviewer \u2013 AI Evaluation Project (Remote, December 2026)",
-        "company": "Freelancer.com",
-        "url": "https://www.freelancer.com/projects/proofreading/Native-Arabic-Linguistic-Reviewer",
-        "score": 97,
-        "category": "Arabic Translation",
-        "source": "freelancer"
-      }
-    ]
-  },
-  {
     "date": "2026-11-28T20:50:14.638587+00:00",
     "matched_count": 2,
     "all_count": 4504,
@@ -2898,5 +2859,36 @@
     "matched_count": 0,
     "all_count": 4116,
     "jobs": []
+  },
+  {
+    "date": "2027-01-01T20:46:43.545283+00:00",
+    "matched_count": 3,
+    "all_count": 4120,
+    "jobs": [
+      {
+        "title": "Construction Admin Virtual Assistant -- 2",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/html/Construction-Admin-Virtual-Assistant.html",
+        "score": 97,
+        "category": "Admin",
+        "source": "freelancer"
+      },
+      {
+        "title": "Rewrite Courtroom Analysis for Publication",
+        "company": "Freelancer.com",
+        "url": "https://www.freelancer.com/projects/academic-writing/Rewrite-Courtroom-Analysis-for.html",
+        "score": 97,
+        "category": "Editing",
+        "source": "freelancer"
+      },
+      {
+        "title": "LINGUIST, ARABIC (Documentation)",
+        "company": "UNOG - United Nations Office at Geneva",
+        "url": "https://www.impactpool.org/jobs/1256172",
+        "score": 100,
+        "category": "Arabic Translation",
+        "source": "impactpool"
+      }
+    ]
   }
 ]
